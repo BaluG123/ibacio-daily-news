@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-07",
+  "editionTitle": "IB ACIO Daily Current Affairs — 7 December 2026",
+  "editionTitle_hi": "आईबी एसीआईओ दैनिक करेंट अफेयर्स — 7 दिसंबर 2026",
+  "articles": [
+    {
+      "id": "1",
+      "category": "Polity & Justice",
+      "category_hi": "राजव्यवस्था एवं न्याय",
+      "title": "States Begin Ratifying the 132nd Amendment: Five Assemblies Take It Up on 7 December",
+      "title_hi": "राज्यों ने 132वें संशोधन का अनुसमर्थन शुरू किया: पाँच विधानसभाएँ 7 दिसंबर को इस पर विचार कर रही हैं",
+      "image": null,
+      "summary": "Bihar, Assam, Manipur and Andhra Pradesh have called special Assembly sessions on 7 December 2026, and Madhya Pradesh is taking it up in its Winter Session, to ratify the Constitution (132nd Amendment) Bill passed by Parliament on 3 December.",
+      "summary_hi": "बिहार, असम, मणिपुर और आंध्र प्रदेश ने 3 दिसंबर को संसद से पारित संविधान (132वाँ संशोधन) विधेयक के अनुसमर्थन हेतु 7 दिसंबर 2026 को विधानसभा के विशेष सत्र बुलाए हैं, और मध्य प्रदेश इसे अपने शीतकालीन सत्र में ले रहा है।",
+      "content": "The process of state ratification of the Constitution (132nd Amendment) Bill has begun. Bihar, Assam, Manipur and Andhra Pradesh have convened special sessions of their Legislative Assemblies on 7 December 2026, and Madhya Pradesh is taking up the Bill in its Winter Session, which began the same day. Parliament completed passage of the Bill on 3 December, when the Rajya Sabha approved it by 177 votes to 65.\n\nBecause the Bill changes the representation of states in Parliament, the proviso to Article 368(2) requires ratification by the legislatures of at least half of the states — 14 of India's 28 states — by resolutions passed by a simple majority. Only after that can it be presented to the President for assent. The Bill raises seats in the Lok Sabha and State Assemblies by 50% and reserves one-third of them for women after the next delimitation.\n\nFor IB ACIO: News — state ratification of 132nd Amendment begins (7 Dec 2026); States — Bihar, Assam, Manipur, Andhra Pradesh (special sessions), Madhya Pradesh (Winter Session); Required — at least 14 of 28 states, simple majority; Provision — proviso to Article 368(2); Next — President's assent.",
+      "content_hi": "संविधान (132वाँ संशोधन) विधेयक के राज्यों द्वारा अनुसमर्थन की प्रक्रिया शुरू हो गई है। बिहार, असम, मणिपुर और आंध्र प्रदेश ने 7 दिसंबर 2026 को अपनी विधानसभाओं के विशेष सत्र बुलाए हैं, और मध्य प्रदेश उसी दिन शुरू हुए अपने शीतकालीन सत्र में विधेयक पर विचार कर रहा है। संसद ने 3 दिसंबर को विधेयक का पारित होना पूरा किया, जब राज्यसभा ने इसे 177 के मुक़ाबले 65 मतों से मंज़ूरी दी।\n\nचूँकि विधेयक संसद में राज्यों के प्रतिनिधित्व को बदलता है, अनुच्छेद 368(2) के परंतुक के तहत कम से कम आधे राज्यों — भारत के 28 में से 14 — के विधानमंडलों द्वारा साधारण बहुमत से पारित प्रस्तावों से अनुसमर्थन आवश्यक है। इसके बाद ही इसे राष्ट्रपति की स्वीकृति हेतु प्रस्तुत किया जा सकता है। विधेयक लोकसभा और राज्य विधानसभाओं की सीटें 50% बढ़ाता है और अगले परिसीमन के बाद उनमें से एक-तिहाई महिलाओं के लिए आरक्षित करता है।\n\nIB ACIO: 132वें संशोधन का राज्यों द्वारा अनुसमर्थन शुरू (7 दिसंबर 2026); राज्य — बिहार, असम, मणिपुर, आंध्र प्रदेश (विशेष सत्र), मध्य प्रदेश (शीतकालीन सत्र); आवश्यक — 28 में से कम से कम 14 राज्य, साधारण बहुमत; प्रावधान — अनुच्छेद 368(2) का परंतुक; आगे — राष्ट्रपति की स्वीकृति।",
+      "question": "With 28 states in India, at least how many state legislatures must ratify an amendment that changes the representation of states in Parliament?",
+      "question_hi": "भारत में 28 राज्यों के साथ, संसद में राज्यों के प्रतिनिधित्व को बदलने वाले संशोधन का कम से कम कितने राज्य विधानमंडलों को अनुसमर्थन करना होगा?",
+      "options": [
+        "10",
+        "14",
+        "19",
+        "28"
+      ],
+      "options_hi": [
+        "10",
+        "14",
+        "19",
+        "28"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Article 368(2) requires ratification by 'not less than one-half' of the states, so at least 14 of the 28. 19 is the trap — it is roughly two-thirds of 28, but two-thirds is the majority needed inside each House of Parliament, not the number of states. All 28 states are not required, and 10 is less than half.",
+      "explanation_hi": "अनुच्छेद 368(2) 'आधे से कम नहीं' राज्यों द्वारा अनुसमर्थन माँगता है, इसलिए 28 में से कम से कम 14। 19 भ्रम है — यह 28 का लगभग दो-तिहाई है, पर दो-तिहाई संसद के प्रत्येक सदन में आवश्यक बहुमत है, राज्यों की संख्या नहीं। सभी 28 राज्यों की आवश्यकता नहीं है, और 10 आधे से कम है।",
+      "moreInfo": "The Constitution sets no time limit for states to ratify an amendment. The GST amendment (101st, 2016) also needed state ratification and was ratified by more than half of the states within about a month.",
+      "moreInfo_hi": "संविधान राज्यों द्वारा संशोधन के अनुसमर्थन हेतु कोई समय-सीमा तय नहीं करता। GST संशोधन (101वाँ, 2016) को भी राज्यों के अनुसमर्थन की आवश्यकता थी और लगभग एक महीने में आधे से अधिक राज्यों ने इसका अनुसमर्थन किया।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "2",
+      "category": "Defence",
+      "category_hi": "रक्षा",
+      "title": "Armed Forces Flag Day (7 December): Honouring Soldiers, Veterans and Their Families",
+      "title_hi": "सशस्त्र सेना झंडा दिवस (7 दिसंबर): सैनिकों, पूर्व सैनिकों और उनके परिवारों का सम्मान",
+      "image": null,
+      "summary": "Armed Forces Flag Day is observed on 7 December every year since 1949, when citizens contribute to the Armed Forces Flag Day Fund for the welfare of serving soldiers, ex-servicemen, war widows and their families.",
+      "summary_hi": "1949 से हर वर्ष 7 दिसंबर को सशस्त्र सेना झंडा दिवस मनाया जाता है, जब नागरिक सेवारत सैनिकों, पूर्व सैनिकों, युद्ध विधवाओं और उनके परिवारों के कल्याण हेतु सशस्त्र सेना झंडा दिवस कोष में योगदान देते हैं।",
+      "content": "Armed Forces Flag Day is observed on 7 December every year to honour the soldiers, sailors and air warriors who defend the nation, and to collect funds for the welfare of ex-servicemen, war widows, disabled soldiers and their families. It has been observed since 1949, after a committee set up by the Defence Ministry decided in August 1949 to mark a day for this purpose. Small flags and car stickers in the colours of the three services are distributed in return for donations.\n\nThe money goes to the Armed Forces Flag Day Fund, managed by the Kendriya Sainik Board under the Department of Ex-Servicemen Welfare, Ministry of Defence. Contributions to the fund are eligible for income tax deduction. The day reminds citizens of their duty to support those who serve and their families, especially those who lost loved ones in service.\n\nFor IB ACIO: Day — Armed Forces Flag Day (7 December, since 1949); Purpose — welfare of ex-servicemen, war widows, disabled soldiers; Fund — Armed Forces Flag Day Fund; Managed by — Kendriya Sainik Board (Department of Ex-Servicemen Welfare, MoD); Tax — donations deductible.",
+      "content_hi": "सशस्त्र सेना झंडा दिवस हर वर्ष 7 दिसंबर को राष्ट्र की रक्षा करने वाले थल, जल और वायु सैनिकों का सम्मान करने और पूर्व सैनिकों, युद्ध विधवाओं, दिव्यांग सैनिकों और उनके परिवारों के कल्याण हेतु धन एकत्र करने के लिए मनाया जाता है। यह 1949 से मनाया जा रहा है, जब रक्षा मंत्रालय द्वारा गठित एक समिति ने अगस्त 1949 में इस उद्देश्य हेतु एक दिन तय किया। दान के बदले तीनों सेनाओं के रंगों वाले छोटे झंडे और कार स्टिकर दिए जाते हैं।\n\nराशि सशस्त्र सेना झंडा दिवस कोष में जाती है, जिसका प्रबंधन रक्षा मंत्रालय के पूर्व सैनिक कल्याण विभाग के अधीन केंद्रीय सैनिक बोर्ड करता है। कोष में योगदान आयकर कटौती के पात्र हैं। यह दिवस नागरिकों को सेवा करने वालों और उनके परिवारों, विशेषकर सेवा में अपनों को खोने वालों, का साथ देने के कर्तव्य की याद दिलाता है।\n\nIB ACIO: सशस्त्र सेना झंडा दिवस (7 दिसंबर, 1949 से); उद्देश्य — पूर्व सैनिकों, युद्ध विधवाओं, दिव्यांग सैनिकों का कल्याण; कोष — सशस्त्र सेना झंडा दिवस कोष; प्रबंधन — केंद्रीय सैनिक बोर्ड (पूर्व सैनिक कल्याण विभाग, रक्षा मंत्रालय); कर — दान कटौती योग्य।",
+      "question": "The Armed Forces Flag Day Fund is managed by which body?",
+      "question_hi": "सशस्त्र सेना झंडा दिवस कोष का प्रबंधन कौन सा निकाय करता है?",
+      "options": [
+        "National Cadet Corps Directorate",
+        "Army Welfare Education Society",
+        "Kendriya Sainik Board",
+        "National Defence Fund Executive Committee"
+      ],
+      "options_hi": [
+        "राष्ट्रीय कैडेट कोर निदेशालय",
+        "सेना कल्याण शिक्षा सोसाइटी",
+        "केंद्रीय सैनिक बोर्ड",
+        "राष्ट्रीय रक्षा कोष कार्यकारी समिति"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Kendriya Sainik Board, under the Department of Ex-Servicemen Welfare, administers the Armed Forces Flag Day Fund and runs welfare schemes for ex-servicemen through Rajya and Zila Sainik Boards. The National Defence Fund is the trap — it is a separate fund, chaired by the Prime Minister, that supports defence personnel and their dependants, notably through scholarships. The NCC trains cadets and the Army Welfare Education Society runs schools.",
+      "explanation_hi": "पूर्व सैनिक कल्याण विभाग के अधीन केंद्रीय सैनिक बोर्ड सशस्त्र सेना झंडा दिवस कोष का प्रशासन करता है और राज्य व ज़िला सैनिक बोर्डों के माध्यम से पूर्व सैनिकों हेतु कल्याण योजनाएँ चलाता है। राष्ट्रीय रक्षा कोष भ्रम है — यह प्रधानमंत्री की अध्यक्षता वाला अलग कोष है, जो विशेषकर छात्रवृत्तियों के माध्यम से रक्षा कर्मियों और उनके आश्रितों की मदद करता है। NCC कैडेटों को प्रशिक्षित करती है और सेना कल्याण शिक्षा सोसाइटी स्कूल चलाती है।",
+      "moreInfo": "The Department of Ex-Servicemen Welfare was created in 2004 within the Ministry of Defence. Armed Forces Veterans' Day is observed on 14 January, the day Field Marshal K.M. Cariappa retired in 1953.",
+      "moreInfo_hi": "पूर्व सैनिक कल्याण विभाग 2004 में रक्षा मंत्रालय के भीतर बनाया गया। सशस्त्र सेना पूर्व सैनिक दिवस 14 जनवरी को मनाया जाता है, जिस दिन 1953 में फ़ील्ड मार्शल के एम करियप्पा सेवानिवृत्त हुए।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "3",
+      "category": "Important Days",
+      "category_hi": "महत्वपूर्ण दिवस",
+      "title": "International Civil Aviation Day (7 December) Marks the 1944 Chicago Convention",
+      "title_hi": "अंतरराष्ट्रीय नागर विमानन दिवस (7 दिसंबर) 1944 के शिकागो अभिसमय का प्रतीक",
+      "image": null,
+      "summary": "International Civil Aviation Day is observed on 7 December, the anniversary of the signing of the Convention on International Civil Aviation (Chicago Convention) in 1944, which created ICAO.",
+      "summary_hi": "अंतरराष्ट्रीय नागर विमानन दिवस 7 दिसंबर को मनाया जाता है, जो 1944 में अंतरराष्ट्रीय नागर विमानन अभिसमय (शिकागो अभिसमय) पर हस्ताक्षर की वर्षगाँठ है, जिससे ICAO बना।",
+      "content": "International Civil Aviation Day is observed every year on 7 December, the date in 1944 when the Convention on International Civil Aviation — known as the Chicago Convention — was signed. The convention set up the International Civil Aviation Organization (ICAO), which became a UN specialised agency and sets global standards for air safety, security, navigation and environmental protection. The day was first marked in 1994, on the 50th anniversary, and the UN General Assembly made it official in 1996.\n\nIndia is a founding member of ICAO and today has one of the world's largest and fastest-growing domestic aviation markets, with schemes such as UDAN connecting smaller cities. The Directorate General of Civil Aviation (DGCA) regulates safety, while the Bureau of Civil Aviation Security (BCAS) handles aviation security and the Airports Authority of India manages many airports and air navigation services.\n\nFor IB ACIO: Day — International Civil Aviation Day (7 December); Marks — Chicago Convention (7 Dec 1944); Body — ICAO (UN agency), HQ Montreal, Canada; India — founding member; Indian bodies — DGCA (safety), BCAS (security), AAI (airports and air navigation).",
+      "content_hi": "अंतरराष्ट्रीय नागर विमानन दिवस हर वर्ष 7 दिसंबर को मनाया जाता है, जिस दिन 1944 में अंतरराष्ट्रीय नागर विमानन अभिसमय — शिकागो अभिसमय — पर हस्ताक्षर हुए। इस अभिसमय ने अंतरराष्ट्रीय नागर विमानन संगठन (ICAO) बनाया, जो संयुक्त राष्ट्र की विशेष एजेंसी बना और हवाई सुरक्षा, सुरक्षा व्यवस्था, नेविगेशन और पर्यावरण संरक्षण के वैश्विक मानक तय करता है। यह दिवस पहली बार 1994 में 50वीं वर्षगाँठ पर मनाया गया, और संयुक्त राष्ट्र महासभा ने 1996 में इसे आधिकारिक बनाया।\n\nभारत ICAO का संस्थापक सदस्य है और आज विश्व के सबसे बड़े और सबसे तेज़ी से बढ़ते घरेलू विमानन बाज़ारों में है, जहाँ UDAN जैसी योजनाएँ छोटे शहरों को जोड़ती हैं। नागर विमानन महानिदेशालय (DGCA) सुरक्षा को विनियमित करता है, जबकि नागर विमानन सुरक्षा ब्यूरो (BCAS) विमानन सुरक्षा व्यवस्था संभालता है और भारतीय विमानपत्तन प्राधिकरण कई हवाई अड्डों और हवाई नेविगेशन सेवाओं का प्रबंधन करता है।\n\nIB ACIO: अंतरराष्ट्रीय नागर विमानन दिवस (7 दिसंबर); शिकागो अभिसमय (7 दिसंबर 1944); ICAO (संयुक्त राष्ट्र एजेंसी), मुख्यालय मॉन्ट्रियल, कनाडा; भारत — संस्थापक सदस्य; भारतीय निकाय — DGCA (सुरक्षा), BCAS (सुरक्षा व्यवस्था), AAI (हवाई अड्डे और नेविगेशन)।",
+      "question": "Where is the headquarters of the International Civil Aviation Organization (ICAO)?",
+      "question_hi": "अंतरराष्ट्रीय नागर विमानन संगठन (ICAO) का मुख्यालय कहाँ है?",
+      "options": [
+        "Chicago, USA",
+        "Paris, France",
+        "Geneva, Switzerland",
+        "Montreal, Canada"
+      ],
+      "options_hi": [
+        "शिकागो, अमेरिका",
+        "पेरिस, फ्रांस",
+        "जिनेवा, स्विट्ज़रलैंड",
+        "मॉन्ट्रियल, कनाडा"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ICAO is headquartered in Montreal, Canada. Chicago is the trap — the convention that created ICAO was signed there in 1944, but the organisation was based in Montreal. Montreal also hosts IATA, the airlines' trade body, while Geneva hosts many other UN agencies and Paris hosts UNESCO.",
+      "explanation_hi": "ICAO का मुख्यालय मॉन्ट्रियल, कनाडा में है। शिकागो भ्रम है — ICAO बनाने वाला अभिसमय 1944 में वहाँ हस्ताक्षरित हुआ, पर संगठन मॉन्ट्रियल में स्थापित हुआ। मॉन्ट्रियल में एयरलाइनों का व्यापार निकाय IATA भी है, जबकि जिनेवा में कई अन्य संयुक्त राष्ट्र एजेंसियाँ और पेरिस में UNESCO है।",
+      "moreInfo": "The Bureau of Civil Aviation Security was made a statutory body under the Aircraft (Amendment) Act, 2020. India's Bharatiya Vayuyan Adhiniyam, 2024 replaced the Aircraft Act, 1934.",
+      "moreInfo_hi": "नागर विमानन सुरक्षा ब्यूरो को विमान (संशोधन) अधिनियम, 2020 के तहत वैधानिक निकाय बनाया गया। भारत के भारतीय वायुयान अधिनियम, 2024 ने विमान अधिनियम, 1934 की जगह ली।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "4",
+      "category": "Art & Culture",
+      "category_hi": "कला एवं संस्कृति",
+      "title": "PM Modi Inaugurates 'The India Biennale'26' at Purana Qila",
+      "title_hi": "प्रधानमंत्री मोदी ने पुराना क़िला में 'द इंडिया बिएनाले'26' का उद्घाटन किया",
+      "image": null,
+      "summary": "Prime Minister Narendra Modi is inaugurating 'The India Biennale'26', a 108-day festival of art, architecture and design, at Purana Qila, New Delhi, on 7 December 2026, with the theme 'Tat Tvam Asi – You Are That'.",
+      "summary_hi": "प्रधानमंत्री नरेंद्र मोदी 7 दिसंबर 2026 को पुराना क़िला, नई दिल्ली में 'तत् त्वम् असि – तुम वही हो' थीम के साथ 108 दिन के कला, वास्तुकला और डिज़ाइन महोत्सव 'द इंडिया बिएनाले'26' का उद्घाटन कर रहे हैं।",
+      "content": "Prime Minister Narendra Modi is inaugurating 'The India Biennale'26' at Purana Qila, New Delhi, on the evening of 7 December 2026. The festival of contemporary art, architecture and design runs for 108 days, from 4 December 2026 to 21 March 2027, at Purana Qila and 22 other venues across Delhi, including the Red Fort, Qutub Minar, Humayun's Tomb, Agrasen ki Baoli, the National Gallery of Modern Art and Lodhi Garden.\n\nIts theme, 'Tat Tvam Asi – You Are That', is a great saying (mahavakya) from the Chandogya Upanishad, explored through four threads: reflection, rejuvenation, renewal and resilience. It features over 110 exhibition projects, more than 145 performances and talks, over 200 artists including artists from 10 countries, and a Student Biennale of 108 young artists chosen from over 850 entries. Private partners funded architecture pavilions and installations, and heritage monuments were upgraded for the event.\n\nFor IB ACIO: Event — The India Biennale'26 (4 Dec 2026–21 Mar 2027, 108 days); Inauguration — 7 Dec 2026 by PM Modi; Main venue — Purana Qila, New Delhi (+22 venues); Theme — 'Tat Tvam Asi' (Chandogya Upanishad); Scale — 110+ projects, 200+ artists, 10 countries.",
+      "content_hi": "प्रधानमंत्री नरेंद्र मोदी 7 दिसंबर 2026 की शाम पुराना क़िला, नई दिल्ली में 'द इंडिया बिएनाले'26' का उद्घाटन कर रहे हैं। समकालीन कला, वास्तुकला और डिज़ाइन का यह महोत्सव 4 दिसंबर 2026 से 21 मार्च 2027 तक 108 दिन पुराना क़िला और लाल क़िला, क़ुतुब मीनार, हुमायूँ का मक़बरा, अग्रसेन की बावली, राष्ट्रीय आधुनिक कला दीर्घा और लोधी गार्डन सहित दिल्ली के 22 अन्य स्थलों पर चलेगा।\n\nइसकी थीम 'तत् त्वम् असि – तुम वही हो' छांदोग्य उपनिषद का एक महावाक्य है, जिसे चार सूत्रों — चिंतन, कायाकल्प, नवीनीकरण और लचीलापन — के माध्यम से प्रस्तुत किया गया है। इसमें 110 से अधिक प्रदर्शनी परियोजनाएँ, 145 से अधिक प्रस्तुतियाँ और वार्ताएँ, 10 देशों के कलाकारों सहित 200 से अधिक कलाकार, और 850 से अधिक प्रविष्टियों में से चुने गए 108 युवा कलाकारों का छात्र बिएनाले शामिल है। निजी साझेदारों ने वास्तुकला मंडप और संस्थापन वित्तपोषित किए, और आयोजन हेतु धरोहर स्मारकों को उन्नत किया गया।\n\nIB ACIO: द इंडिया बिएनाले'26 (4 दिसंबर 2026–21 मार्च 2027, 108 दिन); उद्घाटन — 7 दिसंबर 2026, प्रधानमंत्री मोदी; मुख्य स्थल — पुराना क़िला, नई दिल्ली (+22 स्थल); थीम — 'तत् त्वम् असि' (छांदोग्य उपनिषद); पैमाना — 110+ परियोजनाएँ, 200+ कलाकार, 10 देश।",
+      "question": "Purana Qila in Delhi, the main venue of the India Biennale'26, was largely rebuilt in the 16th century by which ruler?",
+      "question_hi": "इंडिया बिएनाले'26 का मुख्य स्थल दिल्ली का पुराना क़िला 16वीं सदी में मुख्यतः किस शासक द्वारा फिर से बनवाया गया?",
+      "options": [
+        "Sher Shah Suri",
+        "Akbar",
+        "Shah Jahan",
+        "Alauddin Khalji"
+      ],
+      "options_hi": [
+        "शेरशाह सूरी",
+        "अकबर",
+        "शाहजहाँ",
+        "अलाउद्दीन ख़िलजी"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Humayun began building his city Dinpanah on the site, but after defeating him in 1540, Sher Shah Suri largely rebuilt the fort; the Qila-i-Kuhna Mosque inside is his work. Humayun later recaptured Delhi and died after falling from the stairs of the Sher Mandal there. Shah Jahan is the trap because he built Delhi's Red Fort, a different fort; Akbar built forts at Agra and elsewhere, and Alauddin Khalji built Siri.",
+      "explanation_hi": "हुमायूँ ने इस स्थल पर अपना शहर दीनपनाह बनाना शुरू किया, पर 1540 में उसे हराने के बाद शेरशाह सूरी ने क़िले को मुख्यतः फिर से बनवाया; भीतर की क़िला-ए-कुहना मस्जिद उसी की देन है। हुमायूँ ने बाद में दिल्ली फिर जीती और वहीं शेर मंडल की सीढ़ियों से गिरकर उसकी मृत्यु हुई। शाहजहाँ भ्रम है क्योंकि उसने दिल्ली का लाल क़िला बनवाया, जो अलग क़िला है; अकबर ने आगरा और अन्य स्थानों पर क़िले बनवाए, और अलाउद्दीन ख़िलजी ने सीरी बनवाया।",
+      "moreInfo": "ASI excavations at Purana Qila have found remains from the Mauryan period onwards, and the site is traditionally linked with Indraprastha of the Mahabharata. India hosted the India Art, Architecture and Design Biennale at the Red Fort in December 2023.",
+      "moreInfo_hi": "पुराना क़िला में ASI उत्खननों में मौर्य काल से आगे के अवशेष मिले हैं, और यह स्थल परंपरागत रूप से महाभारत के इंद्रप्रस्थ से जुड़ा है। भारत ने दिसंबर 2023 में लाल क़िले पर भारत कला, वास्तुकला और डिज़ाइन बिएनाले की मेज़बानी की।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "5",
+      "category": "International",
+      "category_hi": "अंतरराष्ट्रीय",
+      "title": "PM Modi to Visit Canada on 11–12 December, Says Canadian PM Mark Carney",
+      "title_hi": "प्रधानमंत्री मोदी 11–12 दिसंबर को कनाडा जाएँगे: कनाडाई प्रधानमंत्री मार्क कार्नी",
+      "image": null,
+      "summary": "Canadian Prime Minister Mark Carney announced that Prime Minister Narendra Modi will visit Canada on 11–12 December 2026, with talks expected on trade, investment, artificial intelligence and energy.",
+      "summary_hi": "कनाडा के प्रधानमंत्री मार्क कार्नी ने घोषणा की कि प्रधानमंत्री नरेंद्र मोदी 11–12 दिसंबर 2026 को कनाडा जाएँगे, जहाँ व्यापार, निवेश, कृत्रिम बुद्धिमत्ता और ऊर्जा पर बातचीत की उम्मीद है।",
+      "content": "Canadian Prime Minister Mark Carney has announced that Prime Minister Narendra Modi will visit Canada on 11–12 December 2026. The visit is expected to cover bilateral relations, trade, investment, artificial intelligence and energy cooperation. It follows efforts by both governments over the past year to rebuild ties, including restoring high commissioners and resuming trade talks.\n\nCanada is home to one of the largest Indian diasporas in the world, about 18 lakh people of Indian origin, and Indian students form one of the largest groups of international students there. Canada is also a supplier of uranium, potash and pulses to India, and Canadian pension funds are major investors in Indian infrastructure. Strong people-to-people links make the relationship important for both countries.\n\nFor IB ACIO: News — PM Modi to visit Canada (11–12 Dec 2026), announced by PM Mark Carney; Agenda — trade, investment, AI, energy; Canada supplies India — uranium, potash, pulses; Diaspora — about 18 lakh people of Indian origin; Capital — Ottawa.",
+      "content_hi": "कनाडा के प्रधानमंत्री मार्क कार्नी ने घोषणा की है कि प्रधानमंत्री नरेंद्र मोदी 11–12 दिसंबर 2026 को कनाडा जाएँगे। यात्रा में द्विपक्षीय संबंध, व्यापार, निवेश, कृत्रिम बुद्धिमत्ता और ऊर्जा सहयोग शामिल होने की उम्मीद है। यह पिछले एक वर्ष में संबंधों को फिर से मज़बूत करने के दोनों सरकारों के प्रयासों के बाद आया है, जिनमें उच्चायुक्तों की बहाली और व्यापार वार्ता फिर शुरू करना शामिल है।\n\nकनाडा विश्व के सबसे बड़े भारतीय प्रवासी समुदायों में से एक, लगभग 18 लाख भारतीय मूल के लोगों, का घर है, और भारतीय छात्र वहाँ अंतरराष्ट्रीय छात्रों के सबसे बड़े समूहों में हैं। कनाडा भारत को यूरेनियम, पोटाश और दालों का आपूर्तिकर्ता भी है, और कनाडाई पेंशन फ़ंड भारतीय अवसंरचना में बड़े निवेशक हैं। मज़बूत जन-संपर्क इस संबंध को दोनों देशों के लिए अहम बनाते हैं।\n\nIB ACIO: प्रधानमंत्री मोदी की कनाडा यात्रा (11–12 दिसंबर 2026), प्रधानमंत्री मार्क कार्नी द्वारा घोषित; एजेंडा — व्यापार, निवेश, AI, ऊर्जा; कनाडा से भारत को — यूरेनियम, पोटाश, दालें; प्रवासी — लगभग 18 लाख भारतीय मूल के लोग; राजधानी — ओटावा।",
+      "question": "The 1914 Komagata Maru incident, in which a ship carrying Indian passengers was denied entry, took place at which Canadian port?",
+      "question_hi": "1914 की कामागाटा मारू घटना, जिसमें भारतीय यात्रियों वाले जहाज़ को प्रवेश से रोका गया, किस कनाडाई बंदरगाह पर हुई?",
+      "options": [
+        "Halifax",
+        "Montreal",
+        "Vancouver",
+        "Toronto"
+      ],
+      "options_hi": [
+        "हैलिफ़ैक्स",
+        "मॉन्ट्रियल",
+        "वैंकूवर",
+        "टोरंटो"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Japanese ship Komagata Maru, carrying 376 passengers from Punjab, was kept off Vancouver for two months in 1914 under Canada's 'continuous journey' rule and forced to return; on arrival at Budge Budge near Calcutta, British police fired on the passengers. Toronto is the trap as Canada's largest city with a big Indian community today, but it is inland. Halifax and Montreal are on the Atlantic side, far from the Pacific route the ship took. Canada formally apologised in 2016.",
+      "explanation_hi": "पंजाब के 376 यात्रियों वाले जापानी जहाज़ कामागाटा मारू को 1914 में कनाडा के 'निरंतर यात्रा' नियम के तहत दो महीने वैंकूवर के बाहर रोका गया और लौटने पर मजबूर किया गया; कलकत्ता के पास बज बज पहुँचने पर ब्रिटिश पुलिस ने यात्रियों पर गोली चलाई। टोरंटो भ्रम है क्योंकि यह आज बड़े भारतीय समुदाय वाला कनाडा का सबसे बड़ा शहर है, पर यह अंतर्देशीय है। हैलिफ़ैक्स और मॉन्ट्रियल अटलांटिक की ओर हैं, जहाज़ के प्रशांत मार्ग से बहुत दूर। कनाडा ने 2016 में औपचारिक माफ़ी माँगी।",
+      "moreInfo": "The Komagata Maru was chartered by Gurdit Singh, and the incident fuelled the Ghadar movement against British rule. India and Canada first started talks on a Comprehensive Economic Partnership Agreement in 2010.",
+      "moreInfo_hi": "कामागाटा मारू को गुरदित सिंह ने किराये पर लिया था, और इस घटना ने ब्रिटिश शासन के विरुद्ध ग़दर आंदोलन को बल दिया। भारत और कनाडा ने व्यापक आर्थिक भागीदारी समझौते पर पहली बार 2010 में वार्ता शुरू की।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "6",
+      "category": "International",
+      "category_hi": "अंतरराष्ट्रीय",
+      "title": "India–Bangladesh Ganga Water Treaty Expires on 12 December; Renewal Talks Awaited",
+      "title_hi": "भारत–बांग्लादेश गंगा जल संधि 12 दिसंबर को समाप्त; नवीनीकरण वार्ता की प्रतीक्षा",
+      "image": null,
+      "summary": "The 30-year India–Bangladesh Ganga Water Treaty, signed on 12 December 1996 to share the river's dry-season flow at Farakka Barrage, expires on 12 December 2026, and its renewal requires both countries' consent.",
+      "summary_hi": "फ़रक्का बैराज पर नदी के शुष्क मौसम के प्रवाह को बाँटने हेतु 12 दिसंबर 1996 को हस्ताक्षरित 30 वर्षीय भारत–बांग्लादेश गंगा जल संधि 12 दिसंबर 2026 को समाप्त हो रही है, और इसके नवीनीकरण के लिए दोनों देशों की सहमति आवश्यक है।",
+      "content": "The India–Bangladesh Ganga Water Treaty, signed on 12 December 1996 by Prime Ministers H.D. Deve Gowda and Sheikh Hasina, expires on 12 December 2026 after 30 years. It divides the flow of the Ganga at Farakka Barrage in West Bengal during the lean season, from 1 January to 31 May, in 10-day periods, with a guaranteed minimum flow for each side during critical periods. Under Article XII, it can be renewed only by mutual consent; no formal renewal talks had been scheduled by early December.\n\nFarakka Barrage, completed in 1975, diverts water into the Bhagirathi–Hooghly to keep Kolkata Port navigable. Bangladesh depends on the river, called the Padma there, for agriculture and fisheries, while Indian states such as West Bengal and Bihar have their own concerns about silt and floods. From 1988 to 1996 there was no water-sharing agreement, so renewal is closely watched in both countries.\n\nFor IB ACIO: Treaty — India–Bangladesh Ganga Water Treaty (12 Dec 1996, 30 years); Expires — 12 Dec 2026; Signatories — H.D. Deve Gowda, Sheikh Hasina; Sharing point — Farakka Barrage (West Bengal); Lean season — 1 Jan–31 May; Renewal — by mutual consent (Article XII).",
+      "content_hi": "प्रधानमंत्रियों एच डी देवेगौड़ा और शेख़ हसीना द्वारा 12 दिसंबर 1996 को हस्ताक्षरित भारत–बांग्लादेश गंगा जल संधि 30 वर्ष बाद 12 दिसंबर 2026 को समाप्त हो रही है। यह कम पानी वाले मौसम, 1 जनवरी से 31 मई, में पश्चिम बंगाल के फ़रक्का बैराज पर गंगा के प्रवाह को 10-दिवसीय अवधियों में बाँटती है, जिसमें महत्वपूर्ण अवधियों में दोनों पक्षों के लिए न्यूनतम प्रवाह की गारंटी है। अनुच्छेद XII के तहत इसका नवीनीकरण केवल परस्पर सहमति से हो सकता है; दिसंबर की शुरुआत तक कोई औपचारिक नवीनीकरण वार्ता निर्धारित नहीं हुई थी।\n\n1975 में पूरा हुआ फ़रक्का बैराज कोलकाता बंदरगाह को नौगम्य बनाए रखने हेतु पानी को भागीरथी–हुगली में मोड़ता है। बांग्लादेश कृषि और मत्स्य पालन हेतु इस नदी पर निर्भर है, जिसे वहाँ पद्मा कहते हैं, जबकि पश्चिम बंगाल और बिहार जैसे भारतीय राज्यों की गाद और बाढ़ को लेकर अपनी चिंताएँ हैं। 1988 से 1996 तक कोई जल-बँटवारा समझौता नहीं था, इसलिए नवीनीकरण पर दोनों देशों में नज़र है।\n\nIB ACIO: भारत–बांग्लादेश गंगा जल संधि (12 दिसंबर 1996, 30 वर्ष); समाप्ति — 12 दिसंबर 2026; हस्ताक्षरकर्ता — एच डी देवेगौड़ा, शेख़ हसीना; बँटवारा बिंदु — फ़रक्का बैराज (पश्चिम बंगाल); कम पानी का मौसम — 1 जनवरी–31 मई; नवीनीकरण — परस्पर सहमति से (अनुच्छेद XII)।",
+      "question": "At which structure is the Ganga's dry-season flow shared between India and Bangladesh under the 1996 treaty?",
+      "question_hi": "1996 की संधि के तहत भारत और बांग्लादेश के बीच गंगा का शुष्क मौसम का प्रवाह किस संरचना पर बाँटा जाता है?",
+      "options": [
+        "Tehri Dam",
+        "Kosi Barrage",
+        "Teesta Barrage",
+        "Farakka Barrage"
+      ],
+      "options_hi": [
+        "टिहरी बाँध",
+        "कोसी बैराज",
+        "तीस्ता बैराज",
+        "फ़रक्का बैराज"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The treaty shares the Ganga's flow at Farakka Barrage in Murshidabad district, West Bengal, close to the Bangladesh border. Teesta Barrage is the trap — it is also in West Bengal and linked to a long-pending India–Bangladesh water-sharing deal, but on the Teesta river, not the Ganga. Tehri Dam is on the Bhagirathi in Uttarakhand, and the Kosi Barrage is on the India–Nepal border.",
+      "explanation_hi": "संधि बांग्लादेश सीमा के पास पश्चिम बंगाल के मुर्शिदाबाद ज़िले में फ़रक्का बैराज पर गंगा का प्रवाह बाँटती है। तीस्ता बैराज भ्रम है — यह भी पश्चिम बंगाल में है और भारत–बांग्लादेश के लंबे समय से लंबित जल-बँटवारा समझौते से जुड़ा है, पर तीस्ता नदी पर, गंगा पर नहीं। टिहरी बाँध उत्तराखंड में भागीरथी पर है, और कोसी बैराज भारत–नेपाल सीमा पर है।",
+      "moreInfo": "India and Bangladesh share 54 rivers, and the Joint Rivers Commission was set up in 1972. The Ganga is called the Padma after it enters Bangladesh, and joins the Brahmaputra (Jamuna) to form the world's largest delta.",
+      "moreInfo_hi": "भारत और बांग्लादेश 54 नदियाँ साझा करते हैं, और संयुक्त नदी आयोग 1972 में स्थापित हुआ। गंगा बांग्लादेश में प्रवेश के बाद पद्मा कहलाती है, और ब्रह्मपुत्र (जमुना) से मिलकर विश्व का सबसे बड़ा डेल्टा बनाती है।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "7",
+      "category": "Sports",
+      "category_hi": "खेल",
+      "title": "World Chess Championship: Sindarov Leads Gukesh 5½–3½ After Nine Games",
+      "title_hi": "विश्व शतरंज चैंपियनशिप: नौ बाज़ियों के बाद सिंदारोव गुकेश से 5½–3½ से आगे",
+      "image": null,
+      "summary": "Challenger Javokhir Sindarov of Uzbekistan led India's defending champion D. Gukesh 5½–3½ after a drawn Game 9 on 4 December 2026 in the World Chess Championship match near Geneva, with five games left.",
+      "summary_hi": "जिनेवा के पास विश्व शतरंज चैंपियनशिप मुक़ाबले में 4 दिसंबर 2026 को नौवीं बाज़ी ड्रॉ होने के बाद उज़्बेकिस्तान के चुनौतीकर्ता जावोखिर सिंदारोव भारत के गत विजेता डी गुकेश से 5½–3½ से आगे थे, और पाँच बाज़ियाँ शेष थीं।",
+      "content": "In the 2026 World Chess Championship match at the Fondation Martin Bodmer in Cologny, near Geneva, challenger Javokhir Sindarov of Uzbekistan led India's defending champion D. Gukesh by 5½–3½ after Game 9, a roller-coaster draw on 4 December. Sindarov had won Games 5 and 6, including a brilliant rook sacrifice, while Gukesh fought back with draws. The match is over 14 classical games, so the first player to reach 7½ points wins; Game 10 was scheduled for 6 December.\n\nGukesh became the youngest undisputed world champion in history in December 2024 at age 18, beating Ding Liren in Singapore. Sindarov earned his title shot by winning the 2026 Candidates Tournament. India has become a chess powerhouse, with dozens of grandmasters and Olympiad gold medals for both men's and women's teams in 2024.\n\nFor IB ACIO: Event — World Chess Championship 2026, Cologny (Geneva); Players — D. Gukesh (India, champion) vs Javokhir Sindarov (Uzbekistan); Score — Sindarov 5½–3½ after Game 9 (4 Dec); Format — 14 games, 7½ to win; Gukesh — youngest undisputed champion (2024).",
+      "content_hi": "जिनेवा के पास कोलोग्नी में फ़ोंडेशन मार्टिन बोडमर में 2026 विश्व शतरंज चैंपियनशिप मुक़ाबले में उज़्बेकिस्तान के चुनौतीकर्ता जावोखिर सिंदारोव 4 दिसंबर को उतार-चढ़ाव भरी ड्रॉ नौवीं बाज़ी के बाद भारत के गत विजेता डी गुकेश से 5½–3½ से आगे थे। सिंदारोव ने पाँचवीं और छठी बाज़ी जीती थी, जिसमें शानदार रूक बलिदान शामिल था, जबकि गुकेश ने ड्रॉ के साथ मुक़ाबला किया। मुक़ाबला 14 क्लासिकल बाज़ियों का है, इसलिए 7½ अंक पर पहुँचने वाला पहला खिलाड़ी जीतेगा; दसवीं बाज़ी 6 दिसंबर को निर्धारित थी।\n\nगुकेश दिसंबर 2024 में सिंगापुर में डिंग लिरेन को हराकर 18 वर्ष की आयु में इतिहास के सबसे युवा निर्विवाद विश्व चैंपियन बने थे। सिंदारोव ने 2026 कैंडिडेट्स टूर्नामेंट जीतकर ख़िताबी मुक़ाबले का अवसर पाया। भारत शतरंज की महाशक्ति बन गया है, जहाँ दर्जनों ग्रैंडमास्टर हैं और 2024 में पुरुष व महिला दोनों टीमों ने ओलंपियाड स्वर्ण जीते।\n\nIB ACIO: विश्व शतरंज चैंपियनशिप 2026, कोलोग्नी (जिनेवा); खिलाड़ी — डी गुकेश (भारत, चैंपियन) बनाम जावोखिर सिंदारोव (उज़्बेकिस्तान); स्कोर — नौवीं बाज़ी के बाद सिंदारोव 5½–3½ (4 दिसंबर); प्रारूप — 14 बाज़ियाँ, जीत हेतु 7½; गुकेश — सबसे युवा निर्विवाद चैंपियन (2024)।",
+      "question": "Who became India's first World Chess Champion, winning the FIDE title in 2000?",
+      "question_hi": "2000 में FIDE ख़िताब जीतकर भारत के पहले विश्व शतरंज चैंपियन कौन बने?",
+      "options": [
+        "Viswanathan Anand",
+        "D. Gukesh",
+        "P. Harikrishna",
+        "Koneru Humpy"
+      ],
+      "options_hi": [
+        "विश्वनाथन आनंद",
+        "डी गुकेश",
+        "पी हरिकृष्णा",
+        "कोनेरू हम्पी"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Viswanathan Anand won the FIDE World Chess Championship in 2000 in Tehran, becoming India's first world champion, and later held the undisputed title from 2007 to 2013. Gukesh is the trap — he is India's second classical world champion, crowned in 2024. P. Harikrishna is a leading grandmaster, and Koneru Humpy is a two-time women's World Rapid champion.",
+      "explanation_hi": "विश्वनाथन आनंद ने 2000 में तेहरान में FIDE विश्व शतरंज चैंपियनशिप जीती और भारत के पहले विश्व चैंपियन बने, और बाद में 2007 से 2013 तक निर्विवाद ख़िताब अपने पास रखा। गुकेश भ्रम हैं — वे 2024 में बने भारत के दूसरे क्लासिकल विश्व चैंपियन हैं। पी हरिकृष्णा प्रमुख ग्रैंडमास्टर हैं, और कोनेरू हम्पी दो बार की महिला विश्व रैपिड चैंपियन हैं।",
+      "moreInfo": "Manuel Aaron became India's first International Master in 1961, and Viswanathan Anand India's first Grandmaster in 1988. FIDE, the world chess body, is headquartered in Lausanne, Switzerland.",
+      "moreInfo_hi": "मैनुअल आरोन 1961 में भारत के पहले अंतरराष्ट्रीय मास्टर बने, और विश्वनाथन आनंद 1988 में भारत के पहले ग्रैंडमास्टर। विश्व शतरंज निकाय FIDE का मुख्यालय लुसाने, स्विट्ज़रलैंड में है।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "8",
+      "category": "Economy",
+      "category_hi": "अर्थव्यवस्था",
+      "title": "Nomura and SBI Research Raise India's FY27 Growth Forecasts After Strong Q2",
+      "title_hi": "मज़बूत दूसरी तिमाही के बाद नोमुरा और SBI रिसर्च ने भारत के वित्त वर्ष 2026-27 वृद्धि अनुमान बढ़ाए",
+      "image": null,
+      "summary": "After India's GDP grew 7.9% in July–September 2026, Nomura raised its FY27 growth forecast by 50 basis points to 7.5%, and SBI Research's Ecowrap report raised its estimate to 7.7% from 7.3%.",
+      "summary_hi": "जुलाई–सितंबर 2026 में भारत की GDP 7.9% बढ़ने के बाद नोमुरा ने वित्त वर्ष 2026-27 का वृद्धि अनुमान 50 आधार अंक बढ़ाकर 7.5% किया, और SBI रिसर्च की इकोरैप रिपोर्ट ने अपना अनुमान 7.3% से बढ़ाकर 7.7% किया।",
+      "content": "Following the 7.9% GDP growth recorded in the second quarter (July–September) of 2026-27, Japanese brokerage Nomura raised its forecast for India's FY27 growth by 50 basis points to 7.5%, in a report titled 'India: Robust growth, murky outlook'. It expects growth of 7.4% in Q3 and 7.0% in Q4, and 6.7% in FY28, with FY27 inflation at 5.3% and November retail inflation near 6.4%.\n\nSBI Research, in its Ecowrap report, raised its FY27 real GDP growth estimate to 7.7% from 7.3%, with nominal growth of about 12%. It noted strong private consumption (7.1%), exports (15.3%) and investment (gross fixed capital formation, 10.4%) in Q2, and bank credit growth of 19.3% as of mid-November. Both reports also flagged inflation risks, which led the RBI to raise interest rates on 4 December.\n\nFor IB ACIO: Forecasts — Nomura FY27 GDP 7.5% (up 50 bps); SBI Research 7.7% (from 7.3%); Basis — Q2 FY27 GDP 7.9%; RBI FY27 projection — 7.5%; SBI report name — Ecowrap; Risk — inflation above 6%.",
+      "content_hi": "2026-27 की दूसरी तिमाही (जुलाई–सितंबर) में दर्ज 7.9% GDP वृद्धि के बाद जापानी ब्रोकरेज नोमुरा ने 'इंडिया: रोबस्ट ग्रोथ, मर्की आउटलुक' नामक रिपोर्ट में भारत की वित्त वर्ष 2026-27 वृद्धि का अनुमान 50 आधार अंक बढ़ाकर 7.5% किया। उसे तीसरी तिमाही में 7.4% और चौथी में 7.0%, तथा वित्त वर्ष 2027-28 में 6.7% वृद्धि की उम्मीद है, जबकि वित्त वर्ष 2026-27 की मुद्रास्फीति 5.3% और नवंबर की खुदरा मुद्रास्फीति लगभग 6.4% रहने का अनुमान है।\n\nSBI रिसर्च ने अपनी इकोरैप रिपोर्ट में वित्त वर्ष 2026-27 का वास्तविक GDP वृद्धि अनुमान 7.3% से बढ़ाकर 7.7% किया, और नाममात्र वृद्धि लगभग 12%। उसने दूसरी तिमाही में मज़बूत निजी उपभोग (7.1%), निर्यात (15.3%) और निवेश (सकल स्थिर पूँजी निर्माण, 10.4%), तथा नवंबर के मध्य तक 19.3% बैंक ऋण वृद्धि का उल्लेख किया। दोनों रिपोर्टों ने मुद्रास्फीति जोखिमों की ओर भी इशारा किया, जिसके कारण RBI ने 4 दिसंबर को ब्याज दरें बढ़ाईं।\n\nIB ACIO: अनुमान — नोमुरा वित्त वर्ष 2026-27 GDP 7.5% (50 आधार अंक ऊपर); SBI रिसर्च 7.7% (7.3% से); आधार — दूसरी तिमाही GDP 7.9%; RBI अनुमान — 7.5%; SBI रिपोर्ट का नाम — इकोरैप; जोखिम — 6% से ऊपर मुद्रास्फीति।",
+      "question": "Gross Fixed Capital Formation (GFCF), which grew 10.4% in Q2 FY27, is an indicator of what in the economy?",
+      "question_hi": "दूसरी तिमाही में 10.4% बढ़ा सकल स्थिर पूँजी निर्माण (GFCF) अर्थव्यवस्था में किसका संकेतक है?",
+      "options": [
+        "Household consumption spending",
+        "Investment in physical assets like buildings, machinery and infrastructure",
+        "Government revenue from taxes",
+        "Foreign exchange reserves"
+      ],
+      "options_hi": [
+        "घरेलू उपभोग व्यय",
+        "इमारतों, मशीनरी और अवसंरचना जैसी भौतिक परिसंपत्तियों में निवेश",
+        "करों से सरकारी राजस्व",
+        "विदेशी मुद्रा भंडार"
+      ],
+      "correctAnswer": 1,
+      "explanation": "GFCF measures spending on fixed assets — factories, machinery, roads, houses and other infrastructure — and is the main measure of investment in GDP data. Household consumption is the trap — it is the largest part of GDP (Private Final Consumption Expenditure), but it is counted separately from investment. Tax revenue and forex reserves are not components of GDP expenditure.",
+      "explanation_hi": "GFCF स्थिर परिसंपत्तियों — कारख़ानों, मशीनरी, सड़कों, घरों और अन्य अवसंरचना — पर व्यय मापता है और GDP आँकड़ों में निवेश का मुख्य माप है। घरेलू उपभोग भ्रम है — यह GDP का सबसे बड़ा हिस्सा (निजी अंतिम उपभोग व्यय) है, पर इसे निवेश से अलग गिना जाता है। कर राजस्व और विदेशी मुद्रा भंडार GDP व्यय के घटक नहीं हैं।",
+      "moreInfo": "On the expenditure side, GDP = private consumption + government consumption + investment (GFCF and changes in stocks) + net exports. Private consumption makes up close to 60% of India's GDP.",
+      "moreInfo_hi": "व्यय पक्ष पर GDP = निजी उपभोग + सरकारी उपभोग + निवेश (GFCF और भंडार में बदलाव) + शुद्ध निर्यात। भारत की GDP में निजी उपभोग का हिस्सा लगभग 60% है।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "9",
+      "category": "States",
+      "category_hi": "राज्य",
+      "title": "Haryana Signs Investment MoUs Worth ₹21,773 Crore During CM's UK Visit",
+      "title_hi": "मुख्यमंत्री की ब्रिटेन यात्रा के दौरान हरियाणा ने ₹21,773 करोड़ के निवेश समझौते किए",
+      "image": null,
+      "summary": "Haryana signed investment MoUs worth ₹21,773 crore during Chief Minister Nayab Singh Saini's visit to the United Kingdom from 28 November to 2 December 2026, followed by a visit to Germany.",
+      "summary_hi": "हरियाणा ने 28 नवंबर से 2 दिसंबर 2026 तक मुख्यमंत्री नायब सिंह सैनी की ब्रिटेन यात्रा के दौरान ₹21,773 करोड़ के निवेश समझौते किए, जिसके बाद जर्मनी की यात्रा हुई।",
+      "content": "Haryana signed investment Memoranda of Understanding worth ₹21,773 crore during Chief Minister Nayab Singh Saini's visit to the United Kingdom from 28 November to 2 December 2026. The delegation included Industries Minister Rao Narbir Singh. The state government said it would ensure time-bound implementation of the projects. The Chief Minister then travelled to Germany on 4–5 December to seek more investment.\n\nHaryana is one of India's leading industrial states, with Gurugram a major hub for IT, finance and multinational companies, and Manesar and Faridabad strong in automobile and engineering manufacturing. States increasingly compete for foreign investment through overseas roadshows, investor summits and single-window clearances. The recent India–UK Free Trade Agreement is expected to boost such investment flows.\n\nFor IB ACIO: News — Haryana MoUs worth ₹21,773 crore in UK (28 Nov–2 Dec 2026); Led by — CM Nayab Singh Saini; Next — Germany visit (4–5 Dec); Haryana — formed 1 Nov 1966; Industrial hubs — Gurugram, Manesar, Faridabad.",
+      "content_hi": "हरियाणा ने 28 नवंबर से 2 दिसंबर 2026 तक मुख्यमंत्री नायब सिंह सैनी की ब्रिटेन यात्रा के दौरान ₹21,773 करोड़ के निवेश समझौता ज्ञापनों पर हस्ताक्षर किए। प्रतिनिधिमंडल में उद्योग मंत्री राव नरबीर सिंह शामिल थे। राज्य सरकार ने कहा कि वह परियोजनाओं का समयबद्ध कार्यान्वयन सुनिश्चित करेगी। इसके बाद मुख्यमंत्री अधिक निवेश हेतु 4–5 दिसंबर को जर्मनी गए।\n\nहरियाणा भारत के प्रमुख औद्योगिक राज्यों में है, जहाँ गुरुग्राम IT, वित्त और बहुराष्ट्रीय कंपनियों का बड़ा केंद्र है, और मानेसर व फ़रीदाबाद ऑटोमोबाइल और इंजीनियरिंग विनिर्माण में मज़बूत हैं। राज्य विदेशी रोड शो, निवेशक सम्मेलनों और एकल-खिड़की मंज़ूरी के माध्यम से विदेशी निवेश हेतु तेज़ी से प्रतिस्पर्धा कर रहे हैं। हाल के भारत–ब्रिटेन मुक्त व्यापार समझौते से ऐसे निवेश प्रवाह बढ़ने की उम्मीद है।\n\nIB ACIO: ब्रिटेन में हरियाणा के ₹21,773 करोड़ के समझौते (28 नवंबर–2 दिसंबर 2026); मुख्यमंत्री नायब सिंह सैनी; अगला — जर्मनी यात्रा (4–5 दिसंबर); हरियाणा — 1 नवंबर 1966 को बना; औद्योगिक केंद्र — गुरुग्राम, मानेसर, फ़रीदाबाद।",
+      "question": "Haryana was carved out of Punjab on 1 November 1966 on the recommendation of which commission?",
+      "question_hi": "हरियाणा 1 नवंबर 1966 को किस आयोग की सिफारिश पर पंजाब से अलग बनाया गया?",
+      "options": [
+        "Fazl Ali Commission (States Reorganisation Commission)",
+        "Dhar Commission",
+        "Shah Commission",
+        "Sarkaria Commission"
+      ],
+      "options_hi": [
+        "फ़ज़ल अली आयोग (राज्य पुनर्गठन आयोग)",
+        "धर आयोग",
+        "शाह आयोग",
+        "सरकारिया आयोग"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Punjab Boundary Commission of 1966, headed by Justice J.C. Shah and known as the Shah Commission, recommended the boundaries of the new state of Haryana, created under the Punjab Reorganisation Act, 1966. The Fazl Ali Commission is the trap — it led the 1956 reorganisation of states on linguistic lines but did not create Haryana. The Dhar Commission (1948) examined linguistic states earlier, and the Sarkaria Commission (1983) studied Centre–state relations.",
+      "explanation_hi": "न्यायमूर्ति जे सी शाह की अध्यक्षता वाले 1966 के पंजाब सीमा आयोग, जिसे शाह आयोग कहा जाता है, ने पंजाब पुनर्गठन अधिनियम, 1966 के तहत बने नए राज्य हरियाणा की सीमाओं की सिफारिश की। फ़ज़ल अली आयोग भ्रम है — इसने 1956 में भाषाई आधार पर राज्यों के पुनर्गठन का नेतृत्व किया पर हरियाणा नहीं बनाया। धर आयोग (1948) ने पहले भाषाई राज्यों की जाँच की, और सरकारिया आयोग (1983) ने केंद्र–राज्य संबंधों का अध्ययन किया।",
+      "moreInfo": "Chandigarh, a Union Territory, serves as the joint capital of both Punjab and Haryana. Haryana was India's 17th state when it was formed.",
+      "moreInfo_hi": "केंद्र शासित प्रदेश चंडीगढ़ पंजाब और हरियाणा दोनों की संयुक्त राजधानी है। गठन के समय हरियाणा भारत का 17वाँ राज्य था।",
+      "relatedDate": "2026-12-07"
+    },
+    {
+      "id": "10",
+      "category": "International",
+      "category_hi": "अंतरराष्ट्रीय",
+      "title": "Ulf Kristersson Re-elected Prime Minister of Sweden for a Second Term",
+      "title_hi": "उल्फ़ क्रिस्टरसन दूसरे कार्यकाल के लिए स्वीडन के प्रधानमंत्री फिर चुने गए",
+      "image": null,
+      "summary": "Moderate Party leader Ulf Kristersson was re-elected Prime Minister of Sweden by the Riksdag on 30 November 2026 for a second consecutive term; PM Modi congratulated him on 2 December.",
+      "summary_hi": "मॉडरेट पार्टी के नेता उल्फ़ क्रिस्टरसन को 30 नवंबर 2026 को रिक्सडाग ने लगातार दूसरे कार्यकाल के लिए स्वीडन का प्रधानमंत्री फिर चुना; प्रधानमंत्री मोदी ने 2 दिसंबर को उन्हें बधाई दी।",
+      "content": "Ulf Kristersson, leader of the centre-right Moderate Party since 2017, was re-elected Prime Minister of Sweden by the Riksdag, the Swedish parliament, on 30 November 2026, for a second consecutive term. He first took office on 18 October 2022, succeeding Magdalena Andersson. Prime Minister Narendra Modi congratulated him on 2 December and said he looked forward to deepening the India–Sweden Strategic Partnership.\n\nIndia–Sweden ties were raised to a Strategic Partnership during PM Modi's visit to Sweden in May 2026. The two countries cooperate on innovation, clean technology, defence manufacturing and smart cities, and launched the LeadIT initiative for heavy-industry decarbonisation in 2019. Many Swedish companies, such as Ericsson, Volvo, IKEA and SKF, have a large presence in India. Sweden joined NATO in 2024.\n\nFor IB ACIO: News — Ulf Kristersson re-elected Sweden's PM (30 Nov 2026); Party — Moderate Party; Parliament — Riksdag; First term — from Oct 2022; India–Sweden — Strategic Partnership (May 2026); Joint initiative — LeadIT (2019); Sweden in NATO — 2024.",
+      "content_hi": "2017 से मध्य-दक्षिणपंथी मॉडरेट पार्टी के नेता उल्फ़ क्रिस्टरसन को 30 नवंबर 2026 को स्वीडिश संसद रिक्सडाग ने लगातार दूसरे कार्यकाल के लिए स्वीडन का प्रधानमंत्री फिर चुना। उन्होंने पहली बार 18 अक्टूबर 2022 को मैग्डेलेना एंडरसन के बाद पद संभाला था। प्रधानमंत्री नरेंद्र मोदी ने 2 दिसंबर को उन्हें बधाई दी और कहा कि वे भारत–स्वीडन रणनीतिक साझेदारी को गहरा करने के लिए उत्सुक हैं।\n\nमई 2026 में प्रधानमंत्री मोदी की स्वीडन यात्रा के दौरान भारत–स्वीडन संबंध रणनीतिक साझेदारी तक उन्नत हुए। दोनों देश नवाचार, स्वच्छ प्रौद्योगिकी, रक्षा विनिर्माण और स्मार्ट शहरों में सहयोग करते हैं, और 2019 में भारी उद्योग के डीकार्बोनाइज़ेशन हेतु LeadIT पहल शुरू की। एरिक्सन, वोल्वो, IKEA और SKF जैसी कई स्वीडिश कंपनियों की भारत में बड़ी उपस्थिति है। स्वीडन 2024 में NATO में शामिल हुआ।\n\nIB ACIO: उल्फ़ क्रिस्टरसन स्वीडन के प्रधानमंत्री फिर चुने गए (30 नवंबर 2026); मॉडरेट पार्टी; संसद — रिक्सडाग; पहला कार्यकाल — अक्टूबर 2022 से; भारत–स्वीडन — रणनीतिक साझेदारी (मई 2026); संयुक्त पहल — LeadIT (2019); स्वीडन NATO में — 2024।",
+      "question": "What is the name of Sweden's national parliament, which re-elected Ulf Kristersson as Prime Minister?",
+      "question_hi": "उल्फ़ क्रिस्टरसन को फिर प्रधानमंत्री चुनने वाली स्वीडन की राष्ट्रीय संसद का नाम क्या है?",
+      "options": [
+        "Storting",
+        "Eduskunta",
+        "Folketing",
+        "Riksdag"
+      ],
+      "options_hi": [
+        "स्टॉर्टिंग",
+        "एडुस्कुंटा",
+        "फ़ोल्केटिंग",
+        "रिक्सडाग"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Sweden's parliament is the Riksdag, a single-chamber body of 349 members in Stockholm. The other options are the parliaments of its Nordic neighbours, which makes them strong traps: the Storting is Norway's, the Folketing is Denmark's and the Eduskunta is Finland's.",
+      "explanation_hi": "स्वीडन की संसद रिक्सडाग है, जो स्टॉकहोम में 349 सदस्यों वाला एक-सदनीय निकाय है। अन्य विकल्प उसके नॉर्डिक पड़ोसियों की संसदें हैं, इसलिए मज़बूत भ्रम हैं: स्टॉर्टिंग नॉर्वे की, फ़ोल्केटिंग डेनमार्क की और एडुस्कुंटा फ़िनलैंड की संसद है।",
+      "moreInfo": "The Nobel Prizes, except the Peace Prize, are presented in Stockholm on 10 December, the death anniversary of Alfred Nobel; the Peace Prize is presented in Oslo, Norway. Sweden is a constitutional monarchy.",
+      "moreInfo_hi": "शांति पुरस्कार को छोड़कर नोबेल पुरस्कार 10 दिसंबर, अल्फ़्रेड नोबेल की पुण्यतिथि, को स्टॉकहोम में प्रदान किए जाते हैं; शांति पुरस्कार ओस्लो, नॉर्वे में दिया जाता है। स्वीडन एक संवैधानिक राजतंत्र है।",
+      "relatedDate": "2026-12-07"
+    }
+  ]
+}

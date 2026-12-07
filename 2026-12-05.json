@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-05",
+  "editionTitle": "IB ACIO Daily Current Affairs — 5 December 2026",
+  "editionTitle_hi": "आईबी एसीआईओ दैनिक करेंट अफेयर्स — 5 दिसंबर 2026",
+  "articles": [
+    {
+      "id": "1",
+      "category": "Banking & Finance",
+      "category_hi": "बैंकिंग एवं वित्त",
+      "title": "RBI Hikes Repo Rate by 50 Basis Points to 6% as Inflation Crosses Upper Tolerance Limit",
+      "title_hi": "मुद्रास्फीति ऊपरी सहनशीलता सीमा पार करने पर RBI ने रेपो दर 50 आधार अंक बढ़ाकर 6% की",
+      "image": null,
+      "summary": "The RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6% on 4 December 2026 and kept its 'calibrated tightening' stance, after October CPI inflation of 6.09% breached the 6% upper tolerance limit.",
+      "summary_hi": "RBI की मौद्रिक नीति समिति ने 4 दिसंबर 2026 को रेपो दर 50 आधार अंक बढ़ाकर 6% कर दी और 'संतुलित सख़्ती' का रुख बनाए रखा, क्योंकि अक्टूबर की CPI मुद्रास्फीति 6.09% ने 6% की ऊपरी सहनशीलता सीमा पार कर दी।",
+      "content": "The Reserve Bank of India's Monetary Policy Committee (MPC), after meeting from 2 to 4 December 2026, raised the policy repo rate by 50 basis points from 5.50% to 6.00%. The Standing Deposit Facility (SDF) rate is now 5.75%, and the Marginal Standing Facility (MSF) rate and Bank Rate are 6.25%. Governor Sanjay Malhotra said the MPC retained its stance of 'calibrated tightening', adopted in October when the RBI raised rates by 25 basis points.\n\nThe main reason was inflation: retail CPI inflation in October 2026 was 6.09%, above the 6% upper limit of the RBI's target band, with high crude oil prices and a volatile rupee adding pressure. The RBI projected FY27 GDP growth at 7.5% and CPI inflation at 5.3%. Higher repo rates make bank loans such as home and car loans costlier, which cools demand and helps bring prices down.\n\nFor IB ACIO: Decision — repo rate +50 bps to 6.00% (4 Dec 2026); SDF — 5.75%; MSF & Bank Rate — 6.25%; Stance — calibrated tightening; Trigger — October CPI 6.09%; FY27 projections — GDP 7.5%, CPI 5.3%; Governor — Sanjay Malhotra.",
+      "content_hi": "भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति (MPC) ने 2 से 4 दिसंबर 2026 की बैठक के बाद नीतिगत रेपो दर 50 आधार अंक बढ़ाकर 5.50% से 6.00% कर दी। स्थायी जमा सुविधा (SDF) दर अब 5.75% है, और सीमांत स्थायी सुविधा (MSF) दर और बैंक दर 6.25% हैं। गवर्नर संजय मल्होत्रा ने कहा कि MPC ने 'संतुलित सख़्ती' का रुख बनाए रखा है, जो अक्टूबर में अपनाया गया था जब RBI ने दरें 25 आधार अंक बढ़ाई थीं।\n\nमुख्य कारण मुद्रास्फीति थी: अक्टूबर 2026 में खुदरा CPI मुद्रास्फीति 6.09% रही, जो RBI के लक्ष्य दायरे की 6% ऊपरी सीमा से अधिक है, और ऊँची कच्चे तेल की कीमतों तथा अस्थिर रुपये ने दबाव बढ़ाया। RBI ने वित्त वर्ष 2026-27 में GDP वृद्धि 7.5% और CPI मुद्रास्फीति 5.3% अनुमानित की। ऊँची रेपो दरें गृह और वाहन ऋण जैसे बैंक ऋण महँगे करती हैं, जिससे माँग ठंडी होती है और कीमतें घटाने में मदद मिलती है।\n\nIB ACIO: रेपो दर +50 आधार अंक, 6.00% (4 दिसंबर 2026); SDF — 5.75%; MSF और बैंक दर — 6.25%; रुख — संतुलित सख़्ती; कारण — अक्टूबर CPI 6.09%; वित्त वर्ष 2026-27 अनुमान — GDP 7.5%, CPI 5.3%; गवर्नर — संजय मल्होत्रा।",
+      "question": "Since April 2022, which rate forms the floor of the RBI's Liquidity Adjustment Facility corridor, replacing the fixed-rate reverse repo?",
+      "question_hi": "अप्रैल 2022 से कौन सी दर RBI के तरलता समायोजन सुविधा गलियारे का निचला स्तर बनाती है, जिसने स्थिर-दर रिवर्स रेपो की जगह ली?",
+      "options": [
+        "Marginal Standing Facility (MSF) rate",
+        "Bank Rate",
+        "Standing Deposit Facility (SDF) rate",
+        "Cash Reserve Ratio"
+      ],
+      "options_hi": [
+        "सीमांत स्थायी सुविधा (MSF) दर",
+        "बैंक दर",
+        "स्थायी जमा सुविधा (SDF) दर",
+        "नकद आरक्षित अनुपात"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The SDF, introduced in April 2022, lets banks park surplus money with the RBI without collateral, and its rate (now 5.75%, 25 bps below repo) is the corridor's floor. The MSF is the trap — it is the corridor's ceiling (6.25%), the rate at which banks borrow overnight in emergencies. The Bank Rate is aligned with the MSF, and CRR is a reserve requirement, not a corridor rate.",
+      "explanation_hi": "अप्रैल 2022 में शुरू SDF बैंकों को बिना संपार्श्विक RBI के पास अतिरिक्त धन रखने देती है, और इसकी दर (अब 5.75%, रेपो से 25 आधार अंक कम) गलियारे का निचला स्तर है। MSF भ्रम है — यह गलियारे का ऊपरी स्तर (6.25%) है, जिस दर पर बैंक आपात स्थिति में रातोंरात उधार लेते हैं। बैंक दर MSF के बराबर रखी जाती है, और CRR आरक्षित आवश्यकता है, गलियारा दर नहीं।",
+      "moreInfo": "The MPC has six members — three from the RBI, including the Governor who has a casting vote, and three external members appointed by the Centre. The inflation target is 4% CPI with a tolerance band of 2% to 6%.",
+      "moreInfo_hi": "MPC में छह सदस्य हैं — RBI से तीन, जिनमें निर्णायक मत वाले गवर्नर शामिल हैं, और केंद्र द्वारा नियुक्त तीन बाहरी सदस्य। मुद्रास्फीति लक्ष्य 2% से 6% की सहनशीलता सीमा के साथ 4% CPI है।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "2",
+      "category": "Polity & Justice",
+      "category_hi": "राजव्यवस्था एवं न्याय",
+      "title": "President Prorogues Parliament on 4 December After Special Session",
+      "title_hi": "विशेष सत्र के बाद राष्ट्रपति ने 4 दिसंबर को संसद का सत्रावसान किया",
+      "image": null,
+      "summary": "President Droupadi Murmu prorogued both Houses of Parliament on 4 December 2026 under Article 85(2), ending the extended session in which the women's reservation and delimitation bills were passed.",
+      "summary_hi": "राष्ट्रपति द्रौपदी मुर्मु ने 4 दिसंबर 2026 को अनुच्छेद 85(2) के तहत संसद के दोनों सदनों का सत्रावसान किया, जिससे वह विस्तारित सत्र समाप्त हुआ जिसमें महिला आरक्षण और परिसीमन विधेयक पारित हुए।",
+      "content": "President Droupadi Murmu prorogued both Houses of Parliament on 4 December 2026 under Article 85(2) of the Constitution, formally ending the extended session. During the session, Parliament passed the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, providing for a 50% increase in seats and one-third reservation for women in the Lok Sabha and State Assemblies.\n\nProrogation ends a session of Parliament, while adjournment only suspends a sitting for some hours or days within a session. Under Article 85(1), the President must summon Parliament so that no more than six months pass between the last sitting of one session and the first sitting of the next. Usually India has three sessions a year: Budget, Monsoon and Winter.\n\nFor IB ACIO: News — Parliament prorogued (4 Dec 2026) by President Droupadi Murmu; Provision — Article 85(2)(a); Rule — gap between sessions cannot exceed six months (Article 85(1)); Prorogation by — President; Adjournment by — Speaker / Chairman.",
+      "content_hi": "राष्ट्रपति द्रौपदी मुर्मु ने 4 दिसंबर 2026 को संविधान के अनुच्छेद 85(2) के तहत संसद के दोनों सदनों का सत्रावसान किया, जिससे विस्तारित सत्र औपचारिक रूप से समाप्त हुआ। सत्र के दौरान संसद ने संविधान (132वाँ संशोधन) विधेयक, परिसीमन (द्वितीय) विधेयक और केंद्र शासित प्रदेश कानून (संशोधन) द्वितीय विधेयक पारित किए, जो लोकसभा और राज्य विधानसभाओं में 50% सीट वृद्धि और महिलाओं के लिए एक-तिहाई आरक्षण का प्रावधान करते हैं।\n\nसत्रावसान संसद का सत्र समाप्त करता है, जबकि स्थगन सत्र के भीतर किसी बैठक को केवल कुछ घंटों या दिनों के लिए रोकता है। अनुच्छेद 85(1) के तहत राष्ट्रपति को संसद इस प्रकार बुलानी होती है कि एक सत्र की अंतिम बैठक और अगले सत्र की पहली बैठक के बीच छह महीने से अधिक का अंतर न हो। सामान्यतः भारत में वर्ष में तीन सत्र होते हैं: बजट, मानसून और शीतकालीन।\n\nIB ACIO: संसद का सत्रावसान (4 दिसंबर 2026), राष्ट्रपति द्रौपदी मुर्मु; प्रावधान — अनुच्छेद 85(2)(a); नियम — सत्रों के बीच अंतर छह महीने से अधिक नहीं (अनुच्छेद 85(1)); सत्रावसान — राष्ट्रपति; स्थगन — अध्यक्ष / सभापति।",
+      "question": "Who has the power to prorogue the Houses of Parliament?",
+      "question_hi": "संसद के सदनों का सत्रावसान करने की शक्ति किसके पास है?",
+      "options": [
+        "The Speaker of the Lok Sabha",
+        "The Minister of Parliamentary Affairs",
+        "The Prime Minister",
+        "The President of India"
+      ],
+      "options_hi": [
+        "लोकसभा अध्यक्ष",
+        "संसदीय कार्य मंत्री",
+        "प्रधानमंत्री",
+        "भारत के राष्ट्रपति"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Under Article 85(2)(a), the President prorogues the Houses, acting on the advice of the Council of Ministers. The Speaker is the trap — the Speaker (and the Rajya Sabha Chairman) can adjourn a House, including adjourning it sine die, but cannot prorogue it. The Prime Minister and Parliamentary Affairs Minister advise on session dates but do not issue the order.",
+      "explanation_hi": "अनुच्छेद 85(2)(a) के तहत राष्ट्रपति मंत्रिपरिषद की सलाह पर सदनों का सत्रावसान करते हैं। अध्यक्ष भ्रम हैं — अध्यक्ष (और राज्यसभा सभापति) किसी सदन को स्थगित कर सकते हैं, अनिश्चित काल के लिए भी, पर सत्रावसान नहीं कर सकते। प्रधानमंत्री और संसदीय कार्य मंत्री सत्र की तिथियों पर सलाह देते हैं पर आदेश जारी नहीं करते।",
+      "moreInfo": "Under Article 85(2)(b), the President can also dissolve the Lok Sabha; the Rajya Sabha is a permanent House and cannot be dissolved. Bills pending in the Lok Sabha lapse on its dissolution, but not on prorogation.",
+      "moreInfo_hi": "अनुच्छेद 85(2)(b) के तहत राष्ट्रपति लोकसभा को भंग भी कर सकते हैं; राज्यसभा स्थायी सदन है और भंग नहीं की जा सकती। लोकसभा में लंबित विधेयक उसके भंग होने पर व्यपगत होते हैं, सत्रावसान पर नहीं।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "3",
+      "category": "Agriculture",
+      "category_hi": "कृषि",
+      "title": "World Soil Day (5 December): Healthy Soils for Food Security",
+      "title_hi": "विश्व मृदा दिवस (5 दिसंबर): खाद्य सुरक्षा के लिए स्वस्थ मिट्टी",
+      "image": null,
+      "summary": "World Soil Day is observed on 5 December to raise awareness about soil health; in India, the Soil Health Card Scheme helps farmers test their soil and use fertilisers in the right amounts.",
+      "summary_hi": "मृदा स्वास्थ्य के प्रति जागरूकता बढ़ाने हेतु 5 दिसंबर को विश्व मृदा दिवस मनाया जाता है; भारत में मृदा स्वास्थ्य कार्ड योजना किसानों को मिट्टी की जाँच करने और सही मात्रा में उर्वरक उपयोग करने में मदद करती है।",
+      "content": "World Soil Day is observed every year on 5 December, led by the UN Food and Agriculture Organization (FAO), to highlight the importance of healthy soil for food, water and climate. The International Union of Soil Sciences recommended the day in 2002, and the UN General Assembly designated it in 2013; the first official observance was in 2014. The date honours the birthday of the late King Bhumibol Adulyadej of Thailand, who championed the idea.\n\nAbout 95% of our food comes directly or indirectly from soil, yet soils are being degraded by erosion, salinity, loss of organic matter and overuse of chemical fertilisers. India's Soil Health Card Scheme gives farmers a card showing the nutrient status of their soil and the right dose of fertilisers for each crop, helping cut costs and protect land. Natural and organic farming missions also aim to restore soil health.\n\nFor IB ACIO: Day — World Soil Day (5 December; UNGA 2013, first observed 2014); Lead agency — FAO; Honours — King Bhumibol Adulyadej (Thailand); India — Soil Health Card Scheme (launched 2015, Suratgarh, Rajasthan); Soil tests — 12 parameters including N, P, K.",
+      "content_hi": "विश्व मृदा दिवस हर वर्ष 5 दिसंबर को संयुक्त राष्ट्र खाद्य और कृषि संगठन (FAO) के नेतृत्व में भोजन, जल और जलवायु के लिए स्वस्थ मिट्टी के महत्व को उजागर करने हेतु मनाया जाता है। अंतरराष्ट्रीय मृदा विज्ञान संघ ने 2002 में इस दिवस की सिफारिश की, और संयुक्त राष्ट्र महासभा ने 2013 में इसे नामित किया; पहला आधिकारिक आयोजन 2014 में हुआ। यह तिथि थाईलैंड के दिवंगत राजा भूमिबोल अदुल्यदेज के जन्मदिन के सम्मान में है, जिन्होंने इस विचार का समर्थन किया।\n\nहमारा लगभग 95% भोजन प्रत्यक्ष या अप्रत्यक्ष रूप से मिट्टी से आता है, फिर भी कटाव, लवणता, जैविक पदार्थ की कमी और रासायनिक उर्वरकों के अत्यधिक उपयोग से मिट्टी ख़राब हो रही है। भारत की मृदा स्वास्थ्य कार्ड योजना किसानों को उनकी मिट्टी की पोषक स्थिति और हर फसल के लिए उर्वरकों की सही मात्रा बताने वाला कार्ड देती है, जिससे लागत घटती है और भूमि सुरक्षित रहती है। प्राकृतिक और जैविक खेती मिशन भी मृदा स्वास्थ्य बहाल करने का लक्ष्य रखते हैं।\n\nIB ACIO: विश्व मृदा दिवस (5 दिसंबर; संयुक्त राष्ट्र महासभा 2013, पहला आयोजन 2014); FAO; राजा भूमिबोल अदुल्यदेज (थाईलैंड) के सम्मान में; भारत — मृदा स्वास्थ्य कार्ड योजना (2015, सूरतगढ़, राजस्थान); मृदा परीक्षण — N, P, K सहित 12 मानक।",
+      "question": "India's Soil Health Card Scheme was launched in February 2015 at which place?",
+      "question_hi": "भारत की मृदा स्वास्थ्य कार्ड योजना फरवरी 2015 में किस स्थान से शुरू की गई?",
+      "options": [
+        "Suratgarh, Rajasthan",
+        "Anand, Gujarat",
+        "Pusa, Bihar",
+        "Varanasi, Uttar Pradesh"
+      ],
+      "options_hi": [
+        "सूरतगढ़, राजस्थान",
+        "आनंद, गुजरात",
+        "पूसा, बिहार",
+        "वाराणसी, उत्तर प्रदेश"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Soil Health Card Scheme was launched on 19 February 2015 at Suratgarh in Sri Ganganagar district, Rajasthan, where poor soils make nutrient management especially important; 19 February is observed as Soil Health Card Day. Anand is the trap — it is famous for Amul and the White Revolution, not this scheme. Pusa hosts a major agricultural university, and Varanasi is linked to other launches.",
+      "explanation_hi": "मृदा स्वास्थ्य कार्ड योजना 19 फरवरी 2015 को राजस्थान के श्रीगंगानगर ज़िले के सूरतगढ़ से शुरू हुई, जहाँ कमज़ोर मिट्टी के कारण पोषक प्रबंधन विशेष रूप से अहम है; 19 फरवरी मृदा स्वास्थ्य कार्ड दिवस के रूप में मनाया जाता है। आनंद भ्रम है — यह अमूल और श्वेत क्रांति के लिए प्रसिद्ध है, इस योजना के लिए नहीं। पूसा में एक प्रमुख कृषि विश्वविद्यालय है, और वाराणसी अन्य शुभारंभों से जुड़ा है।",
+      "moreInfo": "The scheme is now part of the Rashtriya Krishi Vikas Yojana's Soil Health and Fertility component. The FAO is headquartered in Rome and was founded in 1945.",
+      "moreInfo_hi": "यह योजना अब राष्ट्रीय कृषि विकास योजना के मृदा स्वास्थ्य और उर्वरता घटक का हिस्सा है। FAO का मुख्यालय रोम में है और इसकी स्थापना 1945 में हुई।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "4",
+      "category": "Important Days",
+      "category_hi": "महत्वपूर्ण दिवस",
+      "title": "International Volunteer Day (5 December) Celebrates Citizens Who Serve",
+      "title_hi": "अंतरराष्ट्रीय स्वयंसेवक दिवस (5 दिसंबर) सेवा करने वाले नागरिकों का सम्मान करता है",
+      "image": null,
+      "summary": "International Volunteer Day, observed on 5 December since 1985, honours volunteers worldwide; in India, the National Service Scheme and youth platforms like MY Bharat involve millions of students in community service.",
+      "summary_hi": "1985 से 5 दिसंबर को मनाया जाने वाला अंतरराष्ट्रीय स्वयंसेवक दिवस विश्व भर के स्वयंसेवकों का सम्मान करता है; भारत में राष्ट्रीय सेवा योजना और MY भारत जैसे युवा मंच लाखों विद्यार्थियों को सामुदायिक सेवा से जोड़ते हैं।",
+      "content": "International Volunteer Day (IVD) for Economic and Social Development is observed on 5 December every year. It was designated by the UN General Assembly in 1985 to recognise the work of volunteers and encourage more people to serve their communities. The UN Volunteers (UNV) programme coordinates the day globally.\n\nIn India, the National Service Scheme (NSS), launched in 1969 in Mahatma Gandhi's birth centenary year, involves college and senior-secondary students in activities such as literacy drives, blood donation, cleanliness and disaster relief. The National Cadet Corps (NCC) and the MY Bharat (Mera Yuva Bharat) platform, launched in 2023, also connect young people with volunteering opportunities. Volunteers proved vital during the Covid-19 pandemic and in floods and cyclones.\n\nFor IB ACIO: Day — International Volunteer Day (5 December; UNGA, 1985); Global coordinator — UN Volunteers (UNV); India — NSS (1969, Ministry of Youth Affairs & Sports), motto 'Not Me But You'; MY Bharat — launched 2023 (Rashtriya Ekta Diwas, 31 Oct).",
+      "content_hi": "आर्थिक और सामाजिक विकास हेतु अंतरराष्ट्रीय स्वयंसेवक दिवस (IVD) हर वर्ष 5 दिसंबर को मनाया जाता है। संयुक्त राष्ट्र महासभा ने 1985 में स्वयंसेवकों के कार्य को मान्यता देने और अधिक लोगों को अपने समुदायों की सेवा हेतु प्रोत्साहित करने के लिए इसे नामित किया। संयुक्त राष्ट्र स्वयंसेवक (UNV) कार्यक्रम विश्व स्तर पर इस दिवस का समन्वय करता है।\n\nभारत में महात्मा गांधी के जन्म शताब्दी वर्ष 1969 में शुरू हुई राष्ट्रीय सेवा योजना (NSS) कॉलेज और उच्चतर माध्यमिक विद्यार्थियों को साक्षरता अभियान, रक्तदान, स्वच्छता और आपदा राहत जैसी गतिविधियों से जोड़ती है। राष्ट्रीय कैडेट कोर (NCC) और 2023 में शुरू MY भारत (मेरा युवा भारत) मंच भी युवाओं को स्वयंसेवा के अवसरों से जोड़ते हैं। कोविड-19 महामारी और बाढ़ व चक्रवातों में स्वयंसेवक बेहद अहम साबित हुए।\n\nIB ACIO: अंतरराष्ट्रीय स्वयंसेवक दिवस (5 दिसंबर; संयुक्त राष्ट्र महासभा, 1985); वैश्विक समन्वयक — संयुक्त राष्ट्र स्वयंसेवक (UNV); भारत — NSS (1969, युवा कार्यक्रम और खेल मंत्रालय), आदर्श वाक्य 'नॉट मी बट यू'; MY भारत — 2023 (राष्ट्रीय एकता दिवस, 31 अक्टूबर)।",
+      "question": "What is the motto of India's National Service Scheme (NSS)?",
+      "question_hi": "भारत की राष्ट्रीय सेवा योजना (NSS) का आदर्श वाक्य क्या है?",
+      "options": [
+        "Unity and Discipline",
+        "Not Me But You",
+        "Service Before Self",
+        "Seva Paramo Dharma"
+      ],
+      "options_hi": [
+        "एकता और अनुशासन",
+        "नॉट मी बट यू",
+        "सर्विस बिफ़ोर सेल्फ़",
+        "सेवा परमो धर्मः"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The NSS motto 'Not Me But You' expresses selfless service and putting the community first. 'Unity and Discipline' is the trap — it is the motto of the NCC, the other big student-volunteer body. 'Service Before Self' is the Indian Army's well-known ethos, and 'Seva Paramo Dharma' is the motto of the National Defence Academy.",
+      "explanation_hi": "NSS का आदर्श वाक्य 'नॉट मी बट यू' निःस्वार्थ सेवा और समुदाय को पहले रखने को दर्शाता है। 'एकता और अनुशासन' भ्रम है — यह NCC, दूसरे बड़े छात्र-स्वयंसेवक निकाय, का आदर्श वाक्य है। 'सर्विस बिफ़ोर सेल्फ़' भारतीय सेना का प्रसिद्ध मूल्य है, और 'सेवा परमो धर्मः' राष्ट्रीय रक्षा अकादमी का आदर्श वाक्य है।",
+      "moreInfo": "NSS Day is observed on 24 September, the day the scheme was launched in 1969. The NSS symbol is based on the chariot wheel of the Konark Sun Temple in Odisha.",
+      "moreInfo_hi": "NSS दिवस 24 सितंबर को मनाया जाता है, जिस दिन 1969 में योजना शुरू हुई। NSS का प्रतीक ओडिशा के कोणार्क सूर्य मंदिर के रथ के पहिये पर आधारित है।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "5",
+      "category": "Banking & Finance",
+      "category_hi": "बैंकिंग एवं वित्त",
+      "title": "SEBI Allows FPIs to Trade Physically Settled Commodity Derivatives from June 2027",
+      "title_hi": "SEBI ने FPI को जून 2027 से भौतिक निपटान वाले कमोडिटी डेरिवेटिव में कारोबार की अनुमति दी",
+      "image": null,
+      "summary": "SEBI has allowed Foreign Portfolio Investors to trade physically settled non-agricultural commodity derivatives from 1 June 2027, and approved BSE's derivatives on the MSCI BSE India Index.",
+      "summary_hi": "SEBI ने विदेशी पोर्टफ़ोलियो निवेशकों को 1 जून 2027 से भौतिक निपटान वाले गैर-कृषि कमोडिटी डेरिवेटिव में कारोबार की अनुमति दी है, और MSCI BSE इंडिया इंडेक्स पर BSE के डेरिवेटिव को मंज़ूरी दी है।",
+      "content": "The Securities and Exchange Board of India (SEBI) has allowed Foreign Portfolio Investors (FPIs) to trade physically settled non-agricultural commodity derivatives — such as contracts on metals and energy — from 1 June 2027, with safeguards. Until now, FPIs could trade only cash-settled non-agricultural commodity derivatives. In a physically settled contract, the actual commodity is delivered at expiry, rather than only the price difference being paid.\n\nSEBI also approved BSE's plan to launch monthly futures and options on the MSCI BSE India Index, which covers 165 large- and mid-cap companies and about 85% of India's equity market. More foreign participation is expected to deepen India's commodity markets, improve price discovery and make Indian exchanges more competitive with global ones.\n\nFor IB ACIO: Decision — SEBI allows FPIs in physically settled non-agri commodity derivatives (from 1 June 2027); Earlier — only cash-settled allowed; Also — BSE derivatives on MSCI BSE India Index (165 companies); Commodity market regulator — SEBI (since FMC merger, 2015).",
+      "content_hi": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) ने विदेशी पोर्टफ़ोलियो निवेशकों (FPI) को सुरक्षा उपायों के साथ 1 जून 2027 से भौतिक निपटान वाले गैर-कृषि कमोडिटी डेरिवेटिव — जैसे धातुओं और ऊर्जा के अनुबंध — में कारोबार की अनुमति दी है। अब तक FPI केवल नकद निपटान वाले गैर-कृषि कमोडिटी डेरिवेटिव में कारोबार कर सकते थे। भौतिक निपटान अनुबंध में समाप्ति पर केवल मूल्य अंतर चुकाने के बजाय वास्तविक वस्तु दी जाती है।\n\nSEBI ने MSCI BSE इंडिया इंडेक्स पर मासिक फ़्यूचर्स और ऑप्शंस शुरू करने की BSE की योजना को भी मंज़ूरी दी, जो 165 बड़ी और मध्यम कंपनियों और भारत के इक्विटी बाज़ार के लगभग 85% को कवर करता है। अधिक विदेशी भागीदारी से भारत के कमोडिटी बाज़ार गहरे होने, मूल्य निर्धारण सुधरने और भारतीय एक्सचेंजों के वैश्विक एक्सचेंजों से अधिक प्रतिस्पर्धी बनने की उम्मीद है।\n\nIB ACIO: SEBI ने FPI को भौतिक निपटान वाले गैर-कृषि कमोडिटी डेरिवेटिव की अनुमति दी (1 जून 2027 से); पहले — केवल नकद निपटान; साथ ही — MSCI BSE इंडिया इंडेक्स पर BSE डेरिवेटिव (165 कंपनियाँ); कमोडिटी बाज़ार नियामक — SEBI (2015 में FMC विलय के बाद से)।",
+      "question": "Which regulator of India's commodity futures markets was merged with SEBI in 2015?",
+      "question_hi": "भारत के कमोडिटी वायदा बाज़ारों के किस नियामक का 2015 में SEBI में विलय हुआ?",
+      "options": [
+        "Insurance Regulatory and Development Authority of India",
+        "Pension Fund Regulatory and Development Authority",
+        "Forward Markets Commission",
+        "Competition Commission of India"
+      ],
+      "options_hi": [
+        "भारतीय बीमा विनियामक और विकास प्राधिकरण",
+        "पेंशन निधि विनियामक और विकास प्राधिकरण",
+        "वायदा बाज़ार आयोग",
+        "भारतीय प्रतिस्पर्धा आयोग"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Forward Markets Commission (FMC), set up in 1953, regulated commodity futures until it was merged with SEBI in September 2015, making SEBI the single regulator for securities and commodity derivatives. IRDAI and PFRDA are the traps — they are other financial regulators (insurance and pensions) that still exist separately. The CCI deals with competition and mergers.",
+      "explanation_hi": "1953 में स्थापित वायदा बाज़ार आयोग (FMC) ने सितंबर 2015 में SEBI में विलय तक कमोडिटी वायदा को विनियमित किया, जिससे SEBI प्रतिभूतियों और कमोडिटी डेरिवेटिव का एकल नियामक बना। IRDAI और PFRDA भ्रम हैं — ये अन्य वित्तीय नियामक (बीमा और पेंशन) हैं जो अब भी अलग से मौजूद हैं। CCI प्रतिस्पर्धा और विलयों से संबंधित है।",
+      "moreInfo": "India's main commodity exchanges are MCX (Multi Commodity Exchange) and NCDEX, which focuses on agricultural commodities. SEBI is headquartered in Mumbai and was given statutory status in 1992.",
+      "moreInfo_hi": "भारत के मुख्य कमोडिटी एक्सचेंज MCX (मल्टी कमोडिटी एक्सचेंज) और कृषि वस्तुओं पर केंद्रित NCDEX हैं। SEBI का मुख्यालय मुंबई में है और इसे 1992 में वैधानिक दर्जा मिला।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "6",
+      "category": "International",
+      "category_hi": "अंतरराष्ट्रीय",
+      "title": "Israel Conducts First Flight Test of Arrow 4 Missile Interceptor",
+      "title_hi": "इज़राइल ने एरो 4 मिसाइल इंटरसेप्टर का पहला उड़ान परीक्षण किया",
+      "image": null,
+      "summary": "Israel's Ministry of Defence and Israel Aerospace Industries conducted the first flight test of the Arrow 4 interceptor, designed to destroy ballistic missiles including outside the atmosphere, as the upper tier of Israel's air defence.",
+      "summary_hi": "इज़राइल के रक्षा मंत्रालय और इज़राइल एयरोस्पेस इंडस्ट्रीज़ ने एरो 4 इंटरसेप्टर का पहला उड़ान परीक्षण किया, जो वायुमंडल के बाहर सहित बैलिस्टिक मिसाइलों को नष्ट करने हेतु इज़राइल की वायु रक्षा के ऊपरी स्तर के रूप में बनाया गया है।",
+      "content": "Israel's Ministry of Defence and Israel Aerospace Industries (IAI) carried out the first flight test of the Arrow 4 interceptor missile, announced at DefenseTech Week in Tel Aviv on 2–3 December 2026. The programme began in 2021 and is being developed jointly with the US Missile Defense Agency as the successor to Arrow 2, to intercept advanced ballistic missiles, including outside the Earth's atmosphere.\n\nIsrael uses a multi-layered air defence system: Iron Dome for short-range rockets, David's Sling for medium-range threats, Arrow 2 and Arrow 3 for long-range ballistic missiles, and the laser-based Iron Beam for drones and rockets at low cost. India is building its own layered defence, including the indigenous Ballistic Missile Defence programme and the Mission Sudarshan Chakra vision announced in 2025.\n\nFor IB ACIO: Test — first flight of Arrow 4 interceptor (Israel, Dec 2026); Developers — Israel MoD, IAI, with US Missile Defense Agency; Successor to — Arrow 2; Israel's layers — Iron Dome (short), David's Sling (medium), Arrow (long/exo-atmospheric), Iron Beam (laser).",
+      "content_hi": "इज़राइल के रक्षा मंत्रालय और इज़राइल एयरोस्पेस इंडस्ट्रीज़ (IAI) ने एरो 4 इंटरसेप्टर मिसाइल का पहला उड़ान परीक्षण किया, जिसकी घोषणा 2–3 दिसंबर 2026 को तेल अवीव में डिफ़ेंसटेक वीक में हुई। कार्यक्रम 2021 में शुरू हुआ और इसे एरो 2 के उत्तराधिकारी के रूप में अमेरिकी मिसाइल रक्षा एजेंसी के साथ मिलकर विकसित किया जा रहा है, ताकि पृथ्वी के वायुमंडल के बाहर सहित उन्नत बैलिस्टिक मिसाइलों को रोका जा सके।\n\nइज़राइल बहु-स्तरीय वायु रक्षा प्रणाली का उपयोग करता है: कम दूरी के रॉकेटों के लिए आयरन डोम, मध्यम दूरी के ख़तरों के लिए डेविड्स स्लिंग, लंबी दूरी की बैलिस्टिक मिसाइलों के लिए एरो 2 और एरो 3, और कम लागत पर ड्रोन व रॉकेटों के लिए लेज़र-आधारित आयरन बीम। भारत भी अपनी स्तरित रक्षा बना रहा है, जिसमें स्वदेशी बैलिस्टिक मिसाइल रक्षा कार्यक्रम और 2025 में घोषित मिशन सुदर्शन चक्र दृष्टिकोण शामिल हैं।\n\nIB ACIO: एरो 4 इंटरसेप्टर की पहली उड़ान (इज़राइल, दिसंबर 2026); इज़राइल रक्षा मंत्रालय, IAI, अमेरिकी मिसाइल रक्षा एजेंसी के साथ; एरो 2 का उत्तराधिकारी; इज़राइल की परतें — आयरन डोम (कम दूरी), डेविड्स स्लिंग (मध्यम), एरो (लंबी दूरी/वायुमंडल के बाहर), आयरन बीम (लेज़र)।",
+      "question": "In Israel's multi-layered air defence, which system is designed mainly to intercept short-range rockets and artillery shells?",
+      "question_hi": "इज़राइल की बहु-स्तरीय वायु रक्षा में कौन सी प्रणाली मुख्यतः कम दूरी के रॉकेटों और तोप के गोलों को रोकने हेतु बनी है?",
+      "options": [
+        "Arrow 3",
+        "Arrow 4",
+        "David's Sling",
+        "Iron Dome"
+      ],
+      "options_hi": [
+        "एरो 3",
+        "एरो 4",
+        "डेविड्स स्लिंग",
+        "आयरन डोम"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Iron Dome, in service since 2011, is the lowest tier, built to stop short-range rockets and shells fired at towns. David's Sling is the trap — it is the next tier up, handling medium-range rockets and cruise missiles. Arrow 3 and Arrow 4 are at the top, intercepting long-range ballistic missiles high in or above the atmosphere.",
+      "explanation_hi": "2011 से सेवा में आयरन डोम सबसे निचला स्तर है, जो कस्बों पर दागे गए कम दूरी के रॉकेटों और गोलों को रोकने हेतु बना है। डेविड्स स्लिंग भ्रम है — यह उससे ऊपर का स्तर है, जो मध्यम दूरी के रॉकेट और क्रूज़ मिसाइलें संभालता है। एरो 3 और एरो 4 सबसे ऊपर हैं, जो लंबी दूरी की बैलिस्टिक मिसाइलों को वायुमंडल में ऊँचाई पर या उसके ऊपर रोकते हैं।",
+      "moreInfo": "India and Israel jointly developed the Barak-8 / MRSAM surface-to-air missile system, used by the Indian Navy, Army and Air Force. India also operates the Russian S-400, called 'Sudarshan Chakra' in Indian service.",
+      "moreInfo_hi": "भारत और इज़राइल ने मिलकर बराक-8 / MRSAM सतह से हवा में मार करने वाली मिसाइल प्रणाली विकसित की, जिसका उपयोग भारतीय नौसेना, थल सेना और वायु सेना करती हैं। भारत रूसी S-400 भी संचालित करता है, जिसे भारतीय सेवा में 'सुदर्शन चक्र' कहा जाता है।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "7",
+      "category": "Health",
+      "category_hi": "स्वास्थ्य",
+      "title": "IndiaAI Mission and National Cancer Grid Launch Second Cancer AI & Technology Challenge (CATCH 2.0)",
+      "title_hi": "इंडियाAI मिशन और राष्ट्रीय कैंसर ग्रिड ने दूसरा कैंसर AI और प्रौद्योगिकी चैलेंज (CATCH 2.0) शुरू किया",
+      "image": null,
+      "summary": "CATCH 2.0, launched on 1 December 2026 at Tata Memorial Hospital, Mumbai, will fund up to 10 teams with grants of up to ₹50 lakh each to test and deploy AI tools for cancer care in hospitals of the National Cancer Grid.",
+      "summary_hi": "1 दिसंबर 2026 को टाटा मेमोरियल अस्पताल, मुंबई में शुरू CATCH 2.0 राष्ट्रीय कैंसर ग्रिड के अस्पतालों में कैंसर देखभाल हेतु AI उपकरणों के परीक्षण और उपयोग के लिए अधिकतम 10 टीमों को ₹50 लाख तक का अनुदान देगा।",
+      "content": "The IndiaAI Mission, the National Cancer Grid (NCG) and the NCG–Koita Centre for Digital Oncology launched the second edition of the Cancer AI and Technology Challenge (CATCH 2.0) on 1 December 2026 at the NCG Annual Meeting at Tata Memorial Hospital, Mumbai. Up to 10 teams will be selected to run pilots of AI solutions in NCG hospitals, with grants of up to ₹50 lakh each paid in two milestone-based instalments. ICMR's National Institute for Research in Digital Health will provide scientific oversight.\n\nThis edition focuses on solutions that are already fairly mature (Technology Readiness Level 5 or above) and ready for clinical testing, such as AI tools that read scans and pathology slides or help plan treatment. India has over 15 lakh new cancer cases a year, and AI can help overburdened doctors detect cancer earlier, especially in smaller cities with few specialists.\n\nFor IB ACIO: Initiative — CATCH 2.0 (launched 1 Dec 2026, Tata Memorial Hospital, Mumbai); Partners — IndiaAI Mission, National Cancer Grid, NCG–Koita Centre; Support — up to ₹50 lakh per team, up to 10 teams; Oversight — ICMR-NIRDH; Focus — clinical validation of AI cancer tools.",
+      "content_hi": "इंडियाAI मिशन, राष्ट्रीय कैंसर ग्रिड (NCG) और NCG–कोइटा डिजिटल ऑन्कोलॉजी केंद्र ने 1 दिसंबर 2026 को टाटा मेमोरियल अस्पताल, मुंबई में NCG की वार्षिक बैठक में कैंसर AI और प्रौद्योगिकी चैलेंज (CATCH 2.0) का दूसरा संस्करण शुरू किया। NCG अस्पतालों में AI समाधानों के पायलट चलाने हेतु अधिकतम 10 टीमें चुनी जाएँगी, जिन्हें दो उपलब्धि-आधारित किस्तों में ₹50 लाख तक का अनुदान मिलेगा। ICMR का राष्ट्रीय डिजिटल स्वास्थ्य अनुसंधान संस्थान वैज्ञानिक निगरानी करेगा।\n\nयह संस्करण उन समाधानों पर केंद्रित है जो पहले से काफ़ी परिपक्व (प्रौद्योगिकी तत्परता स्तर 5 या अधिक) और नैदानिक परीक्षण के लिए तैयार हैं, जैसे स्कैन और पैथोलॉजी स्लाइड पढ़ने या उपचार योजना में मदद करने वाले AI उपकरण। भारत में हर वर्ष 15 लाख से अधिक नए कैंसर मामले आते हैं, और AI अत्यधिक कार्यभार वाले डॉक्टरों को, विशेषकर कम विशेषज्ञों वाले छोटे शहरों में, कैंसर का जल्दी पता लगाने में मदद कर सकता है।\n\nIB ACIO: CATCH 2.0 (1 दिसंबर 2026, टाटा मेमोरियल अस्पताल, मुंबई); इंडियाAI मिशन, राष्ट्रीय कैंसर ग्रिड, NCG–कोइटा केंद्र; प्रति टीम ₹50 लाख तक, अधिकतम 10 टीमें; निगरानी — ICMR-NIRDH; AI कैंसर उपकरणों का नैदानिक सत्यापन।",
+      "question": "Tata Memorial Centre, Mumbai, which coordinates the National Cancer Grid, functions under which department of the Government of India?",
+      "question_hi": "राष्ट्रीय कैंसर ग्रिड का समन्वय करने वाला टाटा मेमोरियल केंद्र, मुंबई भारत सरकार के किस विभाग के अधीन कार्य करता है?",
+      "options": [
+        "Department of Atomic Energy",
+        "Department of Health and Family Welfare",
+        "Department of Biotechnology",
+        "Department of Health Research (ICMR)"
+      ],
+      "options_hi": [
+        "परमाणु ऊर्जा विभाग",
+        "स्वास्थ्य और परिवार कल्याण विभाग",
+        "जैव प्रौद्योगिकी विभाग",
+        "स्वास्थ्य अनुसंधान विभाग (ICMR)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Tata Memorial Centre has been a grant-in-aid institution of the Department of Atomic Energy since 1962, because radiation is central to cancer diagnosis and treatment. The Health Ministry is the trap — it runs most public hospitals, but not Tata Memorial. DBT and ICMR fund research, and ICMR's institute supports CATCH, but neither runs the centre.",
+      "explanation_hi": "टाटा मेमोरियल केंद्र 1962 से परमाणु ऊर्जा विभाग का अनुदान-प्राप्त संस्थान है, क्योंकि विकिरण कैंसर निदान और उपचार का केंद्रीय हिस्सा है। स्वास्थ्य मंत्रालय भ्रम है — वह अधिकांश सरकारी अस्पताल चलाता है, पर टाटा मेमोरियल नहीं। DBT और ICMR अनुसंधान का वित्तपोषण करते हैं, और ICMR का संस्थान CATCH में सहयोग करता है, पर कोई भी केंद्र नहीं चलाता।",
+      "moreInfo": "The National Cancer Grid, created in 2012, links over 300 cancer centres to standardise treatment across India. The IndiaAI Mission was approved in March 2024 with an outlay of about ₹10,372 crore.",
+      "moreInfo_hi": "2012 में बना राष्ट्रीय कैंसर ग्रिड पूरे भारत में उपचार को मानकीकृत करने हेतु 300 से अधिक कैंसर केंद्रों को जोड़ता है। इंडियाAI मिशन को मार्च 2024 में लगभग ₹10,372 करोड़ के परिव्यय के साथ मंज़ूरी मिली।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "8",
+      "category": "States",
+      "category_hi": "राज्य",
+      "title": "ADB Approves $92.1 Million Loan for Urban Infrastructure in Eight Nagaland Towns",
+      "title_hi": "ADB ने नागालैंड के आठ शहरों में शहरी अवसंरचना हेतु 9.21 करोड़ डॉलर का ऋण मंज़ूर किया",
+      "image": null,
+      "summary": "The Asian Development Bank approved a USD 92.1 million loan on 2 December 2026 to improve urban infrastructure in eight district headquarters towns of Nagaland, benefiting over 4.5 lakh residents.",
+      "summary_hi": "एशियाई विकास बैंक ने 2 दिसंबर 2026 को नागालैंड के आठ ज़िला मुख्यालय शहरों में शहरी अवसंरचना सुधारने हेतु 9.21 करोड़ डॉलर का ऋण मंज़ूर किया, जिससे 4.5 लाख से अधिक निवासियों को लाभ होगा।",
+      "content": "The Asian Development Bank (ADB) approved a loan of USD 92.1 million on 2 December 2026 to improve urban infrastructure and services in eight district headquarters towns of Nagaland: Kohima, Dimapur, Chümoukedima, Mokokchung, Wokha, Mon, Tuensang and Zunheboto. The project is expected to benefit more than 4.5 lakh residents and is aligned with the state's Nagaland Vision 2047.\n\nThe project will support better water supply, drainage, roads and solid waste management, and strengthen town planning and municipal finances. Hill towns in the North-East face special challenges, such as steep slopes, landslides and heavy rainfall, which make urban services costlier to build. Better towns can attract investment and reduce migration out of the state.\n\nFor IB ACIO: Loan — USD 92.1 million, ADB (approved 2 Dec 2026); Purpose — urban infrastructure in 8 Nagaland towns; Towns — Kohima, Dimapur, Chümoukedima, Mokokchung, Wokha, Mon, Tuensang, Zunheboto; Beneficiaries — 4.5 lakh+; ADB — HQ Manila, founded 1966.",
+      "content_hi": "एशियाई विकास बैंक (ADB) ने 2 दिसंबर 2026 को नागालैंड के आठ ज़िला मुख्यालय शहरों — कोहिमा, दीमापुर, चुमौकेदिमा, मोकोकचुंग, वोखा, मोन, त्वेनसांग और ज़ुन्हेबोटो — में शहरी अवसंरचना और सेवाओं में सुधार हेतु 9.21 करोड़ डॉलर का ऋण मंज़ूर किया। परियोजना से 4.5 लाख से अधिक निवासियों को लाभ होने की उम्मीद है और यह राज्य के नागालैंड विज़न 2047 के अनुरूप है।\n\nपरियोजना बेहतर जल आपूर्ति, जल निकासी, सड़कों और ठोस अपशिष्ट प्रबंधन में मदद करेगी, और नगर नियोजन व नगरपालिका वित्त को मज़बूत करेगी। पूर्वोत्तर के पहाड़ी शहरों के सामने खड़ी ढलानों, भूस्खलन और भारी वर्षा जैसी विशेष चुनौतियाँ हैं, जो शहरी सेवाओं का निर्माण महँगा बनाती हैं। बेहतर शहर निवेश आकर्षित कर सकते हैं और राज्य से पलायन घटा सकते हैं।\n\nIB ACIO: 9.21 करोड़ डॉलर ऋण, ADB (2 दिसंबर 2026 को मंज़ूर); नागालैंड के 8 शहरों में शहरी अवसंरचना; कोहिमा, दीमापुर, चुमौकेदिमा, मोकोकचुंग, वोखा, मोन, त्वेनसांग, ज़ुन्हेबोटो; 4.5 लाख+ लाभार्थी; ADB — मुख्यालय मनीला, स्थापना 1966।",
+      "question": "Where is the headquarters of the Asian Development Bank (ADB)?",
+      "question_hi": "एशियाई विकास बैंक (ADB) का मुख्यालय कहाँ है?",
+      "options": [
+        "Beijing, China",
+        "Manila, Philippines",
+        "Tokyo, Japan",
+        "Singapore"
+      ],
+      "options_hi": [
+        "बीजिंग, चीन",
+        "मनीला, फ़िलीपींस",
+        "टोक्यो, जापान",
+        "सिंगापुर"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ADB, founded in 1966, is headquartered in Manila (Mandaluyong), Philippines; India is a founding member and one of its largest borrowers. Beijing is the trap — it hosts the Asian Infrastructure Investment Bank (AIIB), a different lender set up in 2016. Japan is ADB's joint-largest shareholder with the USA, and every ADB President so far has been Japanese, but the bank is not based in Tokyo.",
+      "explanation_hi": "1966 में स्थापित ADB का मुख्यालय मनीला (मांडलुयोंग), फ़िलीपींस में है; भारत इसका संस्थापक सदस्य और सबसे बड़े उधारकर्ताओं में है। बीजिंग भ्रम है — वहाँ 2016 में स्थापित एक अलग ऋणदाता, एशियाई अवसंरचना निवेश बैंक (AIIB), है। जापान अमेरिका के साथ ADB का संयुक्त रूप से सबसे बड़ा शेयरधारक है, और अब तक ADB के सभी अध्यक्ष जापानी रहे हैं, पर बैंक टोक्यो में स्थित नहीं है।",
+      "moreInfo": "The New Development Bank, set up by BRICS countries, is headquartered in Shanghai; its first president was India's K.V. Kamath. Kohima is the capital of Nagaland, while Dimapur is its largest commercial hub.",
+      "moreInfo_hi": "BRICS देशों द्वारा स्थापित न्यू डेवलपमेंट बैंक का मुख्यालय शंघाई में है; इसके पहले अध्यक्ष भारत के के वी कामत थे। कोहिमा नागालैंड की राजधानी है, जबकि दीमापुर इसका सबसे बड़ा व्यावसायिक केंद्र है।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "9",
+      "category": "Banking & Finance",
+      "category_hi": "बैंकिंग एवं वित्त",
+      "title": "RBI Approves Bandhan Mutual Fund Acquiring Up to 9.99% Stake in DCB Bank",
+      "title_hi": "RBI ने बंधन म्यूचुअल फंड को DCB बैंक में 9.99% तक हिस्सेदारी लेने की मंज़ूरी दी",
+      "image": null,
+      "summary": "The Reserve Bank of India has allowed Bandhan Mutual Fund to acquire up to 9.99% of DCB Bank; the stake must be bought within one year or the approval will lapse.",
+      "summary_hi": "भारतीय रिज़र्व बैंक ने बंधन म्यूचुअल फंड को DCB बैंक की 9.99% तक हिस्सेदारी लेने की अनुमति दी है; हिस्सेदारी एक वर्ष के भीतर ख़रीदनी होगी, अन्यथा मंज़ूरी व्यपगत हो जाएगी।",
+      "content": "The RBI has approved Bandhan Mutual Fund's proposal to acquire up to 9.99% of the paid-up share capital or voting rights of DCB Bank. The acquisition must be completed within one year of the approval letter, or the approval lapses, and must comply with the Banking Regulation Act, 1949, FEMA, 1999 and SEBI rules. Bandhan Mutual Fund was earlier known as IDFC Mutual Fund and was renamed in 2023 after Bandhan Financial Holdings acquired it.\n\nThis follows similar RBI approvals in recent weeks, such as SBI Mutual Fund's for up to 9.99% in South Indian Bank. Mutual funds are increasingly large investors in Indian banks because of strong inflows from retail investors through SIPs. Any acquisition of 5% or more in a bank needs the RBI's prior approval to ensure bank owners are fit and proper.\n\nFor IB ACIO: Approval — Bandhan MF to acquire up to 9.99% in DCB Bank (Dec 2026); Validity — 1 year; Bandhan MF — formerly IDFC MF (renamed 2023); DCB Bank — HQ Mumbai, promoter Aga Khan Fund for Economic Development; Rule — prior RBI approval for 5% or more.",
+      "content_hi": "RBI ने बंधन म्यूचुअल फंड के DCB बैंक की चुकता शेयर पूँजी या मतदान अधिकारों का 9.99% तक अधिग्रहण करने के प्रस्ताव को मंज़ूरी दी है। अधिग्रहण स्वीकृति पत्र के एक वर्ष के भीतर पूरा करना होगा, अन्यथा मंज़ूरी व्यपगत होगी, और इसे बैंकिंग विनियमन अधिनियम, 1949, FEMA, 1999 और SEBI नियमों का पालन करना होगा। बंधन म्यूचुअल फंड पहले IDFC म्यूचुअल फंड कहलाता था और बंधन फ़ाइनेंशियल होल्डिंग्स द्वारा अधिग्रहण के बाद 2023 में इसका नाम बदला गया।\n\nयह हाल के हफ़्तों में ऐसी ही RBI मंज़ूरियों के बाद आया है, जैसे SBI म्यूचुअल फंड को साउथ इंडियन बैंक में 9.99% तक की मंज़ूरी। SIP के माध्यम से खुदरा निवेशकों के मज़बूत निवेश के कारण म्यूचुअल फंड भारतीय बैंकों में तेज़ी से बड़े निवेशक बन रहे हैं। किसी बैंक में 5% या अधिक के अधिग्रहण हेतु RBI की पूर्व मंज़ूरी चाहिए, ताकि बैंक मालिक उपयुक्त और योग्य हों।\n\nIB ACIO: बंधन MF को DCB बैंक में 9.99% तक की मंज़ूरी (दिसंबर 2026); वैधता — 1 वर्ष; बंधन MF — पूर्व में IDFC MF (2023 में नाम बदला); DCB बैंक — मुख्यालय मुंबई, प्रवर्तक आगा ख़ान फ़ंड फ़ॉर इकोनॉमिक डेवलपमेंट; नियम — 5% या अधिक हेतु RBI की पूर्व मंज़ूरी।",
+      "question": "DCB Bank, in which Bandhan Mutual Fund will buy a stake, is promoted by which entity?",
+      "question_hi": "DCB बैंक, जिसमें बंधन म्यूचुअल फंड हिस्सेदारी ख़रीदेगा, का प्रवर्तक कौन है?",
+      "options": [
+        "Tata Sons",
+        "Bandhan Financial Holdings",
+        "Aga Khan Fund for Economic Development",
+        "Housing Development Finance Corporation"
+      ],
+      "options_hi": [
+        "टाटा संस",
+        "बंधन फ़ाइनेंशियल होल्डिंग्स",
+        "आगा ख़ान फ़ंड फ़ॉर इकोनॉमिक डेवलपमेंट",
+        "हाउसिंग डेवलपमेंट फ़ाइनेंस कॉर्पोरेशन"
+      ],
+      "correctAnswer": 2,
+      "explanation": "DCB Bank (formerly Development Credit Bank) is promoted by the Aga Khan Fund for Economic Development (AKFED), which holds a significant stake. Bandhan Financial Holdings is the trap — it owns Bandhan Bank and Bandhan Mutual Fund, the buyer here, not DCB. Tata Sons does not own a bank, and HDFC Ltd merged into HDFC Bank in 2023.",
+      "explanation_hi": "DCB बैंक (पूर्व में डेवलपमेंट क्रेडिट बैंक) का प्रवर्तक आगा ख़ान फ़ंड फ़ॉर इकोनॉमिक डेवलपमेंट (AKFED) है, जिसके पास बड़ी हिस्सेदारी है। बंधन फ़ाइनेंशियल होल्डिंग्स भ्रम है — वह बंधन बैंक और बंधन म्यूचुअल फंड, यहाँ ख़रीदार, की मालिक है, DCB की नहीं। टाटा संस के पास कोई बैंक नहीं है, और HDFC लिमिटेड 2023 में HDFC बैंक में विलय हो गया।",
+      "moreInfo": "Bandhan Bank began as a microfinance institution in Kolkata and became a universal bank in 2015. Mutual funds in India are regulated by SEBI, and the industry body is AMFI.",
+      "moreInfo_hi": "बंधन बैंक कोलकाता में एक सूक्ष्म वित्त संस्थान के रूप में शुरू हुआ और 2015 में सार्वभौमिक बैंक बना। भारत में म्यूचुअल फंड SEBI द्वारा विनियमित हैं, और उद्योग निकाय AMFI है।",
+      "relatedDate": "2026-12-05"
+    },
+    {
+      "id": "10",
+      "category": "Sports",
+      "category_hi": "खेल",
+      "title": "Pankaj Advani Becomes First Indian to Win the Crucible Cup",
+      "title_hi": "पंकज आडवाणी क्रूसिबल कप जीतने वाले पहले भारतीय बने",
+      "image": null,
+      "summary": "Cue sports legend Pankaj Advani won the Crucible Cup 2026 in Reading, UK, beating Malta's Tony Drago 6–0 in the final on 25 November, becoming the first Indian to win the title; India will host the event in 2027.",
+      "summary_hi": "क्यू खेलों के दिग्गज पंकज आडवाणी ने 25 नवंबर को रीडिंग, ब्रिटेन में फ़ाइनल में माल्टा के टोनी ड्रैगो को 6–0 से हराकर क्रूसिबल कप 2026 जीता और यह खिताब जीतने वाले पहले भारतीय बने; भारत 2027 में इसकी मेज़बानी करेगा।",
+      "content": "Pankaj Advani won the Crucible Cup 2026, beating Malta's Tony Drago 6–0 in the final in Reading, United Kingdom, on 25 November 2026, to become the first Indian to win the title. The event used the fast 'Snooker 900' format, with 20 seconds per shot and frames capped at 15 minutes. India will host the Crucible Cup in 2027, the first time it will be held in the country.\n\nAdvani, from Bengaluru, is one of India's most decorated sportspersons, with more than 25 world titles in billiards and snooker across formats. He has received the Arjuna Award, the Major Dhyan Chand Khel Ratna (then Rajiv Gandhi Khel Ratna) and the Padma Bhushan. His success has kept cue sports popular in India, a sport with a long tradition in the country.\n\nFor IB ACIO: Event — Crucible Cup 2026, Reading, UK; Winner — Pankaj Advani (first Indian), beat Tony Drago (Malta) 6–0; Format — Snooker 900; Next host — India (2027); Advani — 25+ world titles, Padma Bhushan, Khel Ratna.",
+      "content_hi": "पंकज आडवाणी ने 25 नवंबर 2026 को रीडिंग, ब्रिटेन में फ़ाइनल में माल्टा के टोनी ड्रैगो को 6–0 से हराकर क्रूसिबल कप 2026 जीता और यह खिताब जीतने वाले पहले भारतीय बने। प्रतियोगिता में तेज़ 'स्नूकर 900' प्रारूप था, जिसमें प्रति शॉट 20 सेकंड और फ़्रेम की अधिकतम अवधि 15 मिनट थी। भारत 2027 में क्रूसिबल कप की मेज़बानी करेगा, जो देश में पहली बार होगा।\n\nबेंगलुरु के आडवाणी भारत के सबसे सफल खिलाड़ियों में हैं, जिन्होंने विभिन्न प्रारूपों में बिलियर्ड्स और स्नूकर में 25 से अधिक विश्व खिताब जीते हैं। उन्हें अर्जुन पुरस्कार, मेजर ध्यानचंद खेल रत्न (तब राजीव गांधी खेल रत्न) और पद्म भूषण मिल चुके हैं। उनकी सफलता ने भारत में क्यू खेलों को लोकप्रिय बनाए रखा है, जिनकी देश में लंबी परंपरा है।\n\nIB ACIO: क्रूसिबल कप 2026, रीडिंग, ब्रिटेन; विजेता — पंकज आडवाणी (पहले भारतीय), टोनी ड्रैगो (माल्टा) को 6–0 से हराया; प्रारूप — स्नूकर 900; अगला मेज़बान — भारत (2027); आडवाणी — 25+ विश्व खिताब, पद्म भूषण, खेल रत्न।",
+      "question": "Who became India's first world champion in billiards, winning the World Amateur Billiards Championship in 1958?",
+      "question_hi": "1958 में विश्व शौकिया बिलियर्ड्स चैंपियनशिप जीतकर बिलियर्ड्स में भारत के पहले विश्व चैंपियन कौन बने?",
+      "options": [
+        "Michael Ferreira",
+        "Pankaj Advani",
+        "Geet Sethi",
+        "Wilson Jones"
+      ],
+      "options_hi": [
+        "माइकल फ़रेरा",
+        "पंकज आडवाणी",
+        "गीत सेठी",
+        "विल्सन जोन्स"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Wilson Jones won the World Amateur Billiards Championship in 1958, becoming India's first world champion in billiards. Michael Ferreira is the trap — he was also a famous world amateur billiards champion, but later, in 1977. Geet Sethi won multiple world titles from the 1980s, and Pankaj Advani is the modern great.",
+      "explanation_hi": "विल्सन जोन्स ने 1958 में विश्व शौकिया बिलियर्ड्स चैंपियनशिप जीती और बिलियर्ड्स में भारत के पहले विश्व चैंपियन बने। माइकल फ़रेरा भ्रम हैं — वे भी प्रसिद्ध विश्व शौकिया बिलियर्ड्स चैंपियन थे, पर बाद में, 1977 में। गीत सेठी ने 1980 के दशक से कई विश्व खिताब जीते, और पंकज आडवाणी आधुनिक दिग्गज हैं।",
+      "moreInfo": "Snooker is believed to have been invented by British Army officers in Jabalpur, India, in 1875. The Billiards and Snooker Federation of India governs cue sports in the country.",
+      "moreInfo_hi": "माना जाता है कि स्नूकर का आविष्कार 1875 में भारत के जबलपुर में ब्रिटिश सेना के अधिकारियों ने किया। भारतीय बिलियर्ड्स और स्नूकर महासंघ देश में क्यू खेलों का संचालन करता है।",
+      "relatedDate": "2026-12-05"
+    }
+  ]
+}
