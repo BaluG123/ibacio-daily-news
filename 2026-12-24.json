@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-24",
+  "editionTitle": "IB ACIO Daily Current Affairs — 24 December 2026",
+  "editionTitle_hi": "आईबी एसीआईओ दैनिक करेंट अफेयर्स — 24 दिसंबर 2026",
+  "articles": [
+    {
+      "id": "1",
+      "category": "Infrastructure & Energy",
+      "category_hi": "अवसंरचना एवं ऊर्जा",
+      "title": "India Targets 100 GW Nuclear Power by 2047; Capacity to Reach About 22 GW by 2031-32",
+      "title_hi": "भारत का 2047 तक 100 गीगावाट परमाणु ऊर्जा का लक्ष्य; 2031-32 तक क्षमता लगभग 22 गीगावाट होगी",
+      "image": null,
+      "summary": "Minister Dr Jitendra Singh told the Lok Sabha on 23 December 2026 that India aims for 100 GW of nuclear capacity by 2047 under the Nuclear Energy Mission, up from 8.78 GW today and about 22 GW by 2031-32.",
+      "summary_hi": "मंत्री डॉ जितेंद्र सिंह ने 23 दिसंबर 2026 को लोकसभा को बताया कि भारत का लक्ष्य परमाणु ऊर्जा मिशन के तहत 2047 तक 100 गीगावाट परमाणु क्षमता है, जो आज 8.78 गीगावाट है और 2031-32 तक लगभग 22 गीगावाट होगी।",
+      "content": "In a written reply in the Lok Sabha on 23 December 2026, Minister of State Dr Jitendra Singh said India aims to reach 100 GW of nuclear power capacity by 2047 under the Nuclear Energy Mission. Installed capacity today is 8.78 GW and is expected to rise to about 22 GW by 2031-32. Kudankulam units 3 and 4 are expected in 2027-28 and units 5 and 6 in 2029-30, and the 500 MW Prototype Fast Breeder Reactor is targeted for 2027.\n\nNuclear power gives steady, round-the-clock electricity without carbon emissions, which complements solar and wind power that vary with weather and time of day. It is central to India's goal of net-zero emissions by 2070. The government is also developing small modular reactors, called Bharat Small Reactors, based on the proven 220 MW pressurised heavy water reactor design, for industries such as aluminium and steel.\n\nFor IB ACIO: Target — 100 GW nuclear by 2047 (Nuclear Energy Mission); Now — 8.78 GW; By 2031-32 — ~22 GW; Kudankulam 3 & 4 — 2027-28; PFBR (500 MW) — target 2027; Bharat Small Reactors — based on 220 MW PHWR; Net zero — 2070.",
+      "content_hi": "23 दिसंबर 2026 को लोकसभा में लिखित उत्तर में राज्य मंत्री डॉ जितेंद्र सिंह ने कहा कि भारत का लक्ष्य परमाणु ऊर्जा मिशन के तहत 2047 तक 100 गीगावाट परमाणु ऊर्जा क्षमता तक पहुँचना है। आज स्थापित क्षमता 8.78 गीगावाट है और 2031-32 तक लगभग 22 गीगावाट होने की उम्मीद है। कुडनकुलम इकाई 3 और 4 के 2027-28 में और इकाई 5 और 6 के 2029-30 में आने की उम्मीद है, और 500 मेगावाट का प्रोटोटाइप फ़ास्ट ब्रीडर रिएक्टर 2027 के लिए लक्षित है।\n\nपरमाणु ऊर्जा कार्बन उत्सर्जन के बिना स्थिर, चौबीसों घंटे बिजली देती है, जो मौसम और समय के साथ बदलने वाली सौर और पवन ऊर्जा की पूरक है। यह 2070 तक शुद्ध-शून्य उत्सर्जन के भारत के लक्ष्य का केंद्र है। सरकार सिद्ध 220 मेगावाट दाबित भारी जल रिएक्टर डिज़ाइन पर आधारित छोटे मॉड्यूलर रिएक्टर, जिन्हें भारत स्मॉल रिएक्टर कहा जाता है, एल्युमिनियम और इस्पात जैसे उद्योगों के लिए भी विकसित कर रही है।\n\nIB ACIO: लक्ष्य — 2047 तक 100 गीगावाट परमाणु (परमाणु ऊर्जा मिशन); अभी — 8.78 गीगावाट; 2031-32 तक — ~22 गीगावाट; कुडनकुलम 3 और 4 — 2027-28; PFBR (500 मेगावाट) — लक्ष्य 2027; भारत स्मॉल रिएक्टर — 220 मेगावाट PHWR पर आधारित; शुद्ध शून्य — 2070।",
+      "question": "The Kudankulam Nuclear Power Plant in Tamil Nadu is being built with the cooperation of which country?",
+      "question_hi": "तमिलनाडु का कुडनकुलम परमाणु ऊर्जा संयंत्र किस देश के सहयोग से बन रहा है?",
+      "options": [
+        "France",
+        "Russia",
+        "United States",
+        "Japan"
+      ],
+      "options_hi": [
+        "फ्रांस",
+        "रूस",
+        "संयुक्त राज्य अमेरिका",
+        "जापान"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Kudankulam uses Russian VVER-1000 reactors, built under an India–Russia agreement first signed in 1988, with Rosatom as partner. France is the trap — it is linked to the proposed Jaitapur project in Maharashtra, India's planned largest nuclear site, not Kudankulam. The US was linked to India's first plant at Tarapur (1969) and to the 2008 civil nuclear deal.",
+      "explanation_hi": "कुडनकुलम रूसी VVER-1000 रिएक्टरों का उपयोग करता है, जो पहली बार 1988 में हस्ताक्षरित भारत–रूस समझौते के तहत रोसाटॉम की साझेदारी में बने। फ्रांस भ्रम है — वह महाराष्ट्र की प्रस्तावित जैतापुर परियोजना से जुड़ा है, जो भारत का नियोजित सबसे बड़ा परमाणु स्थल है, कुडनकुलम से नहीं। अमेरिका भारत के पहले संयंत्र तारापुर (1969) और 2008 के असैन्य परमाणु समझौते से जुड़ा था।",
+      "moreInfo": "India follows a three-stage nuclear programme designed by Homi J. Bhabha: PHWRs using natural uranium, fast breeder reactors, and finally thorium-based reactors. The PFBR at Kalpakkam is the start of the second stage.",
+      "moreInfo_hi": "भारत होमी जे भाभा द्वारा तैयार तीन-चरणीय परमाणु कार्यक्रम का पालन करता है: प्राकृतिक यूरेनियम वाले PHWR, फ़ास्ट ब्रीडर रिएक्टर, और अंत में थोरियम-आधारित रिएक्टर। कलपक्कम का PFBR दूसरे चरण की शुरुआत है।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "2",
+      "category": "Internal Security",
+      "category_hi": "आंतरिक सुरक्षा",
+      "title": "Fast Track Immigration–Trusted Traveller Programme Now at 14 Airports; Clearance Cut to About 30 Seconds",
+      "title_hi": "फ़ास्ट ट्रैक इमिग्रेशन–ट्रस्टेड ट्रैवलर प्रोग्राम अब 14 हवाई अड्डों पर; क्लीयरेंस घटकर लगभग 30 सेकंड",
+      "image": null,
+      "summary": "The Fast Track Immigration–Trusted Traveller Programme now runs at 14 airports, with over 11 lakh Indians and about 1.6 lakh OCI cardholders enrolled, and has cut average immigration clearance time to about 30 seconds, the Rajya Sabha was told on 23 December 2026.",
+      "summary_hi": "23 दिसंबर 2026 को राज्यसभा को बताया गया कि फ़ास्ट ट्रैक इमिग्रेशन–ट्रस्टेड ट्रैवलर प्रोग्राम अब 14 हवाई अड्डों पर चल रहा है, जिसमें 11 लाख से अधिक भारतीय और लगभग 1.6 लाख OCI कार्डधारक नामांकित हैं, और इसने औसत आप्रवासन क्लीयरेंस समय घटाकर लगभग 30 सेकंड कर दिया है।",
+      "content": "Minister of State for Home Affairs Bandi Sanjay Kumar told the Rajya Sabha on 23 December 2026 that the Fast Track Immigration–Trusted Traveller Programme (FTI-TTP) now operates at 14 airports. As of 10 December 2026, 11,14,422 Indian nationals and 1,59,939 OCI cardholders had enrolled. The average immigration clearance time has fallen from 2.5–3 minutes to about 30 seconds.\n\nUnder FTI-TTP, pre-verified travellers pass through automated e-gates that check their passport and biometrics (face and fingerprints), without waiting at a counter. It was launched on 22 June 2024 at Terminal 3 of Delhi airport. Registration is free and valid for five years or until passport expiry, whichever is earlier. The Bureau of Immigration is the nodal agency. Faster, technology-based checks free officers to focus on suspicious travellers, improving border security.\n\nFor IB ACIO: Programme — FTI-TTP; Airports — 14; Enrolled — 11.14 lakh Indians, 1.6 lakh OCI cardholders (10 Dec 2026); Clearance — ~30 seconds (from 2.5–3 min); Launched — 22 June 2024, T3 Delhi; Nodal agency — Bureau of Immigration (MHA); Validity — 5 years or passport expiry.",
+      "content_hi": "गृह राज्य मंत्री बंडी संजय कुमार ने 23 दिसंबर 2026 को राज्यसभा को बताया कि फ़ास्ट ट्रैक इमिग्रेशन–ट्रस्टेड ट्रैवलर प्रोग्राम (FTI-TTP) अब 14 हवाई अड्डों पर संचालित है। 10 दिसंबर 2026 तक 11,14,422 भारतीय नागरिक और 1,59,939 OCI कार्डधारक नामांकित हो चुके थे। औसत आप्रवासन क्लीयरेंस समय 2.5–3 मिनट से घटकर लगभग 30 सेकंड रह गया है।\n\nFTI-TTP के तहत पूर्व-सत्यापित यात्री स्वचालित ई-गेट से गुज़रते हैं जो काउंटर पर प्रतीक्षा के बिना उनके पासपोर्ट और बायोमेट्रिक्स (चेहरा और उँगलियों के निशान) की जाँच करते हैं। इसे 22 जून 2024 को दिल्ली हवाई अड्डे के टर्मिनल 3 पर शुरू किया गया। पंजीकरण निःशुल्क है और पाँच वर्ष या पासपोर्ट की समाप्ति, जो भी पहले हो, तक वैध है। आप्रवासन ब्यूरो नोडल एजेंसी है। तेज़, तकनीक-आधारित जाँच अधिकारियों को संदिग्ध यात्रियों पर ध्यान केंद्रित करने देती है, जिससे सीमा सुरक्षा बेहतर होती है।\n\nIB ACIO: FTI-TTP; हवाई अड्डे — 14; नामांकित — 11.14 लाख भारतीय, 1.6 लाख OCI कार्डधारक (10 दिसंबर 2026); क्लीयरेंस — ~30 सेकंड (2.5–3 मिनट से); शुरुआत — 22 जून 2024, T3 दिल्ली; नोडल एजेंसी — आप्रवासन ब्यूरो (गृह मंत्रालय); वैधता — 5 वर्ष या पासपोर्ट समाप्ति।",
+      "question": "The Bureau of Immigration, the nodal agency for the Fast Track Immigration programme, functions under which ministry?",
+      "question_hi": "फ़ास्ट ट्रैक इमिग्रेशन कार्यक्रम की नोडल एजेंसी आप्रवासन ब्यूरो किस मंत्रालय के अधीन कार्य करता है?",
+      "options": [
+        "Ministry of Home Affairs",
+        "Ministry of External Affairs",
+        "Ministry of Civil Aviation",
+        "Ministry of Tourism"
+      ],
+      "options_hi": [
+        "गृह मंत्रालय",
+        "विदेश मंत्रालय",
+        "नागरिक उड्डयन मंत्रालय",
+        "पर्यटन मंत्रालय"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Bureau of Immigration works under the Ministry of Home Affairs; it was set up in 1971 and has historically been closely linked with the Intelligence Bureau, with its head drawn from senior police ranks. The Ministry of External Affairs is the trap — it issues passports and handles visas abroad through missions, but it does not run immigration checks at Indian airports. Civil Aviation runs airports, not immigration.",
+      "explanation_hi": "आप्रवासन ब्यूरो गृह मंत्रालय के अधीन कार्य करता है; इसकी स्थापना 1971 में हुई और यह ऐतिहासिक रूप से आसूचना ब्यूरो से निकटता से जुड़ा रहा है, जिसके प्रमुख वरिष्ठ पुलिस अधिकारियों में से होते हैं। विदेश मंत्रालय भ्रम है — यह पासपोर्ट जारी करता है और मिशनों के माध्यम से विदेश में वीज़ा संभालता है, पर भारतीय हवाई अड्डों पर आप्रवासन जाँच नहीं चलाता। नागरिक उड्डयन मंत्रालय हवाई अड्डे चलाता है, आप्रवासन नहीं।",
+      "moreInfo": "Immigration at some smaller ports and land border points is handled by state police on behalf of the Bureau. DigiYatra, a separate system, uses facial recognition for domestic flight boarding.",
+      "moreInfo_hi": "कुछ छोटे बंदरगाहों और स्थलीय सीमा बिंदुओं पर आप्रवासन का काम ब्यूरो की ओर से राज्य पुलिस करती है। डिजीयात्रा एक अलग प्रणाली है, जो घरेलू उड़ानों में चढ़ने हेतु चेहरा पहचान का उपयोग करती है।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "3",
+      "category": "Internal Security",
+      "category_hi": "आंतरिक सुरक्षा",
+      "title": "CBI Brings Back Fugitive Rishi Levi from the Philippines in ₹239 Crore NAFED Fraud Case",
+      "title_hi": "CBI ₹239 करोड़ के NAFED धोखाधड़ी मामले में भगोड़े ऋषि लेवी को फ़िलीपींस से वापस लाई",
+      "image": null,
+      "summary": "A CBI team brought back Rishi Levi, an Australian citizen of Indian origin wanted in a ₹239.39 crore fraud on NAFED, from the Philippines to New Delhi on 23 December 2026, with the help of the Ministry of External Affairs.",
+      "summary_hi": "CBI की एक टीम NAFED के साथ ₹239.39 करोड़ की धोखाधड़ी में वांछित भारतीय मूल के ऑस्ट्रेलियाई नागरिक ऋषि लेवी को विदेश मंत्रालय की सहायता से 23 दिसंबर 2026 को फ़िलीपींस से नई दिल्ली वापस लाई।",
+      "content": "A two-member team of the Central Bureau of Investigation (CBI) brought back Rishi Levi, an Australian citizen of Indian origin, from the Philippines to New Delhi on 23 December 2026, with cooperation from the Ministry of External Affairs. The case, registered in 2006 against Earthtech Enterprises Ltd and its director, involves a fraud of ₹239.39 crore on NAFED, the National Agricultural Cooperative Marketing Federation. Levi allegedly arranged accommodative letters of credit from a bank in Cyprus.\n\nLevi had absconded since 2010. He was traced in April 2026, an extradition request followed in July, and he was then arrested in the Philippines. According to the CBI, more than 310 wanted persons have been brought back through Interpol channels since 2019, including 86 fugitives from 25 countries in 2026 so far. Returning fugitives shows that economic offenders cannot escape justice simply by leaving India.\n\nFor IB ACIO: News — CBI brings back Rishi Levi from Philippines (23 Dec 2026); Case — ₹239.39 crore fraud on NAFED (registered 2006); Support — MEA, Interpol channels; Returns — 310+ since 2019, 86 from 25 countries in 2026; Related law — Fugitive Economic Offenders Act, 2018.",
+      "content_hi": "केंद्रीय अन्वेषण ब्यूरो (CBI) की दो सदस्यीय टीम विदेश मंत्रालय के सहयोग से भारतीय मूल के ऑस्ट्रेलियाई नागरिक ऋषि लेवी को 23 दिसंबर 2026 को फ़िलीपींस से नई दिल्ली वापस लाई। 2006 में अर्थटेक एंटरप्राइज़ेज़ लिमिटेड और उसके निदेशक के विरुद्ध दर्ज यह मामला राष्ट्रीय कृषि सहकारी विपणन संघ NAFED के साथ ₹239.39 करोड़ की धोखाधड़ी से जुड़ा है। लेवी पर साइप्रस के एक बैंक से समायोजक साख पत्रों की व्यवस्था करने का आरोप है।\n\nलेवी 2010 से फ़रार था। अप्रैल 2026 में उसका पता चला, जुलाई में प्रत्यर्पण अनुरोध भेजा गया, और फिर उसे फ़िलीपींस में गिरफ़्तार किया गया। CBI के अनुसार 2019 से इंटरपोल माध्यमों से 310 से अधिक वांछित व्यक्तियों को वापस लाया गया है, जिनमें 2026 में अब तक 25 देशों से 86 भगोड़े शामिल हैं। भगोड़ों की वापसी दिखाती है कि आर्थिक अपराधी केवल भारत छोड़कर न्याय से नहीं बच सकते।\n\nIB ACIO: CBI ऋषि लेवी को फ़िलीपींस से वापस लाई (23 दिसंबर 2026); मामला — NAFED के साथ ₹239.39 करोड़ की धोखाधड़ी (2006 में दर्ज); सहायता — विदेश मंत्रालय, इंटरपोल माध्यम; वापसी — 2019 से 310+, 2026 में 25 देशों से 86; संबंधित कानून — भगोड़ा आर्थिक अपराधी अधिनियम, 2018।",
+      "question": "Which agency acts as the National Central Bureau (NCB) of Interpol in India?",
+      "question_hi": "भारत में इंटरपोल के राष्ट्रीय केंद्रीय ब्यूरो (NCB) के रूप में कौन सी एजेंसी कार्य करती है?",
+      "options": [
+        "National Investigation Agency",
+        "Intelligence Bureau",
+        "Central Bureau of Investigation",
+        "Enforcement Directorate"
+      ],
+      "options_hi": [
+        "राष्ट्रीय अन्वेषण अभिकरण",
+        "आसूचना ब्यूरो",
+        "केंद्रीय अन्वेषण ब्यूरो",
+        "प्रवर्तन निदेशालय"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The CBI is designated as Interpol's National Central Bureau for India and coordinates Red Notices and international police cooperation; it also runs the 'Bharatpol' portal launched in 2025. The NIA is the trap — it handles terror cases with international links and seeks Interpol notices, but requests go through the CBI. The IB is India's internal intelligence agency, and the ED investigates money laundering.",
+      "explanation_hi": "CBI भारत के लिए इंटरपोल का राष्ट्रीय केंद्रीय ब्यूरो नामित है और रेड नोटिस तथा अंतरराष्ट्रीय पुलिस सहयोग का समन्वय करती है; यह 2025 में शुरू किया गया 'भारतपोल' पोर्टल भी चलाती है। NIA भ्रम है — यह अंतरराष्ट्रीय संबंधों वाले आतंकी मामले संभालती है और इंटरपोल नोटिस माँगती है, पर अनुरोध CBI के माध्यम से जाते हैं। IB भारत की आंतरिक आसूचना एजेंसी है, और ED धन शोधन की जाँच करता है।",
+      "moreInfo": "Interpol, founded in 1923, is headquartered in Lyon, France, and has 196 member countries. A Red Notice is a request to police worldwide to locate and provisionally arrest a person pending extradition.",
+      "moreInfo_hi": "1923 में स्थापित इंटरपोल का मुख्यालय ल्योन, फ्रांस में है, और इसके 196 सदस्य देश हैं। रेड नोटिस विश्वभर की पुलिस से किसी व्यक्ति का पता लगाकर प्रत्यर्पण तक अस्थायी रूप से गिरफ़्तार करने का अनुरोध है।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "4",
+      "category": "Governance & Schemes",
+      "category_hi": "शासन एवं योजनाएँ",
+      "title": "Over ₹10,658 Crore Refunded to 49 Lakh Sahara Depositors Through CRCS Portal",
+      "title_hi": "CRCS पोर्टल के माध्यम से 49 लाख सहारा जमाकर्ताओं को ₹10,658 करोड़ से अधिक लौटाए गए",
+      "image": null,
+      "summary": "Union Cooperation Minister Amit Shah told the Rajya Sabha that ₹10,658.98 crore had been refunded to 49,38,795 depositors of Sahara group cooperative societies as of 16 December 2026, through the CRCS–Sahara Refund Portal.",
+      "summary_hi": "केंद्रीय सहकारिता मंत्री अमित शाह ने राज्यसभा को बताया कि 16 दिसंबर 2026 तक CRCS–सहारा रिफ़ंड पोर्टल के माध्यम से सहारा समूह की सहकारी समितियों के 49,38,795 जमाकर्ताओं को ₹10,658.98 करोड़ लौटाए गए हैं।",
+      "content": "In a written reply in the Rajya Sabha on 23 December 2026, Union Minister of Cooperation Amit Shah said that ₹10,658.98 crore had been refunded to 49,38,795 genuine depositors of four Sahara group cooperative societies as of 16 December 2026. The money is paid through the CRCS–Sahara Refund Portal, launched on 18 July 2023, after the Supreme Court in March 2023 ordered ₹5,000 crore to be transferred to the Central Registrar of Cooperative Societies (CRCS). The process is supervised by retired Supreme Court judge Justice R. Subhash Reddy.\n\nAccording to reports, the Supreme Court on 16 December 2026 approved release of another ₹5,000 crore and extended the deadline to 31 December 2027, as many applications are still pending. Refunds go directly to depositors' Aadhaar-linked bank accounts, making the process transparent and cutting out middlemen.\n\nFor IB ACIO: News — ₹10,658.98 crore refunded to 49.38 lakh Sahara depositors (as of 16 Dec 2026); Portal — CRCS–Sahara Refund Portal (18 July 2023); Supervision — Justice R. Subhash Reddy (retd); Ministry — Cooperation (Minister Amit Shah); Basis — SC order of March 2023 (₹5,000 crore).",
+      "content_hi": "23 दिसंबर 2026 को राज्यसभा में लिखित उत्तर में केंद्रीय सहकारिता मंत्री अमित शाह ने कहा कि 16 दिसंबर 2026 तक सहारा समूह की चार सहकारी समितियों के 49,38,795 वास्तविक जमाकर्ताओं को ₹10,658.98 करोड़ लौटाए गए हैं। धन का भुगतान 18 जुलाई 2023 को शुरू किए गए CRCS–सहारा रिफ़ंड पोर्टल के माध्यम से होता है, जब मार्च 2023 में सर्वोच्च न्यायालय ने ₹5,000 करोड़ केंद्रीय सहकारी समिति पंजीयक (CRCS) को हस्तांतरित करने का आदेश दिया। प्रक्रिया की देखरेख सर्वोच्च न्यायालय के सेवानिवृत्त न्यायाधीश न्यायमूर्ति आर सुभाष रेड्डी करते हैं।\n\nरिपोर्टों के अनुसार सर्वोच्च न्यायालय ने 16 दिसंबर 2026 को और ₹5,000 करोड़ जारी करने की मंज़ूरी दी और समय सीमा 31 दिसंबर 2027 तक बढ़ा दी, क्योंकि कई आवेदन अभी लंबित हैं। रिफ़ंड सीधे जमाकर्ताओं के आधार-लिंक्ड बैंक खातों में जाता है, जिससे प्रक्रिया पारदर्शी होती है और बिचौलिए हटते हैं।\n\nIB ACIO: 49.38 लाख सहारा जमाकर्ताओं को ₹10,658.98 करोड़ लौटाए गए (16 दिसंबर 2026 तक); पोर्टल — CRCS–सहारा रिफ़ंड पोर्टल (18 जुलाई 2023); देखरेख — न्यायमूर्ति आर सुभाष रेड्डी (सेवानिवृत्त); मंत्रालय — सहकारिता (मंत्री अमित शाह); आधार — सर्वोच्च न्यायालय का मार्च 2023 आदेश (₹5,000 करोड़)।",
+      "question": "The Union Ministry of Cooperation was created in which year?",
+      "question_hi": "केंद्रीय सहकारिता मंत्रालय किस वर्ष बनाया गया?",
+      "options": [
+        "2019",
+        "2021",
+        "2014",
+        "2023"
+      ],
+      "options_hi": [
+        "2019",
+        "2021",
+        "2014",
+        "2023"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Ministry of Cooperation was carved out of the Ministry of Agriculture in July 2021, with Amit Shah as its first minister, under the motto 'Sahkar se Samriddhi'. 2023 is the trap — that is when the Sahara refund portal and the National Cooperative Database were launched, not the ministry. The 97th Constitutional Amendment (2011) made the right to form cooperative societies a fundamental right under Article 19(1)(c).",
+      "explanation_hi": "सहकारिता मंत्रालय जुलाई 2021 में कृषि मंत्रालय से अलग करके बनाया गया, जिसके पहले मंत्री अमित शाह बने, और इसका आदर्श वाक्य 'सहकार से समृद्धि' है। 2023 भ्रम है — तब सहारा रिफ़ंड पोर्टल और राष्ट्रीय सहकारी डेटाबेस शुरू हुए, मंत्रालय नहीं। 97वें संविधान संशोधन (2011) ने सहकारी समितियाँ बनाने के अधिकार को अनुच्छेद 19(1)(c) के तहत मौलिक अधिकार बनाया।",
+      "moreInfo": "Multi-State Cooperative Societies are registered by the Central Registrar of Cooperative Societies under the Multi-State Co-operative Societies Act, 2002. The UN declared 2025 the International Year of Cooperatives.",
+      "moreInfo_hi": "बहु-राज्य सहकारी समितियाँ बहु-राज्य सहकारी समिति अधिनियम, 2002 के तहत केंद्रीय सहकारी समिति पंजीयक द्वारा पंजीकृत होती हैं। संयुक्त राष्ट्र ने 2025 को अंतरराष्ट्रीय सहकारिता वर्ष घोषित किया।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "5",
+      "category": "Governance & Schemes",
+      "category_hi": "शासन एवं योजनाएँ",
+      "title": "PM JANMAN Extended to March 2027 for Particularly Vulnerable Tribal Groups",
+      "title_hi": "विशेष रूप से कमज़ोर जनजातीय समूहों के लिए PM JANMAN मार्च 2027 तक बढ़ाया गया",
+      "image": null,
+      "summary": "The Ministry of Tribal Affairs' Year End Review says PM JANMAN, the ₹24,104 crore mission for 75 Particularly Vulnerable Tribal Groups, has been extended to March 2027; about 4.85 lakh pucca houses have been sanctioned.",
+      "summary_hi": "जनजातीय कार्य मंत्रालय की वर्षांत समीक्षा के अनुसार 75 विशेष रूप से कमज़ोर जनजातीय समूहों के लिए ₹24,104 करोड़ का मिशन PM JANMAN मार्च 2027 तक बढ़ा दिया गया है; लगभग 4.85 लाख पक्के घर स्वीकृत किए गए हैं।",
+      "content": "The Ministry of Tribal Affairs, in its Year End Review released on 23 December 2026, said the Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan (PM JANMAN) has been extended to March 2027. Launched on 15 November 2023 with an outlay of ₹24,104 crore, it targets 75 Particularly Vulnerable Tribal Groups (PVTGs) in 18 states and the Andaman and Nicobar Islands. So far 4,84,643 pucca houses have been sanctioned against a target of 4.9 lakh, of which 3,35,824 are complete, and 7,978 km of roads have been sanctioned.\n\nPVTGs are the most marginalised tribal communities, with very low literacy, declining or stagnant populations and pre-agricultural livelihoods. PM JANMAN brings housing, roads, piped water, electricity, health and education to their settlements. The ministry also reported progress under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan, launched on 2 October 2024 at Hazaribagh, Jharkhand, which covers about 63,843 tribal villages.\n\nFor IB ACIO: Scheme — PM JANMAN (launched 15 Nov 2023); Outlay — ₹24,104 crore; Beneficiaries — 75 PVTGs, 18 states + A&N; Extended — to March 2027; Houses — 4.85 lakh sanctioned, 3.36 lakh complete; Related — Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (2 Oct 2024, 63,843 villages).",
+      "content_hi": "जनजातीय कार्य मंत्रालय ने 23 दिसंबर 2026 को जारी अपनी वर्षांत समीक्षा में कहा कि प्रधानमंत्री जनजाति आदिवासी न्याय महा अभियान (PM JANMAN) को मार्च 2027 तक बढ़ा दिया गया है। 15 नवंबर 2023 को ₹24,104 करोड़ के परिव्यय के साथ शुरू यह 18 राज्यों और अंडमान और निकोबार द्वीप समूह में 75 विशेष रूप से कमज़ोर जनजातीय समूहों (PVTG) को लक्षित करता है। अब तक 4.9 लाख के लक्ष्य के मुक़ाबले 4,84,643 पक्के घर स्वीकृत हुए हैं, जिनमें से 3,35,824 पूरे हो चुके हैं, और 7,978 किमी सड़कें स्वीकृत हुई हैं।\n\nPVTG सबसे हाशिए पर रहने वाले जनजातीय समुदाय हैं, जिनकी साक्षरता बहुत कम, जनसंख्या घटती या स्थिर, और आजीविका कृषि-पूर्व होती है। PM JANMAN उनकी बस्तियों तक आवास, सड़कें, नल का पानी, बिजली, स्वास्थ्य और शिक्षा पहुँचाता है। मंत्रालय ने 2 अक्टूबर 2024 को हज़ारीबाग़, झारखंड में शुरू धरती आबा जनजातीय ग्राम उत्कर्ष अभियान की प्रगति भी बताई, जो लगभग 63,843 जनजातीय गाँवों को कवर करता है।\n\nIB ACIO: PM JANMAN (शुरुआत 15 नवंबर 2023); परिव्यय — ₹24,104 करोड़; लाभार्थी — 75 PVTG, 18 राज्य + अंडमान और निकोबार; विस्तार — मार्च 2027 तक; घर — 4.85 लाख स्वीकृत, 3.36 लाख पूर्ण; संबंधित — धरती आबा जनजातीय ग्राम उत्कर्ष अभियान (2 अक्टूबर 2024, 63,843 गाँव)।",
+      "question": "PM JANMAN was launched on 15 November 2023, Janjatiya Gaurav Divas. This day marks the birth anniversary of which tribal leader?",
+      "question_hi": "PM JANMAN 15 नवंबर 2023, जनजातीय गौरव दिवस, को शुरू किया गया। यह दिन किस जनजातीय नेता की जयंती का प्रतीक है?",
+      "options": [
+        "Alluri Sitarama Raju",
+        "Tantya Bhil",
+        "Rani Gaidinliu",
+        "Birsa Munda"
+      ],
+      "options_hi": [
+        "अल्लूरी सीताराम राजू",
+        "टंट्या भील",
+        "रानी गाइदिन्ल्यू",
+        "बिरसा मुंडा"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Janjatiya Gaurav Divas, declared in 2021, is observed on 15 November, the birth anniversary of Bhagwan Birsa Munda, who led the Ulgulan (great tumult) against British rule in the Chotanagpur region; 15 November is also Jharkhand's foundation day. Alluri Sitarama Raju is the trap — he too was a celebrated tribal-cause leader, of the Rampa Rebellion (1922–24) in Andhra, but the day does not mark his birth. Rani Gaidinliu led a Naga movement, and Tantya Bhil fought in Madhya Pradesh.",
+      "explanation_hi": "2021 में घोषित जनजातीय गौरव दिवस 15 नवंबर को भगवान बिरसा मुंडा की जयंती पर मनाया जाता है, जिन्होंने छोटानागपुर क्षेत्र में ब्रिटिश शासन के विरुद्ध उलगुलान (महान विद्रोह) का नेतृत्व किया; 15 नवंबर झारखंड का स्थापना दिवस भी है। अल्लूरी सीताराम राजू भ्रम हैं — वे भी जनजातीय हितों के प्रसिद्ध नेता थे, आंध्र के रम्पा विद्रोह (1922–24) के, पर यह दिन उनकी जयंती नहीं है। रानी गाइदिन्ल्यू ने नगा आंदोलन का नेतृत्व किया, और टंट्या भील मध्य प्रदेश में लड़े।",
+      "moreInfo": "Odisha has the largest number of PVTGs (13). PVTGs were first identified as Primitive Tribal Groups on the recommendation of the Dhebar Commission (1960–61).",
+      "moreInfo_hi": "ओडिशा में सबसे अधिक PVTG (13) हैं। PVTG की पहचान पहली बार ढेबर आयोग (1960–61) की सिफारिश पर आदिम जनजातीय समूहों के रूप में की गई।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "6",
+      "category": "Agriculture",
+      "category_hi": "कृषि",
+      "title": "India Overtakes China in Rice Production; Foodgrain Output Rises to 378 Million Tonnes",
+      "title_hi": "भारत ने चावल उत्पादन में चीन को पीछे छोड़ा; खाद्यान्न उत्पादन बढ़कर 378 मिलियन टन",
+      "image": null,
+      "summary": "Union Agriculture Minister Shivraj Singh Chouhan said India has overtaken China to become the world's largest rice producer, with the country's total foodgrain production rising to 378 million tonnes.",
+      "summary_hi": "केंद्रीय कृषि मंत्री शिवराज सिंह चौहान ने कहा कि भारत ने चीन को पीछे छोड़कर विश्व का सबसे बड़ा चावल उत्पादक बन गया है, और देश का कुल खाद्यान्न उत्पादन बढ़कर 378 मिलियन टन हो गया है।",
+      "content": "Union Agriculture and Farmers' Welfare Minister Shivraj Singh Chouhan said India has overtaken China in rice production, and that the country's total foodgrain output has risen to 378 million tonnes. India is already the world's largest exporter of rice, supplying a large share of the global market, and also the largest producer of milk and pulses.\n\nHigher output reflects better seeds, irrigation, minimum support price procurement and mechanisation. Rice also feeds India's food security system: it is distributed free to over 80 crore people under the Pradhan Mantri Garib Kalyan Anna Yojana. However, experts warn that rice and wheat use a lot of groundwater, especially in Punjab and Haryana, so crop diversification towards pulses, millets and oilseeds remains important, particularly with a strong El Niño and low reservoir levels this year.\n\nFor IB ACIO: News — India overtakes China as top rice producer; Foodgrain output — 378 million tonnes; Minister — Shivraj Singh Chouhan; India — largest rice exporter; Free foodgrains — PMGKAY (80 crore+ people); Rice — kharif crop needing high rainfall and temperature.",
+      "content_hi": "केंद्रीय कृषि और किसान कल्याण मंत्री शिवराज सिंह चौहान ने कहा कि भारत ने चावल उत्पादन में चीन को पीछे छोड़ दिया है, और देश का कुल खाद्यान्न उत्पादन बढ़कर 378 मिलियन टन हो गया है। भारत पहले से ही विश्व का सबसे बड़ा चावल निर्यातक है, जो वैश्विक बाज़ार के बड़े हिस्से की आपूर्ति करता है, और दूध व दालों का भी सबसे बड़ा उत्पादक है।\n\nअधिक उत्पादन बेहतर बीज, सिंचाई, न्यूनतम समर्थन मूल्य पर ख़रीद और मशीनीकरण को दर्शाता है। चावल भारत की खाद्य सुरक्षा प्रणाली का भी आधार है: प्रधानमंत्री गरीब कल्याण अन्न योजना के तहत यह 80 करोड़ से अधिक लोगों को मुफ़्त बाँटा जाता है। हालाँकि विशेषज्ञ चेतावनी देते हैं कि चावल और गेहूँ बहुत भूजल का उपयोग करते हैं, विशेषकर पंजाब और हरियाणा में, इसलिए दालों, मोटे अनाजों और तिलहन की ओर फ़सल विविधीकरण महत्वपूर्ण बना हुआ है, विशेषकर इस वर्ष प्रबल अल नीनो और जलाशयों के निम्न स्तर के कारण।\n\nIB ACIO: भारत ने चीन को पीछे छोड़ा, शीर्ष चावल उत्पादक बना; खाद्यान्न उत्पादन — 378 मिलियन टन; मंत्री — शिवराज सिंह चौहान; भारत — सबसे बड़ा चावल निर्यातक; मुफ़्त खाद्यान्न — PMGKAY (80 करोड़+ लोग); चावल — अधिक वर्षा और तापमान वाली खरीफ़ फ़सल।",
+      "question": "The International Rice Research Institute (IRRI), which helped spread high-yielding rice varieties during the Green Revolution, is headquartered in which country?",
+      "question_hi": "हरित क्रांति के दौरान उच्च उपज वाली चावल किस्मों के प्रसार में मदद करने वाले अंतरराष्ट्रीय चावल अनुसंधान संस्थान (IRRI) का मुख्यालय किस देश में है?",
+      "options": [
+        "India",
+        "Philippines",
+        "China",
+        "Thailand"
+      ],
+      "options_hi": [
+        "भारत",
+        "फ़िलीपींस",
+        "चीन",
+        "थाईलैंड"
+      ],
+      "correctAnswer": 1,
+      "explanation": "IRRI, founded in 1960, is headquartered at Los Baños in the Philippines; its variety IR8, the 'miracle rice', transformed Asian farming in the 1960s. India is the trap — IRRI has a South Asia Regional Centre at Varanasi, and India has its own National Rice Research Institute at Cuttack, Odisha, but IRRI's headquarters is not in India. China and Thailand are major rice producers and exporters.",
+      "explanation_hi": "1960 में स्थापित IRRI का मुख्यालय फ़िलीपींस के लॉस बानोस में है; इसकी किस्म IR8, 'चमत्कारी चावल', ने 1960 के दशक में एशियाई खेती बदल दी। भारत भ्रम है — IRRI का दक्षिण एशिया क्षेत्रीय केंद्र वाराणसी में है, और भारत का अपना राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में है, पर IRRI का मुख्यालय भारत में नहीं है। चीन और थाईलैंड प्रमुख चावल उत्पादक और निर्यातक हैं।",
+      "moreInfo": "M.S. Swaminathan, the father of India's Green Revolution, was awarded the Bharat Ratna posthumously in 2024. The UN declared 2023 the International Year of Millets on India's proposal.",
+      "moreInfo_hi": "भारत की हरित क्रांति के जनक एम एस स्वामीनाथन को 2024 में मरणोपरांत भारत रत्न दिया गया। भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतरराष्ट्रीय मिलेट्स वर्ष घोषित किया।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "7",
+      "category": "Science & Technology",
+      "category_hi": "विज्ञान एवं प्रौद्योगिकी",
+      "title": "India Has Deployed 43 Indigenous Supercomputers with About 100 Petaflops Under the National Supercomputing Mission",
+      "title_hi": "राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत भारत ने लगभग 100 पेटाफ़्लॉप्स वाले 43 स्वदेशी सुपरकंप्यूटर लगाए",
+      "image": null,
+      "summary": "India has deployed 43 indigenous supercomputers with a total computing capacity of about 100 petaflops under the National Supercomputing Mission, the government said on 24 December 2026.",
+      "summary_hi": "सरकार ने 24 दिसंबर 2026 को कहा कि राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत भारत ने लगभग 100 पेटाफ़्लॉप्स की कुल कंप्यूटिंग क्षमता वाले 43 स्वदेशी सुपरकंप्यूटर लगाए हैं।",
+      "content": "India has deployed 43 indigenous supercomputers with a combined computing capacity of about 100 petaflops under the National Supercomputing Mission (NSM), according to a government release on 24 December 2026. The machines, mostly from the PARAM series, are installed at IITs, IISERs, national laboratories and research institutes across the country, and are used by thousands of researchers.\n\nSupercomputers are used for weather and monsoon forecasting, climate modelling, drug discovery, materials research, oil exploration, artificial intelligence and national security tasks such as cryptography. The NSM, launched in 2015, is jointly steered by the Department of Science and Technology and the Ministry of Electronics and IT, and implemented by C-DAC, Pune, and IISc, Bengaluru. It aims to build these machines in India, including indigenous servers and processors.\n\nFor IB ACIO: Mission — National Supercomputing Mission (2015); Deployed — 43 indigenous supercomputers, ~100 petaflops; Steered by — DST and MeitY; Implemented by — C-DAC Pune and IISc Bengaluru; Series — PARAM; 1 petaflop — 10^15 floating-point operations per second.",
+      "content_hi": "24 दिसंबर 2026 को सरकारी विज्ञप्ति के अनुसार राष्ट्रीय सुपरकंप्यूटिंग मिशन (NSM) के तहत भारत ने लगभग 100 पेटाफ़्लॉप्स की संयुक्त कंप्यूटिंग क्षमता वाले 43 स्वदेशी सुपरकंप्यूटर लगाए हैं। ये मशीनें, अधिकतर PARAM श्रृंखला की, देशभर के IIT, IISER, राष्ट्रीय प्रयोगशालाओं और अनुसंधान संस्थानों में स्थापित हैं, और हज़ारों शोधकर्ता इनका उपयोग करते हैं।\n\nसुपरकंप्यूटरों का उपयोग मौसम और मानसून पूर्वानुमान, जलवायु मॉडलिंग, दवा खोज, सामग्री अनुसंधान, तेल अन्वेषण, कृत्रिम बुद्धिमत्ता और क्रिप्टोग्राफ़ी जैसे राष्ट्रीय सुरक्षा कार्यों में होता है। 2015 में शुरू NSM का संचालन विज्ञान और प्रौद्योगिकी विभाग और इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय संयुक्त रूप से करते हैं, और इसे C-DAC, पुणे और IISc, बेंगलुरु लागू करते हैं। इसका उद्देश्य स्वदेशी सर्वर और प्रोसेसर सहित ये मशीनें भारत में बनाना है।\n\nIB ACIO: राष्ट्रीय सुपरकंप्यूटिंग मिशन (2015); स्थापित — 43 स्वदेशी सुपरकंप्यूटर, ~100 पेटाफ़्लॉप्स; संचालन — DST और MeitY; कार्यान्वयन — C-DAC पुणे और IISc बेंगलुरु; श्रृंखला — PARAM; 1 पेटाफ़्लॉप — प्रति सेकंड 10^15 फ़्लोटिंग-पॉइंट संचालन।",
+      "question": "India's first indigenous supercomputer, PARAM 8000 (1991), was developed by which organisation?",
+      "question_hi": "भारत का पहला स्वदेशी सुपरकंप्यूटर PARAM 8000 (1991) किस संगठन ने विकसित किया?",
+      "options": [
+        "Centre for Development of Advanced Computing",
+        "Bhabha Atomic Research Centre",
+        "Indian Space Research Organisation",
+        "Defence Research and Development Organisation"
+      ],
+      "options_hi": [
+        "प्रगत संगणन विकास केंद्र",
+        "भाभा परमाणु अनुसंधान केंद्र",
+        "भारतीय अंतरिक्ष अनुसंधान संगठन",
+        "रक्षा अनुसंधान और विकास संगठन"
+      ],
+      "correctAnswer": 0,
+      "explanation": "C-DAC, set up in Pune in 1988 under Dr Vijay Bhatkar after the US refused to export a Cray supercomputer, built PARAM 8000 in 1991. BARC is the trap — it too built its own supercomputers, the Anupam series, but PARAM was C-DAC's work. ISRO and DRDO are major users of high-performance computing but did not build PARAM.",
+      "explanation_hi": "अमेरिका द्वारा क्रे सुपरकंप्यूटर के निर्यात से इनकार के बाद डॉ विजय भटकर के नेतृत्व में 1988 में पुणे में स्थापित C-DAC ने 1991 में PARAM 8000 बनाया। BARC भ्रम है — उसने भी अपने सुपरकंप्यूटर, अनुपम श्रृंखला, बनाए, पर PARAM C-DAC का कार्य था। ISRO और DRDO उच्च प्रदर्शन कंप्यूटिंग के प्रमुख उपयोगकर्ता हैं पर उन्होंने PARAM नहीं बनाया।",
+      "moreInfo": "'PARAM' means 'supreme' in Sanskrit. India's weather-forecasting supercomputers at IITM Pune and NCMRWF Noida are named Pratyush and Mihir, and newer ones Arka and Arunika.",
+      "moreInfo_hi": "संस्कृत में 'परम' का अर्थ 'सर्वोच्च' है। IITM पुणे और NCMRWF नोएडा के भारत के मौसम पूर्वानुमान सुपरकंप्यूटरों के नाम प्रत्यूष और मिहिर हैं, और नए वालों के अर्क और अरुणिका।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "8",
+      "category": "Economy",
+      "category_hi": "अर्थव्यवस्था",
+      "title": "Ground-Breaking of Telecom Manufacturing Zone at Gwalior, Billed by DoT as Asia's First",
+      "title_hi": "ग्वालियर में दूरसंचार विनिर्माण क्षेत्र का भूमि पूजन, DoT ने इसे एशिया का पहला बताया",
+      "image": null,
+      "summary": "The bhoomi pujan of a Telecom Manufacturing Zone at Gwalior, Madhya Pradesh, developed by the Department of Telecommunications with the state government and described by DoT as Asia's first, is scheduled for 24 December 2026.",
+      "summary_hi": "दूरसंचार विभाग द्वारा राज्य सरकार के साथ विकसित और DoT द्वारा एशिया का पहला बताए गए ग्वालियर, मध्य प्रदेश के दूरसंचार विनिर्माण क्षेत्र का भूमि पूजन 24 दिसंबर 2026 को निर्धारित है।",
+      "content": "The ground-breaking (bhoomi pujan) of a Telecom Manufacturing Zone (TMZ) at Gwalior, Madhya Pradesh, is scheduled for 24 December 2026, according to the Ministry of Communications. The Department of Telecommunications (DoT) is developing it with the Madhya Pradesh government at the Shrimant Madhavrao Scindia Counter Magnet City, and describes it as Asia's first such zone. It will cover telecom equipment manufacturing, research and development, testing and 5G/6G technologies.\n\nPhase one covers about 170 acres given free by the state, with about 450 acres planned for phase two, and central assistance of ₹493 crore. A special purpose vehicle will run it, owned 51% by Madhya Pradesh and 49% by DoT. Making telecom gear at home cuts imports and reduces security risks from foreign equipment in critical networks — a growing concern worldwide.\n\nFor IB ACIO: Project — Telecom Manufacturing Zone, Gwalior (MP); Bhoomi pujan — 24 Dec 2026; Developer — DoT with MP government; Claim — Asia's first (DoT); Phase one — ~170 acres; Central assistance — ₹493 crore; SPV — MP 51%, DoT 49%; Focus — equipment, R&D, testing, 5G/6G.",
+      "content_hi": "संचार मंत्रालय के अनुसार ग्वालियर, मध्य प्रदेश में दूरसंचार विनिर्माण क्षेत्र (TMZ) का भूमि पूजन 24 दिसंबर 2026 को निर्धारित है। दूरसंचार विभाग (DoT) इसे मध्य प्रदेश सरकार के साथ श्रीमंत माधवराव सिंधिया काउंटर मैग्नेट सिटी में विकसित कर रहा है, और इसे एशिया का पहला ऐसा क्षेत्र बताता है। यह दूरसंचार उपकरण विनिर्माण, अनुसंधान और विकास, परीक्षण और 5G/6G तकनीकों को कवर करेगा।\n\nपहले चरण में राज्य द्वारा निःशुल्क दी गई लगभग 170 एकड़ भूमि है, दूसरे चरण में लगभग 450 एकड़ नियोजित है, और केंद्रीय सहायता ₹493 करोड़ है। इसे एक विशेष प्रयोजन वाहन चलाएगा, जिसमें मध्य प्रदेश की 51% और DoT की 49% हिस्सेदारी होगी। देश में दूरसंचार उपकरण बनाना आयात घटाता है और महत्वपूर्ण नेटवर्कों में विदेशी उपकरणों से सुरक्षा जोखिम कम करता है — जो विश्वभर में बढ़ती चिंता है।\n\nIB ACIO: दूरसंचार विनिर्माण क्षेत्र, ग्वालियर (मध्य प्रदेश); भूमि पूजन — 24 दिसंबर 2026; विकासकर्ता — DoT और मध्य प्रदेश सरकार; दावा — एशिया का पहला (DoT); पहला चरण — ~170 एकड़; केंद्रीय सहायता — ₹493 करोड़; SPV — मध्य प्रदेश 51%, DoT 49%; ध्यान — उपकरण, R&D, परीक्षण, 5G/6G।",
+      "question": "The Department of Telecommunications (DoT) functions under which Union ministry?",
+      "question_hi": "दूरसंचार विभाग (DoT) किस केंद्रीय मंत्रालय के अधीन कार्य करता है?",
+      "options": [
+        "Ministry of Electronics and Information Technology",
+        "Ministry of Information and Broadcasting",
+        "Ministry of Communications",
+        "Ministry of Science and Technology"
+      ],
+      "options_hi": [
+        "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय",
+        "सूचना और प्रसारण मंत्रालय",
+        "संचार मंत्रालय",
+        "विज्ञान और प्रौद्योगिकी मंत्रालय"
+      ],
+      "correctAnswer": 2,
+      "explanation": "DoT is one of two departments of the Ministry of Communications, the other being the Department of Posts. MeitY is the trap — it handles electronics manufacturing, IT and cyber laws such as the IT Act, and is often confused with telecom, but telecom policy, spectrum and licensing sit with DoT. The I&B Ministry deals with broadcasting, films and the press.",
+      "explanation_hi": "DoT संचार मंत्रालय के दो विभागों में से एक है, दूसरा डाक विभाग है। MeitY भ्रम है — यह इलेक्ट्रॉनिक्स विनिर्माण, IT और IT अधिनियम जैसे साइबर कानून संभालता है, और अक्सर दूरसंचार से भ्रमित होता है, पर दूरसंचार नीति, स्पेक्ट्रम और लाइसेंसिंग DoT के पास है। सूचना और प्रसारण मंत्रालय प्रसारण, फ़िल्मों और प्रेस से संबंधित है।",
+      "moreInfo": "The Telecommunications Act, 2023 replaced the Indian Telegraph Act, 1885. The Telecom Regulatory Authority of India (TRAI) was set up in 1997.",
+      "moreInfo_hi": "दूरसंचार अधिनियम, 2023 ने भारतीय टेलीग्राफ़ अधिनियम, 1885 की जगह ली। भारतीय दूरसंचार नियामक प्राधिकरण (TRAI) की स्थापना 1997 में हुई।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "9",
+      "category": "Sports",
+      "category_hi": "खेल",
+      "title": "Chennai to Host Opening Leg of Total Chess World Championship Tour from March 2027",
+      "title_hi": "चेन्नई मार्च 2027 से टोटल चेस वर्ल्ड चैंपियनशिप टूर के पहले चरण की मेज़बानी करेगा",
+      "image": null,
+      "summary": "Chennai will host the opening leg of the Total Chess World Championship Tour from March 2027 under a three-year agreement with the Tamil Nadu government; the FIDE-sanctioned tour was conceived by Norway Chess.",
+      "summary_hi": "तमिलनाडु सरकार के साथ तीन वर्ष के समझौते के तहत चेन्नई मार्च 2027 से टोटल चेस वर्ल्ड चैंपियनशिप टूर के पहले चरण की मेज़बानी करेगा; FIDE द्वारा स्वीकृत इस टूर की परिकल्पना नॉर्वे चेस ने की।",
+      "content": "Chennai will host the opening leg of the Total Chess World Championship Tour from March 2027, holding one round a year under a three-year agreement with the Tamil Nadu government and the Sports Development Authority of Tamil Nadu. Viswanathan Anand, five-time world champion and FIDE Deputy President, met Chief Minister C. Joseph Vijay along with Kjell Madland, CEO of Norway Chess, which conceived the tour.\n\nThe FIDE-sanctioned tour combines three formats — fast classical, rapid and blitz — and will have four rounds in the 2027 season. A pilot event in Budapest in November 2026 was won by Alireza Firouzja ahead of Anish Giri and Fabiano Caruana. Chennai, home of Anand and of many young Indian grandmasters, hosted the 2022 Chess Olympiad at Mamallapuram, and D. Gukesh, who became world champion in 2024, is also from the city.\n\nFor IB ACIO: Event — Total Chess World Championship Tour; Chennai — opening leg from March 2027 (3-year deal); Concept — Norway Chess; Sanction — FIDE; Formats — fast classical, rapid, blitz; Pilot winner — Alireza Firouzja (Budapest, Nov 2026); Anand — FIDE Deputy President.",
+      "content_hi": "चेन्नई तमिलनाडु सरकार और तमिलनाडु खेल विकास प्राधिकरण के साथ तीन वर्ष के समझौते के तहत हर वर्ष एक दौर आयोजित करते हुए मार्च 2027 से टोटल चेस वर्ल्ड चैंपियनशिप टूर के पहले चरण की मेज़बानी करेगा। पाँच बार के विश्व चैंपियन और FIDE उपाध्यक्ष विश्वनाथन आनंद ने टूर की परिकल्पना करने वाले नॉर्वे चेस के CEO केजेल मैडलैंड के साथ मुख्यमंत्री सी जोसेफ़ विजय से मुलाक़ात की।\n\nFIDE द्वारा स्वीकृत यह टूर तीन प्रारूपों — फ़ास्ट क्लासिकल, रैपिड और ब्लिट्ज़ — को जोड़ता है और 2027 सत्र में इसके चार दौर होंगे। नवंबर 2026 में बुडापेस्ट में हुए एक पायलट आयोजन को अलीरेज़ा फ़िरौज़ा ने अनीश गिरी और फ़ाबियानो कारुआना से आगे रहकर जीता। आनंद और कई युवा भारतीय ग्रैंडमास्टरों का घर चेन्नई 2022 में मामल्लपुरम में शतरंज ओलंपियाड की मेज़बानी कर चुका है, और 2024 में विश्व चैंपियन बने डी गुकेश भी इसी शहर से हैं।\n\nIB ACIO: टोटल चेस वर्ल्ड चैंपियनशिप टूर; चेन्नई — मार्च 2027 से पहला चरण (3 वर्ष का समझौता); परिकल्पना — नॉर्वे चेस; स्वीकृति — FIDE; प्रारूप — फ़ास्ट क्लासिकल, रैपिड, ब्लिट्ज़; पायलट विजेता — अलीरेज़ा फ़िरौज़ा (बुडापेस्ट, नवंबर 2026); आनंद — FIDE उपाध्यक्ष।",
+      "question": "Who became India's first chess Grandmaster, in 1988?",
+      "question_hi": "1988 में भारत का पहला शतरंज ग्रैंडमास्टर कौन बना?",
+      "options": [
+        "Manuel Aaron",
+        "Pravin Thipsay",
+        "Dibyendu Barua",
+        "Viswanathan Anand"
+      ],
+      "options_hi": [
+        "मैनुअल एरन",
+        "प्रवीण थिप्से",
+        "दिब्येंदु बरुआ",
+        "विश्वनाथन आनंद"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Viswanathan Anand became India's first Grandmaster in 1988 and later won five world championship titles. Manuel Aaron is the trap — he was India's first International Master (1961), a title below Grandmaster. Dibyendu Barua (1991) and Pravin Thipsay (1997) became India's second and third Grandmasters.",
+      "explanation_hi": "विश्वनाथन आनंद 1988 में भारत के पहले ग्रैंडमास्टर बने और बाद में पाँच विश्व चैंपियनशिप ख़िताब जीते। मैनुअल एरन भ्रम हैं — वे भारत के पहले इंटरनेशनल मास्टर (1961) थे, जो ग्रैंडमास्टर से नीचे का ख़िताब है। दिब्येंदु बरुआ (1991) और प्रवीण थिप्से (1997) भारत के दूसरे और तीसरे ग्रैंडमास्टर बने।",
+      "moreInfo": "FIDE, the International Chess Federation, was founded in 1924 in Paris and is headquartered in Lausanne, Switzerland. Anand was the first recipient of the Rajiv Gandhi Khel Ratna (now Major Dhyan Chand Khel Ratna) in 1991-92.",
+      "moreInfo_hi": "अंतरराष्ट्रीय शतरंज महासंघ FIDE की स्थापना 1924 में पेरिस में हुई और इसका मुख्यालय लुसाने, स्विट्ज़रलैंड में है। आनंद 1991-92 में राजीव गांधी खेल रत्न (अब मेजर ध्यानचंद खेल रत्न) के पहले प्राप्तकर्ता थे।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "10",
+      "category": "Important Days",
+      "category_hi": "महत्वपूर्ण दिवस",
+      "title": "National Consumer Day (24 December) Marks the Consumer Protection Act, 1986",
+      "title_hi": "राष्ट्रीय उपभोक्ता दिवस (24 दिसंबर) उपभोक्ता संरक्षण अधिनियम, 1986 का प्रतीक",
+      "image": null,
+      "summary": "India observes National Consumer Day on 24 December, the day the Consumer Protection Act, 1986 received the President's assent; the law has since been replaced by the Consumer Protection Act, 2019.",
+      "summary_hi": "भारत 24 दिसंबर को राष्ट्रीय उपभोक्ता दिवस मनाता है, जिस दिन उपभोक्ता संरक्षण अधिनियम, 1986 को राष्ट्रपति की स्वीकृति मिली; इस कानून की जगह अब उपभोक्ता संरक्षण अधिनियम, 2019 ने ले ली है।",
+      "content": "National Consumer Day is observed in India on 24 December, marking the day in 1986 when the Consumer Protection Act received the President's assent. The Act gave consumers rights such as the right to safety, information, choice, being heard, redressal and consumer education, and created a three-tier system of consumer commissions at district, state and national levels. The day is organised by the Department of Consumer Affairs.\n\nThe 1986 law was replaced by the Consumer Protection Act, 2019, which came into force in July 2020. It set up the Central Consumer Protection Authority (CCPA) to act against unfair trade practices and misleading advertisements, made rules for e-commerce, allowed complaints to be filed online through e-Daakhil, and introduced product liability. Consumers can also get help from the National Consumer Helpline, 1915.\n\nFor IB ACIO: Day — National Consumer Day (24 December); Marks — Consumer Protection Act, 1986 assent (24 Dec 1986); New law — Consumer Protection Act, 2019 (in force July 2020); Regulator — Central Consumer Protection Authority; Helpline — 1915; Online filing — e-Daakhil; World Consumer Rights Day — 15 March.",
+      "content_hi": "भारत में राष्ट्रीय उपभोक्ता दिवस 24 दिसंबर को मनाया जाता है, जो 1986 के उस दिन का प्रतीक है जब उपभोक्ता संरक्षण अधिनियम को राष्ट्रपति की स्वीकृति मिली। अधिनियम ने उपभोक्ताओं को सुरक्षा, सूचना, चयन, सुनवाई, निवारण और उपभोक्ता शिक्षा जैसे अधिकार दिए, और ज़िला, राज्य और राष्ट्रीय स्तर पर उपभोक्ता आयोगों की त्रि-स्तरीय प्रणाली बनाई। यह दिवस उपभोक्ता मामले विभाग द्वारा आयोजित किया जाता है।\n\n1986 के कानून की जगह उपभोक्ता संरक्षण अधिनियम, 2019 आया, जो जुलाई 2020 में लागू हुआ। इसने अनुचित व्यापार प्रथाओं और भ्रामक विज्ञापनों के विरुद्ध कार्रवाई हेतु केंद्रीय उपभोक्ता संरक्षण प्राधिकरण (CCPA) स्थापित किया, ई-कॉमर्स के लिए नियम बनाए, ई-दाखिल के माध्यम से ऑनलाइन शिकायत दर्ज करने की अनुमति दी, और उत्पाद दायित्व की शुरुआत की। उपभोक्ता राष्ट्रीय उपभोक्ता हेल्पलाइन 1915 से भी सहायता ले सकते हैं।\n\nIB ACIO: राष्ट्रीय उपभोक्ता दिवस (24 दिसंबर); प्रतीक — उपभोक्ता संरक्षण अधिनियम, 1986 की स्वीकृति (24 दिसंबर 1986); नया कानून — उपभोक्ता संरक्षण अधिनियम, 2019 (जुलाई 2020 से लागू); नियामक — केंद्रीय उपभोक्ता संरक्षण प्राधिकरण; हेल्पलाइन — 1915; ऑनलाइन शिकायत — ई-दाखिल; विश्व उपभोक्ता अधिकार दिवस — 15 मार्च।",
+      "question": "On which day is World Consumer Rights Day observed?",
+      "question_hi": "विश्व उपभोक्ता अधिकार दिवस किस दिन मनाया जाता है?",
+      "options": [
+        "24 December",
+        "16 October",
+        "10 December",
+        "15 March"
+      ],
+      "options_hi": [
+        "24 दिसंबर",
+        "16 अक्टूबर",
+        "10 दिसंबर",
+        "15 मार्च"
+      ],
+      "correctAnswer": 3,
+      "explanation": "World Consumer Rights Day is observed on 15 March, marking US President John F. Kennedy's 1962 speech to Congress on consumer rights. 24 December is the trap — it is India's National Consumer Day, not the world day. 10 December is Human Rights Day and 16 October is World Food Day.",
+      "explanation_hi": "विश्व उपभोक्ता अधिकार दिवस 15 मार्च को मनाया जाता है, जो उपभोक्ता अधिकारों पर अमेरिकी राष्ट्रपति जॉन एफ़ कैनेडी के 1962 के कांग्रेस भाषण का प्रतीक है। 24 दिसंबर भ्रम है — यह भारत का राष्ट्रीय उपभोक्ता दिवस है, विश्व दिवस नहीं। 10 दिसंबर मानवाधिकार दिवस और 16 अक्टूबर विश्व खाद्य दिवस है।",
+      "moreInfo": "Under the 2019 Act, district commissions hear cases up to ₹50 lakh, state commissions from ₹50 lakh to ₹2 crore, and the National Commission above ₹2 crore (limits revised in 2021). The 'Jago Grahak Jago' campaign spreads consumer awareness.",
+      "moreInfo_hi": "2019 के अधिनियम के तहत ज़िला आयोग ₹50 लाख तक, राज्य आयोग ₹50 लाख से ₹2 करोड़ तक, और राष्ट्रीय आयोग ₹2 करोड़ से अधिक के मामले सुनते हैं (सीमाएँ 2021 में संशोधित)। 'जागो ग्राहक जागो' अभियान उपभोक्ता जागरूकता फैलाता है।",
+      "relatedDate": "2026-12-24"
+    },
+    {
+      "id": "11",
+      "category": "Defence",
+      "category_hi": "रक्षा",
+      "title": "Vice Admiral Anil Jaggi Takes Over as Chief of Staff, Western Naval Command",
+      "title_hi": "वाइस एडमिरल अनिल जग्गी ने पश्चिमी नौसेना कमान के चीफ़ ऑफ़ स्टाफ़ का पदभार संभाला",
+      "image": null,
+      "summary": "Vice Admiral Anil Jaggi assumed charge as Chief of Staff of the Indian Navy's Western Naval Command on 21 December 2026.",
+      "summary_hi": "वाइस एडमिरल अनिल जग्गी ने 21 दिसंबर 2026 को भारतीय नौसेना की पश्चिमी नौसेना कमान के चीफ़ ऑफ़ स्टाफ़ का पदभार संभाला।",
+      "content": "Vice Admiral Anil Jaggi assumed charge as Chief of Staff of the Indian Navy's Western Naval Command on 21 December 2026, according to the Defence Ministry. The Chief of Staff is the second-in-command of a naval command and handles its day-to-day operations, planning and administration under the Flag Officer Commanding-in-Chief.\n\nThe Western Naval Command, known as the 'Sword Arm' of the Indian Navy, guards the Arabian Sea and India's western seaboard, which carries most of the country's oil imports and faces Pakistan. It has played a major role in operations such as Operation Trident and Operation Python in the 1971 war, when Indian missile boats struck Karachi harbour. Navy Day on 4 December commemorates Operation Trident.\n\nFor IB ACIO: Appointment — Vice Adm Anil Jaggi, Chief of Staff, Western Naval Command (21 Dec 2026); WNC HQ — Mumbai; Navy commands — Western (Mumbai), Eastern (Visakhapatnam), Southern (Kochi, training); Navy Day — 4 December (Operation Trident, 1971).",
+      "content_hi": "रक्षा मंत्रालय के अनुसार वाइस एडमिरल अनिल जग्गी ने 21 दिसंबर 2026 को भारतीय नौसेना की पश्चिमी नौसेना कमान के चीफ़ ऑफ़ स्टाफ़ का पदभार संभाला। चीफ़ ऑफ़ स्टाफ़ नौसेना कमान में दूसरे स्थान का अधिकारी होता है और फ़्लैग ऑफ़िसर कमांडिंग-इन-चीफ़ के अधीन उसके दैनिक संचालन, योजना और प्रशासन को संभालता है।\n\nभारतीय नौसेना की 'तलवार भुजा' कहलाने वाली पश्चिमी नौसेना कमान अरब सागर और भारत के पश्चिमी समुद्र तट की रक्षा करती है, जिससे देश के अधिकांश तेल आयात आते हैं और जो पाकिस्तान के सामने है। इसने 1971 के युद्ध में ऑपरेशन ट्राइडेंट और ऑपरेशन पाइथन जैसे अभियानों में प्रमुख भूमिका निभाई, जब भारतीय मिसाइल नौकाओं ने कराची बंदरगाह पर हमला किया। 4 दिसंबर का नौसेना दिवस ऑपरेशन ट्राइडेंट की याद में मनाया जाता है।\n\nIB ACIO: वाइस एडमिरल अनिल जग्गी, चीफ़ ऑफ़ स्टाफ़, पश्चिमी नौसेना कमान (21 दिसंबर 2026); पश्चिमी नौसेना कमान मुख्यालय — मुंबई; नौसेना कमानें — पश्चिमी (मुंबई), पूर्वी (विशाखापत्तनम), दक्षिणी (कोच्चि, प्रशिक्षण); नौसेना दिवस — 4 दिसंबर (ऑपरेशन ट्राइडेंट, 1971)।",
+      "question": "Where is the headquarters of the Indian Navy's Western Naval Command?",
+      "question_hi": "भारतीय नौसेना की पश्चिमी नौसेना कमान का मुख्यालय कहाँ है?",
+      "options": [
+        "Mumbai",
+        "Karwar",
+        "Kochi",
+        "Porbandar"
+      ],
+      "options_hi": [
+        "मुंबई",
+        "कारवार",
+        "कोच्चि",
+        "पोरबंदर"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Western Naval Command is headquartered in Mumbai. Karwar is the trap — it is home to INS Kadamba, which is being developed as one of India's largest naval bases on the west coast, but it is not the command headquarters. Kochi hosts the Southern Naval Command, the Navy's training command, and Porbandar has a naval air station.",
+      "explanation_hi": "पश्चिमी नौसेना कमान का मुख्यालय मुंबई में है। कारवार भ्रम है — यहाँ INS कदंब है, जिसे पश्चिमी तट पर भारत के सबसे बड़े नौसैनिक अड्डों में से एक के रूप में विकसित किया जा रहा है, पर यह कमान मुख्यालय नहीं है। कोच्चि में दक्षिणी नौसेना कमान है, जो नौसेना की प्रशिक्षण कमान है, और पोरबंदर में नौसैनिक हवाई स्टेशन है।",
+      "moreInfo": "The Andaman and Nicobar Command at Sri Vijaya Puram (Port Blair) is a tri-service command, not a purely naval one. The Indian Navy's motto is 'Sham No Varunah' (May the Lord of the Waters be auspicious unto us).",
+      "moreInfo_hi": "श्री विजय पुरम (पोर्ट ब्लेयर) स्थित अंडमान और निकोबार कमान त्रि-सेवा कमान है, केवल नौसैनिक नहीं। भारतीय नौसेना का आदर्श वाक्य 'शं नो वरुणः' (जल के देवता हमारे लिए मंगलकारी हों) है।",
+      "relatedDate": "2026-12-24"
+    }
+  ]
+}
