@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-27",
+  "editionTitle": "IB ACIO Daily Current Affairs — 27 December 2026",
+  "editionTitle_hi": "आईबी एसीआईओ दैनिक करेंट अफेयर्स — 27 दिसंबर 2026",
+  "articles": [
+    {
+      "id": "1",
+      "category": "Important Days",
+      "category_hi": "महत्वपूर्ण दिवस",
+      "title": "International Day of Epidemic Preparedness (27 December); Kenya Declares End of Ebola Outbreak",
+      "title_hi": "अंतरराष्ट्रीय महामारी तैयारी दिवस (27 दिसंबर); केन्या ने इबोला प्रकोप की समाप्ति घोषित की",
+      "image": null,
+      "summary": "The world observes the International Day of Epidemic Preparedness on 27 December, designated by UN General Assembly Resolution 75/27 in December 2020; this week Kenya officially declared the end of an Ebola (Bundibugyo) outbreak after 42 days without new cases.",
+      "summary_hi": "विश्व 27 दिसंबर को अंतरराष्ट्रीय महामारी तैयारी दिवस मनाता है, जिसे दिसंबर 2020 में संयुक्त राष्ट्र महासभा के प्रस्ताव 75/27 द्वारा निर्धारित किया गया; इस सप्ताह केन्या ने 42 दिनों तक कोई नया मामला न आने के बाद इबोला (बुंडीबुग्यो) प्रकोप की आधिकारिक समाप्ति घोषित की।",
+      "content": "The International Day of Epidemic Preparedness is observed on 27 December. It was designated by UN General Assembly Resolution 75/27 in December 2020, during the COVID-19 pandemic, to stress the importance of preventing and preparing for epidemics through public health systems, international cooperation, information sharing and adequate healthcare resources. 27 December is also the birth anniversary of Louis Pasteur, a pioneer of vaccines.\n\nThis week Kenya officially declared the end of an outbreak of the Bundibugyo strain of Ebola, after 42 consecutive days without a new case. The 42-day rule equals two full incubation periods of the Ebola virus (21 days each). India strengthened its own preparedness after COVID-19 through the National One Health Mission, the Integrated Disease Surveillance Programme and a network of virus research labs.\n\nFor IB ACIO: Day — International Day of Epidemic Preparedness (27 December); UNGA Resolution — 75/27 (December 2020); Kenya — declared end of Ebola Bundibugyo outbreak after 42 days; 42 days — two 21-day incubation periods; India — National One Health Mission, IDSP; WHO Pandemic Agreement — adopted May 2025.",
+      "content_hi": "अंतरराष्ट्रीय महामारी तैयारी दिवस 27 दिसंबर को मनाया जाता है। इसे कोविड-19 महामारी के दौरान दिसंबर 2020 में संयुक्त राष्ट्र महासभा के प्रस्ताव 75/27 द्वारा निर्धारित किया गया, ताकि जन स्वास्थ्य प्रणालियों, अंतरराष्ट्रीय सहयोग, सूचना साझा करने और पर्याप्त स्वास्थ्य संसाधनों के माध्यम से महामारियों की रोकथाम और तैयारी के महत्व पर ज़ोर दिया जा सके। 27 दिसंबर टीकों के अग्रदूत लुई पाश्चर की जयंती भी है।\n\nइस सप्ताह केन्या ने लगातार 42 दिनों तक कोई नया मामला न आने के बाद इबोला के बुंडीबुग्यो स्ट्रेन के प्रकोप की आधिकारिक समाप्ति घोषित की। 42 दिनों का नियम इबोला वायरस की दो पूर्ण ऊष्मायन अवधियों (प्रत्येक 21 दिन) के बराबर है। भारत ने कोविड-19 के बाद राष्ट्रीय वन हेल्थ मिशन, एकीकृत रोग निगरानी कार्यक्रम और वायरस अनुसंधान प्रयोगशालाओं के नेटवर्क के माध्यम से अपनी तैयारी मज़बूत की।\n\nIB ACIO: अंतरराष्ट्रीय महामारी तैयारी दिवस (27 दिसंबर); UNGA प्रस्ताव — 75/27 (दिसंबर 2020); केन्या — 42 दिनों बाद इबोला बुंडीबुग्यो प्रकोप की समाप्ति घोषित; 42 दिन — दो 21-दिवसीय ऊष्मायन अवधियाँ; भारत — राष्ट्रीय वन हेल्थ मिशन, IDSP; WHO महामारी समझौता — मई 2025 में अपनाया गया।",
+      "question": "Why does the WHO wait 42 days without new cases before declaring an Ebola outbreak over?",
+      "question_hi": "इबोला प्रकोप को समाप्त घोषित करने से पहले WHO नए मामलों के बिना 42 दिन प्रतीक्षा क्यों करता है?",
+      "options": [
+        "It is the time needed to produce a vaccine",
+        "It equals two maximum incubation periods of 21 days",
+        "It is the average survival time of the virus on surfaces",
+        "It is the period of immunity after recovery"
+      ],
+      "options_hi": [
+        "यह टीका बनाने में लगने वाला समय है",
+        "यह 21 दिनों की दो अधिकतम ऊष्मायन अवधियों के बराबर है",
+        "यह सतहों पर वायरस के जीवित रहने का औसत समय है",
+        "यह ठीक होने के बाद प्रतिरक्षा की अवधि है"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ebola's incubation period — the time from infection to symptoms — can be up to 21 days, so the WHO waits two full incubation periods (42 days) after the last confirmed patient tests negative or is buried, to be sure no hidden chain of transmission remains. Vaccine production time is the trap — an Ebola vaccine (Ervebo) already exists for the Zaire strain, and the countdown has nothing to do with making vaccines. The virus does not survive on surfaces for anywhere near 42 days.",
+      "explanation_hi": "इबोला की ऊष्मायन अवधि — संक्रमण से लक्षण तक का समय — 21 दिनों तक हो सकती है, इसलिए WHO अंतिम पुष्ट रोगी के नकारात्मक परीक्षण या दफ़नाने के बाद दो पूर्ण ऊष्मायन अवधियों (42 दिन) तक प्रतीक्षा करता है, ताकि यह सुनिश्चित हो कि संक्रमण की कोई छिपी श्रृंखला शेष नहीं है। टीका बनाने का समय भ्रम है — ज़ायरे स्ट्रेन के लिए इबोला टीका (एर्वेबो) पहले से मौजूद है, और इस उलटी गिनती का टीका बनाने से कोई संबंध नहीं है। वायरस सतहों पर 42 दिनों के आसपास भी जीवित नहीं रहता।",
+      "moreInfo": "The World Health Assembly adopted the WHO Pandemic Agreement in May 2025. India's National Institute of Virology is in Pune, and its BSL-4 lab handles the most dangerous viruses.",
+      "moreInfo_hi": "विश्व स्वास्थ्य सभा ने मई 2025 में WHO महामारी समझौता अपनाया। भारत का राष्ट्रीय विषाणु विज्ञान संस्थान पुणे में है, और इसकी BSL-4 प्रयोगशाला सबसे ख़तरनाक वायरसों को संभालती है।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "2",
+      "category": "States",
+      "category_hi": "राज्य",
+      "title": "Andaman Island Tourism Festival 2026 Begins at Sri Vijaya Puram (27–31 December)",
+      "title_hi": "अंडमान द्वीप पर्यटन महोत्सव 2026 श्री विजय पुरम में शुरू (27–31 दिसंबर)",
+      "image": null,
+      "summary": "The five-day Island Tourism Festival 2026 begins on 27 December at Sri Vijaya Puram, Andaman and Nicobar Islands, with Vice President C.P. Radhakrishnan scheduled to inaugurate it.",
+      "summary_hi": "पाँच दिवसीय द्वीप पर्यटन महोत्सव 2026 27 दिसंबर को श्री विजय पुरम, अंडमान और निकोबार द्वीप समूह में शुरू हो रहा है, जिसका उद्घाटन उपराष्ट्रपति सी पी राधाकृष्णन द्वारा किया जाना निर्धारित है।",
+      "content": "The five-day Island Tourism Festival 2026 begins on 27 December and runs until 31 December. It is organised by the Andaman and Nicobar Tourism Department with the Department of Art and Culture. Main events are at the ITF Ground in Sri Vijaya Puram, with programmes across South, North and Middle Andaman and the Nicobar district. Vice President C.P. Radhakrishnan is scheduled to inaugurate it, and the festival will feature folk dance, music, a comedy poets' meet, handicrafts and local cuisine.\n\nTourism is a major source of income for the islands, which are known for beaches, coral reefs, the Cellular Jail and diving at Swaraj Dweep (Havelock). At the same time the islands are ecologically fragile and home to protected tribes such as the Jarawa, Sentinelese and Shompen, so tourism has to be balanced with conservation and tribal rights.\n\nFor IB ACIO: Event — Island Tourism Festival 2026 (27–31 Dec); Venue — Sri Vijaya Puram (ITF Ground) and other islands; Inauguration — Vice President C.P. Radhakrishnan (scheduled); Organiser — A&N Tourism Department; Port Blair renamed — Sri Vijaya Puram (2024); Havelock — Swaraj Dweep.",
+      "content_hi": "पाँच दिवसीय द्वीप पर्यटन महोत्सव 2026 27 दिसंबर को शुरू होकर 31 दिसंबर तक चलेगा। इसका आयोजन अंडमान और निकोबार पर्यटन विभाग कला और संस्कृति विभाग के साथ कर रहा है। मुख्य कार्यक्रम श्री विजय पुरम के ITF मैदान में हैं, और दक्षिण, उत्तर और मध्य अंडमान तथा निकोबार ज़िले में भी कार्यक्रम होंगे। उपराष्ट्रपति सी पी राधाकृष्णन द्वारा इसका उद्घाटन निर्धारित है, और महोत्सव में लोक नृत्य, संगीत, हास्य कवि सम्मेलन, हस्तशिल्प और स्थानीय व्यंजन होंगे।\n\nपर्यटन द्वीपों की आय का प्रमुख स्रोत है, जो समुद्र तटों, प्रवाल भित्तियों, सेलुलर जेल और स्वराज द्वीप (हैवलॉक) में गोताखोरी के लिए प्रसिद्ध हैं। साथ ही द्वीप पारिस्थितिक रूप से नाज़ुक हैं और जारवा, सेंटिनली और शोम्पेन जैसी संरक्षित जनजातियों का घर हैं, इसलिए पर्यटन को संरक्षण और जनजातीय अधिकारों के साथ संतुलित करना होता है।\n\nIB ACIO: द्वीप पर्यटन महोत्सव 2026 (27–31 दिसंबर); स्थल — श्री विजय पुरम (ITF मैदान) और अन्य द्वीप; उद्घाटन — उपराष्ट्रपति सी पी राधाकृष्णन (निर्धारित); आयोजक — अंडमान और निकोबार पर्यटन विभाग; पोर्ट ब्लेयर का नया नाम — श्री विजय पुरम (2024); हैवलॉक — स्वराज द्वीप।",
+      "question": "In 2018, Havelock Island in the Andamans was renamed as what?",
+      "question_hi": "2018 में अंडमान के हैवलॉक द्वीप का नाम बदलकर क्या रखा गया?",
+      "options": [
+        "Swaraj Dweep",
+        "Shaheed Dweep",
+        "Netaji Subhas Chandra Bose Dweep",
+        "Sri Vijaya Puram"
+      ],
+      "options_hi": [
+        "स्वराज द्वीप",
+        "शहीद द्वीप",
+        "नेताजी सुभाष चंद्र बोस द्वीप",
+        "श्री विजय पुरम"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In December 2018, on the 75th anniversary of Netaji Subhas Chandra Bose hoisting the tricolour at Port Blair, Havelock Island became Swaraj Dweep, Neil Island became Shaheed Dweep, and Ross Island became Netaji Subhas Chandra Bose Dweep. Shaheed Dweep is the trap — it was renamed in the same announcement, but it is the former Neil Island. Sri Vijaya Puram is the new name of Port Blair, given in 2024.",
+      "explanation_hi": "दिसंबर 2018 में, नेताजी सुभाष चंद्र बोस द्वारा पोर्ट ब्लेयर में तिरंगा फहराने की 75वीं वर्षगाँठ पर, हैवलॉक द्वीप स्वराज द्वीप, नील द्वीप शहीद द्वीप, और रॉस द्वीप नेताजी सुभाष चंद्र बोस द्वीप बना। शहीद द्वीप भ्रम है — इसका नाम उसी घोषणा में बदला गया, पर यह पूर्व नील द्वीप है। श्री विजय पुरम पोर्ट ब्लेयर का 2024 में दिया गया नया नाम है।",
+      "moreInfo": "Netaji hoisted the national flag at Port Blair on 30 December 1943. In 2023, 21 unnamed islands of the Andamans were named after the country's Param Vir Chakra awardees.",
+      "moreInfo_hi": "नेताजी ने 30 दिसंबर 1943 को पोर्ट ब्लेयर में राष्ट्रीय ध्वज फहराया। 2023 में अंडमान के 21 अनाम द्वीपों का नाम देश के परमवीर चक्र विजेताओं के नाम पर रखा गया।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "3",
+      "category": "Polity & Justice",
+      "category_hi": "राजव्यवस्था एवं न्याय",
+      "title": "Chandigarh Municipal Corporation Election Results Declared",
+      "title_hi": "चंडीगढ़ नगर निगम चुनाव परिणाम घोषित",
+      "image": null,
+      "summary": "Results of the Chandigarh Municipal Corporation election were declared on 26 December 2026, with the BJP–Shiromani Akali Dal alliance winning 18 of the 35 wards, a majority, according to reports; counting in one ward was halted over an EVM technical issue.",
+      "summary_hi": "रिपोर्टों के अनुसार 26 दिसंबर 2026 को चंडीगढ़ नगर निगम चुनाव के परिणाम घोषित हुए, जिसमें भाजपा–शिरोमणि अकाली दल गठबंधन ने 35 में से 18 वार्ड जीतकर बहुमत पाया; एक वार्ड में EVM की तकनीकी समस्या के कारण गिनती रोकी गई।",
+      "content": "Results of the Chandigarh Municipal Corporation election were declared on 26 December 2026. According to reports, the BJP–Shiromani Akali Dal alliance won 18 of the 35 wards, a majority, with the BJP winning 17 and the SAD 1. The Congress won 12 wards, the AAP 2 and independents 2. Counting in Ward 19 was halted because of a technical issue with an electronic voting machine.\n\nMunicipal corporations are urban local bodies that run city services such as water supply, sanitation, roads and street lighting. The 74th Constitutional Amendment Act, 1992 gave them constitutional status. Elections to urban local bodies are conducted by State Election Commissions, not the Election Commission of India; in a Union Territory like Chandigarh, the local body poll is conducted by the UT's State Election Commission.\n\nFor IB ACIO: News — Chandigarh MC election results (26 Dec 2026); Wards — 35; Result — BJP–SAD alliance 18 (majority), Congress 12, AAP 2, Independents 2; Urban local bodies — 74th Amendment (1992), Part IXA, Twelfth Schedule; Conducted by — State Election Commission.",
+      "content_hi": "26 दिसंबर 2026 को चंडीगढ़ नगर निगम चुनाव के परिणाम घोषित हुए। रिपोर्टों के अनुसार भाजपा–शिरोमणि अकाली दल गठबंधन ने 35 में से 18 वार्ड जीतकर बहुमत पाया, जिसमें भाजपा ने 17 और अकाली दल ने 1 वार्ड जीता। कांग्रेस ने 12 वार्ड, आप ने 2 और निर्दलीयों ने 2 वार्ड जीते। वार्ड 19 में इलेक्ट्रॉनिक वोटिंग मशीन की तकनीकी समस्या के कारण गिनती रोकी गई।\n\nनगर निगम शहरी स्थानीय निकाय हैं जो जल आपूर्ति, स्वच्छता, सड़कें और स्ट्रीट लाइट जैसी शहरी सेवाएँ चलाते हैं। 74वें संविधान संशोधन अधिनियम, 1992 ने उन्हें संवैधानिक दर्जा दिया। शहरी स्थानीय निकायों के चुनाव भारत निर्वाचन आयोग नहीं, बल्कि राज्य निर्वाचन आयोग कराते हैं; चंडीगढ़ जैसे केंद्र शासित प्रदेश में स्थानीय निकाय चुनाव उस केंद्र शासित प्रदेश का राज्य निर्वाचन आयोग कराता है।\n\nIB ACIO: चंडीगढ़ नगर निगम चुनाव परिणाम (26 दिसंबर 2026); वार्ड — 35; परिणाम — भाजपा–अकाली दल गठबंधन 18 (बहुमत), कांग्रेस 12, आप 2, निर्दलीय 2; शहरी स्थानीय निकाय — 74वाँ संशोधन (1992), भाग IXA, बारहवीं अनुसूची; संचालन — राज्य निर्वाचन आयोग।",
+      "question": "Who is the Administrator of the Union Territory of Chandigarh?",
+      "question_hi": "केंद्र शासित प्रदेश चंडीगढ़ का प्रशासक कौन है?",
+      "options": [
+        "The Governor of Haryana",
+        "A Lieutenant Governor appointed separately",
+        "The Governor of Punjab",
+        "The Chief Minister of Punjab"
+      ],
+      "options_hi": [
+        "हरियाणा के राज्यपाल",
+        "अलग से नियुक्त उपराज्यपाल",
+        "पंजाब के राज्यपाल",
+        "पंजाब के मुख्यमंत्री"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Since 1984, the Governor of Punjab has also served as the Administrator of Chandigarh, which is the shared capital of Punjab and Haryana. The Governor of Haryana is the trap — Chandigarh is Haryana's capital too, but the post is held by Punjab's Governor. A separate Lieutenant Governor runs UTs such as Delhi, Puducherry and Ladakh, and a Chief Minister has no role in administering a UT without a legislature.",
+      "explanation_hi": "1984 से पंजाब के राज्यपाल चंडीगढ़ के प्रशासक के रूप में भी कार्य करते हैं, जो पंजाब और हरियाणा की साझा राजधानी है। हरियाणा के राज्यपाल भ्रम हैं — चंडीगढ़ हरियाणा की भी राजधानी है, पर यह पद पंजाब के राज्यपाल के पास है। दिल्ली, पुडुचेरी और लद्दाख जैसे केंद्र शासित प्रदेशों को अलग उपराज्यपाल चलाते हैं, और विधायिका रहित केंद्र शासित प्रदेश के प्रशासन में मुख्यमंत्री की कोई भूमिका नहीं होती।",
+      "moreInfo": "Chandigarh was designed by the Swiss-French architect Le Corbusier; its Capitol Complex is a UNESCO World Heritage Site (2016). Chandigarh became a Union Territory on 1 November 1966, when Haryana was carved out of Punjab.",
+      "moreInfo_hi": "चंडीगढ़ की रूपरेखा स्विस-फ़्रांसीसी वास्तुकार ले कॉर्बूज़िए ने बनाई; इसका कैपिटल कॉम्प्लेक्स यूनेस्को विश्व धरोहर स्थल (2016) है। चंडीगढ़ 1 नवंबर 1966 को केंद्र शासित प्रदेश बना, जब पंजाब से हरियाणा को अलग किया गया।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "4",
+      "category": "Environment",
+      "category_hi": "पर्यावरण",
+      "title": "Avalanche in Gurez Valley of Bandipora Kills Three Amid Heavy Snowfall in Kashmir",
+      "title_hi": "कश्मीर में भारी बर्फ़बारी के बीच बांदीपोरा की गुरेज़ घाटी में हिमस्खलन से तीन की मौत",
+      "image": null,
+      "summary": "An avalanche in the Gurez valley of Bandipora district, Jammu and Kashmir, killed three people, with one reported missing, amid heavy snowfall that disrupted road and air travel in the region.",
+      "summary_hi": "जम्मू और कश्मीर के बांदीपोरा ज़िले की गुरेज़ घाटी में हिमस्खलन से तीन लोगों की मौत हुई और एक के लापता होने की सूचना है, जबकि भारी बर्फ़बारी ने क्षेत्र में सड़क और हवाई यात्रा बाधित की।",
+      "content": "An avalanche struck the Gurez valley in Bandipora district of Jammu and Kashmir, killing three people, with one person reported missing and houses damaged, according to reports. Heavy snowfall across the region disrupted road and air travel. The Kashmir valley is now in 'Chillai Kalan', the harshest 40-day period of winter, which began around 21 December.\n\nGurez is a remote valley close to the Line of Control, through which the Kishanganga river flows before entering Pakistan-administered Kashmir, where it is called the Neelum. The valley is often cut off in winter when the Razdan Pass is closed by snow. Avalanches occur when heavy snow piles up on steep slopes and suddenly slides down; agencies such as DRDO's Defence Geoinformatics Research Establishment (DGRE) issue avalanche warnings for the Himalayan regions.\n\nFor IB ACIO: News — avalanche in Gurez, Bandipora (J&K), three killed; Cause — heavy snowfall; Gurez — near LoC, on Kishanganga river; Pass — Razdan Pass; Season — Chillai Kalan (40 days from ~21 Dec); Avalanche warnings — DRDO's DGRE (Chandigarh).",
+      "content_hi": "रिपोर्टों के अनुसार जम्मू और कश्मीर के बांदीपोरा ज़िले की गुरेज़ घाटी में हिमस्खलन से तीन लोगों की मौत हो गई, एक व्यक्ति के लापता होने की सूचना है और घरों को नुकसान पहुँचा है। क्षेत्र में भारी बर्फ़बारी ने सड़क और हवाई यात्रा बाधित की। कश्मीर घाटी अब 'चिल्लई कलां' में है, जो सर्दी की सबसे कठोर 40-दिवसीय अवधि है और लगभग 21 दिसंबर से शुरू हुई।\n\nगुरेज़ नियंत्रण रेखा के निकट एक सुदूर घाटी है, जिससे होकर किशनगंगा नदी पाकिस्तान-प्रशासित कश्मीर में प्रवेश करने से पहले बहती है, जहाँ इसे नीलम कहा जाता है। राज़दान दर्रा बर्फ़ से बंद होने पर सर्दियों में घाटी अक्सर कट जाती है। हिमस्खलन तब होते हैं जब खड़ी ढलानों पर भारी बर्फ़ जमा होकर अचानक नीचे फिसलती है; DRDO के रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान (DGRE) जैसी एजेंसियाँ हिमालयी क्षेत्रों हेतु हिमस्खलन चेतावनी जारी करती हैं।\n\nIB ACIO: गुरेज़, बांदीपोरा (जम्मू और कश्मीर) में हिमस्खलन, तीन की मौत; कारण — भारी बर्फ़बारी; गुरेज़ — नियंत्रण रेखा के पास, किशनगंगा नदी पर; दर्रा — राज़दान दर्रा; मौसम — चिल्लई कलां (~21 दिसंबर से 40 दिन); हिमस्खलन चेतावनी — DRDO का DGRE (चंडीगढ़)।",
+      "question": "The Kishanganga river, which flows through the Gurez valley, is known by what name after it enters Pakistan-administered Kashmir?",
+      "question_hi": "गुरेज़ घाटी से बहने वाली किशनगंगा नदी पाकिस्तान-प्रशासित कश्मीर में प्रवेश करने के बाद किस नाम से जानी जाती है?",
+      "options": [
+        "Jhelum",
+        "Kunhar",
+        "Chenab",
+        "Neelum"
+      ],
+      "options_hi": [
+        "झेलम",
+        "कुन्हार",
+        "चिनाब",
+        "नीलम"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The Kishanganga is called the Neelum river in Pakistan-administered Kashmir; it later joins the Jhelum near Muzaffarabad. Jhelum is the trap — the Kishanganga is its tributary, but it keeps a separate name until the confluence. India's Kishanganga Hydroelectric Project diverts its water to the Wular Lake area, and Pakistan built the Neelum–Jhelum project downstream. The Chenab is a separate Indus tributary flowing through Jammu.",
+      "explanation_hi": "किशनगंगा को पाकिस्तान-प्रशासित कश्मीर में नीलम नदी कहा जाता है; यह बाद में मुज़फ़्फ़राबाद के पास झेलम से मिलती है। झेलम भ्रम है — किशनगंगा इसकी सहायक नदी है, पर संगम तक इसका अलग नाम रहता है। भारत की किशनगंगा जलविद्युत परियोजना इसका पानी वुलर झील क्षेत्र की ओर मोड़ती है, और पाकिस्तान ने निचले हिस्से में नीलम–झेलम परियोजना बनाई। चिनाब जम्मू से होकर बहने वाली सिंधु की अलग सहायक नदी है।",
+      "moreInfo": "Under the Indus Waters Treaty (1960), the eastern rivers (Ravi, Beas, Sutlej) went to India and the western rivers (Indus, Jhelum, Chenab) mainly to Pakistan; India placed the treaty in abeyance in April 2025. The Snow and Avalanche Study Establishment (SASE) was merged into DRDO's DGRE in 2020.",
+      "moreInfo_hi": "सिंधु जल संधि (1960) के तहत पूर्वी नदियाँ (रावी, ब्यास, सतलुज) भारत को और पश्चिमी नदियाँ (सिंधु, झेलम, चिनाब) मुख्य रूप से पाकिस्तान को मिलीं; भारत ने अप्रैल 2025 में संधि को स्थगित कर दिया। हिम और हिमस्खलन अध्ययन प्रतिष्ठान (SASE) का 2020 में DRDO के DGRE में विलय हुआ।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "5",
+      "category": "Internal Security",
+      "category_hi": "आंतरिक सुरक्षा",
+      "title": "Suspected Explosion at Illegal Rat-Hole Coal Mine in Meghalaya's East Jaintia Hills",
+      "title_hi": "मेघालय के पूर्वी जयंतिया हिल्स में अवैध रैट-होल कोयला खदान में संदिग्ध विस्फोट",
+      "image": null,
+      "summary": "A suspected explosion at an illegal rat-hole coal mine in East Jaintia Hills district, Meghalaya, triggered a rescue operation; Assam Police reported eight workers from Assam dead, while Meghalaya authorities said casualties were still being verified.",
+      "summary_hi": "मेघालय के पूर्वी जयंतिया हिल्स ज़िले में एक अवैध रैट-होल कोयला खदान में संदिग्ध विस्फोट के बाद बचाव अभियान शुरू हुआ; असम पुलिस ने असम के आठ श्रमिकों की मौत की सूचना दी, जबकि मेघालय के अधिकारियों ने कहा कि हताहतों की पुष्टि अभी की जा रही है।",
+      "content": "A suspected explosion at an illegal rat-hole coal mine in East Jaintia Hills district of Meghalaya triggered a rescue operation. According to reports, Assam Police said eight workers from Assam had died, with others feared trapped, while Meghalaya authorities said the number of casualties was still being verified.\n\nRat-hole mining involves digging narrow tunnels, often just 3–4 feet high, into hillsides to extract thin coal seams; workers, sometimes including children, crawl in to dig. It is extremely dangerous because of flooding, gas build-up and collapses. The National Green Tribunal banned rat-hole mining in Meghalaya in 2014, but illegal mining has continued. In December 2018, 15 miners were trapped in a flooded mine at Ksan in the same district. Such illegal operations also raise concerns about labour trafficking and extortion.\n\nFor IB ACIO: News — suspected explosion at illegal rat-hole coal mine, East Jaintia Hills (Meghalaya); Reported toll — 8 workers from Assam (per Assam Police); Rat-hole mining — narrow tunnels, unscientific; Ban — National Green Tribunal (2014); Earlier tragedy — Ksan mine flooding (Dec 2018, 15 trapped); Related — Chinakuri colliery explosion (42 killed) under NHRC scrutiny.",
+      "content_hi": "मेघालय के पूर्वी जयंतिया हिल्स ज़िले में एक अवैध रैट-होल कोयला खदान में संदिग्ध विस्फोट के बाद बचाव अभियान शुरू हुआ। रिपोर्टों के अनुसार असम पुलिस ने कहा कि असम के आठ श्रमिकों की मौत हो गई है और अन्य के फँसे होने की आशंका है, जबकि मेघालय के अधिकारियों ने कहा कि हताहतों की संख्या की अभी पुष्टि की जा रही है।\n\nरैट-होल खनन में पतली कोयला परतें निकालने हेतु पहाड़ियों में संकरी सुरंगें खोदी जाती हैं, जो अक्सर केवल 3–4 फ़ीट ऊँची होती हैं; श्रमिक, कभी-कभी बच्चे भी, खुदाई के लिए रेंगकर अंदर जाते हैं। बाढ़, गैस जमा होने और ढहने के कारण यह अत्यंत ख़तरनाक है। राष्ट्रीय हरित अधिकरण ने 2014 में मेघालय में रैट-होल खनन पर प्रतिबंध लगाया, पर अवैध खनन जारी रहा है। दिसंबर 2018 में इसी ज़िले के क्सान में बाढ़ग्रस्त खदान में 15 खनिक फँस गए थे। ऐसे अवैध कार्य श्रमिक तस्करी और जबरन वसूली को लेकर भी चिंताएँ पैदा करते हैं।\n\nIB ACIO: पूर्वी जयंतिया हिल्स (मेघालय) में अवैध रैट-होल कोयला खदान में संदिग्ध विस्फोट; रिपोर्ट किया गया आँकड़ा — असम के 8 श्रमिक (असम पुलिस के अनुसार); रैट-होल खनन — संकरी सुरंगें, अवैज्ञानिक; प्रतिबंध — राष्ट्रीय हरित अधिकरण (2014); पहले की त्रासदी — क्सान खदान बाढ़ (दिसंबर 2018, 15 फँसे); संबंधित — चिनाकुरी कोयला खदान विस्फोट (42 मृत) NHRC की जाँच में।",
+      "question": "The National Green Tribunal (NGT), which banned rat-hole mining in Meghalaya, was established under an Act passed in which year?",
+      "question_hi": "मेघालय में रैट-होल खनन पर प्रतिबंध लगाने वाला राष्ट्रीय हरित अधिकरण (NGT) किस वर्ष पारित अधिनियम के तहत स्थापित हुआ?",
+      "options": [
+        "1986",
+        "2010",
+        "2002",
+        "2014"
+      ],
+      "options_hi": [
+        "1986",
+        "2010",
+        "2002",
+        "2014"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The NGT was set up under the National Green Tribunal Act, 2010 to dispose of environmental cases quickly; its principal bench is in New Delhi. 1986 is the trap — that is the year of the Environment (Protection) Act, passed after the Bhopal gas tragedy, which the NGT enforces but which did not create it. 2014 is when the NGT banned rat-hole mining, and 2002 brought the Biological Diversity Act.",
+      "explanation_hi": "पर्यावरणीय मामलों के शीघ्र निपटारे हेतु NGT राष्ट्रीय हरित अधिकरण अधिनियम, 2010 के तहत स्थापित हुआ; इसकी प्रधान पीठ नई दिल्ली में है। 1986 भ्रम है — यह भोपाल गैस त्रासदी के बाद पारित पर्यावरण (संरक्षण) अधिनियम का वर्ष है, जिसे NGT लागू करता है पर जिसने इसे नहीं बनाया। 2014 में NGT ने रैट-होल खनन पर प्रतिबंध लगाया, और 2002 में जैविक विविधता अधिनियम आया।",
+      "moreInfo": "Rat-hole miners from Meghalaya helped rescue 41 workers trapped in the Silkyara tunnel in Uttarakhand in November 2023. Mines safety in India is overseen by the Directorate General of Mines Safety (DGMS), Dhanbad.",
+      "moreInfo_hi": "मेघालय के रैट-होल खनिकों ने नवंबर 2023 में उत्तराखंड की सिल्क्यारा सुरंग में फँसे 41 श्रमिकों को बचाने में मदद की। भारत में खदान सुरक्षा की देखरेख खान सुरक्षा महानिदेशालय (DGMS), धनबाद करता है।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "6",
+      "category": "Economy",
+      "category_hi": "अर्थव्यवस्था",
+      "title": "Tributes Paid to Former PM Dr Manmohan Singh on His Second Death Anniversary",
+      "title_hi": "पूर्व प्रधानमंत्री डॉ मनमोहन सिंह को उनकी दूसरी पुण्यतिथि पर श्रद्धांजलि",
+      "image": null,
+      "summary": "Leaders paid tributes to former Prime Minister Dr Manmohan Singh on 26 December 2026, his second death anniversary; he is remembered as the architect of India's 1991 economic reforms.",
+      "summary_hi": "नेताओं ने 26 दिसंबर 2026 को पूर्व प्रधानमंत्री डॉ मनमोहन सिंह को उनकी दूसरी पुण्यतिथि पर श्रद्धांजलि दी; उन्हें भारत के 1991 के आर्थिक सुधारों के शिल्पकार के रूप में याद किया जाता है।",
+      "content": "Leaders across parties paid tributes to former Prime Minister Dr Manmohan Singh on 26 December 2026, his second death anniversary. He died on 26 December 2024 at the age of 92. An economist trained at Cambridge and Oxford, he served as Chief Economic Adviser, Governor of the Reserve Bank of India (1982–85) and Deputy Chairman of the Planning Commission before entering politics.\n\nAs Finance Minister from 1991 to 1996, he led the liberalisation, privatisation and globalisation (LPG) reforms during the balance-of-payments crisis of 1991 — cutting the licence raj, lowering import tariffs and opening the economy to foreign investment. As Prime Minister from 2004 to 2014, his government passed the Right to Information Act (2005) and the rural employment guarantee law (2005), and signed the India–US civil nuclear deal (2008).\n\nFor IB ACIO: News — 2nd death anniversary of Dr Manmohan Singh (died 26 Dec 2024); FM — 1991–96 (1991 reforms, LPG); PM — 2004–2014 (13th PM); Earlier posts — RBI Governor (1982–85), CEA, Planning Commission Deputy Chairman; Key laws — RTI Act 2005, MGNREGA 2005; India–US nuclear deal — 2008.",
+      "content_hi": "सभी दलों के नेताओं ने 26 दिसंबर 2026 को पूर्व प्रधानमंत्री डॉ मनमोहन सिंह को उनकी दूसरी पुण्यतिथि पर श्रद्धांजलि दी। उनका निधन 26 दिसंबर 2024 को 92 वर्ष की आयु में हुआ। कैम्ब्रिज और ऑक्सफ़ोर्ड में प्रशिक्षित अर्थशास्त्री, उन्होंने राजनीति में आने से पहले मुख्य आर्थिक सलाहकार, भारतीय रिज़र्व बैंक के गवर्नर (1982–85) और योजना आयोग के उपाध्यक्ष के रूप में कार्य किया।\n\n1991 से 1996 तक वित्त मंत्री के रूप में उन्होंने 1991 के भुगतान संतुलन संकट के दौरान उदारीकरण, निजीकरण और वैश्वीकरण (LPG) सुधारों का नेतृत्व किया — लाइसेंस राज घटाया, आयात शुल्क कम किए और अर्थव्यवस्था को विदेशी निवेश के लिए खोला। 2004 से 2014 तक प्रधानमंत्री के रूप में उनकी सरकार ने सूचना का अधिकार अधिनियम (2005) और ग्रामीण रोज़गार गारंटी कानून (2005) पारित किए, और भारत–अमेरिका असैन्य परमाणु समझौते (2008) पर हस्ताक्षर किए।\n\nIB ACIO: डॉ मनमोहन सिंह की दूसरी पुण्यतिथि (निधन 26 दिसंबर 2024); वित्त मंत्री — 1991–96 (1991 सुधार, LPG); प्रधानमंत्री — 2004–2014 (13वें प्रधानमंत्री); पूर्व पद — RBI गवर्नर (1982–85), CEA, योजना आयोग उपाध्यक्ष; प्रमुख कानून — RTI अधिनियम 2005, MGNREGA 2005; भारत–अमेरिका परमाणु समझौता — 2008।",
+      "question": "Under which Prime Minister did Dr Manmohan Singh serve as Finance Minister and launch the 1991 economic reforms?",
+      "question_hi": "डॉ मनमोहन सिंह ने किस प्रधानमंत्री के अधीन वित्त मंत्री के रूप में कार्य किया और 1991 के आर्थिक सुधार शुरू किए?",
+      "options": [
+        "Rajiv Gandhi",
+        "P.V. Narasimha Rao",
+        "Chandra Shekhar",
+        "H.D. Deve Gowda"
+      ],
+      "options_hi": [
+        "राजीव गांधी",
+        "पी वी नरसिम्हा राव",
+        "चंद्रशेखर",
+        "एच डी देवेगौड़ा"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Manmohan Singh was Finance Minister in P.V. Narasimha Rao's government (1991–96) and presented the landmark Budget of July 1991. Chandra Shekhar is the trap — the 1991 balance-of-payments crisis began under his government, which pledged gold to raise foreign exchange, but the reforms were launched after Rao took over in June 1991. Rajiv Gandhi had died in May 1991, and Deve Gowda became PM in 1996.",
+      "explanation_hi": "मनमोहन सिंह पी वी नरसिम्हा राव की सरकार (1991–96) में वित्त मंत्री थे और उन्होंने जुलाई 1991 का ऐतिहासिक बजट पेश किया। चंद्रशेखर भ्रम हैं — 1991 का भुगतान संतुलन संकट उनकी सरकार के समय शुरू हुआ, जिसने विदेशी मुद्रा जुटाने हेतु सोना गिरवी रखा, पर सुधार जून 1991 में राव के पदभार संभालने के बाद शुरू हुए। राजीव गांधी की मई 1991 में मृत्यु हो गई थी, और देवेगौड़ा 1996 में प्रधानमंत्री बने।",
+      "moreInfo": "Manmohan Singh was the first Sikh Prime Minister of India and the first since Nehru to be re-elected after a full five-year term. He was a member of the Rajya Sabha from Assam and later Rajasthan.",
+      "moreInfo_hi": "मनमोहन सिंह भारत के पहले सिख प्रधानमंत्री थे और नेहरू के बाद पूर्ण पाँच वर्ष के कार्यकाल के बाद पुनः निर्वाचित होने वाले पहले प्रधानमंत्री थे। वे असम से और बाद में राजस्थान से राज्यसभा सदस्य रहे।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "7",
+      "category": "Banking & Finance",
+      "category_hi": "बैंकिंग एवं वित्त",
+      "title": "RBI Fixes Redemption Price of Sovereign Gold Bond 2019-20 Series VII at ₹12,887 per Unit",
+      "title_hi": "RBI ने सॉवरेन गोल्ड बॉन्ड 2019-20 सीरीज़ VII का मोचन मूल्य ₹12,887 प्रति यूनिट तय किया",
+      "image": null,
+      "summary": "The Reserve Bank of India has fixed the redemption price of the Sovereign Gold Bond 2019-20 Series VII at ₹12,887 per unit, more than three times its issue price, reflecting the sharp rise in gold prices.",
+      "summary_hi": "भारतीय रिज़र्व बैंक ने सॉवरेन गोल्ड बॉन्ड 2019-20 सीरीज़ VII का मोचन मूल्य ₹12,887 प्रति यूनिट तय किया है, जो इसके निर्गम मूल्य के तीन गुना से अधिक है और सोने की कीमतों में तीव्र वृद्धि को दर्शाता है।",
+      "content": "The Reserve Bank of India has fixed the redemption price of the Sovereign Gold Bond (SGB) 2019-20 Series VII at ₹12,887 per unit, where one unit equals one gram of gold. The series was issued in December 2019 at under ₹4,000 per gram, so investors who redeem now get more than three times their money, in addition to the 2.5% annual interest paid on the bonds.\n\nSGBs are government securities denominated in grams of gold, issued by the RBI on behalf of the Government of India since November 2015. They have an eight-year tenure, with an option of early redemption after the fifth year on interest payment dates, and capital gains on redemption at maturity are tax-free for individuals. The scheme was meant to reduce physical gold imports, which widen the current account deficit, but the government has not issued fresh tranches since early 2024, as the steep rise in gold prices made the scheme costly for it.\n\nFor IB ACIO: News — SGB 2019-20 Series VII redemption price ₹12,887 per unit; Issuer — RBI on behalf of GoI; First issue — November 2015; Tenure — 8 years (early exit after 5th year); Interest — 2.5% per annum; Unit — 1 gram of gold; Tax — capital gains at maturity exempt for individuals.",
+      "content_hi": "भारतीय रिज़र्व बैंक ने सॉवरेन गोल्ड बॉन्ड (SGB) 2019-20 सीरीज़ VII का मोचन मूल्य ₹12,887 प्रति यूनिट तय किया है, जहाँ एक यूनिट एक ग्राम सोने के बराबर है। यह सीरीज़ दिसंबर 2019 में ₹4,000 प्रति ग्राम से कम पर जारी हुई थी, इसलिए अब मोचन करने वाले निवेशकों को बॉन्ड पर मिलने वाले 2.5% वार्षिक ब्याज के अतिरिक्त अपने पैसे का तीन गुना से अधिक मिलता है।\n\nSGB ग्राम सोने में अंकित सरकारी प्रतिभूतियाँ हैं, जिन्हें नवंबर 2015 से भारत सरकार की ओर से RBI जारी करता है। इनकी अवधि आठ वर्ष है, जिसमें पाँचवें वर्ष के बाद ब्याज भुगतान तिथियों पर समय से पहले मोचन का विकल्प है, और व्यक्तियों के लिए परिपक्वता पर मोचन से होने वाला पूँजीगत लाभ कर-मुक्त है। योजना का उद्देश्य भौतिक सोने के आयात को घटाना था, जो चालू खाता घाटा बढ़ाता है, पर सोने की कीमतों में भारी वृद्धि से योजना सरकार के लिए महँगी हो जाने के कारण 2024 की शुरुआत से नई किस्तें जारी नहीं की गई हैं।\n\nIB ACIO: SGB 2019-20 सीरीज़ VII मोचन मूल्य ₹12,887 प्रति यूनिट; जारीकर्ता — भारत सरकार की ओर से RBI; पहला निर्गम — नवंबर 2015; अवधि — 8 वर्ष (5वें वर्ष के बाद जल्दी निकासी); ब्याज — 2.5% प्रति वर्ष; यूनिट — 1 ग्राम सोना; कर — व्यक्तियों हेतु परिपक्वता पर पूँजीगत लाभ मुक्त।",
+      "question": "What is the tenure of a Sovereign Gold Bond?",
+      "question_hi": "सॉवरेन गोल्ड बॉन्ड की अवधि कितनी होती है?",
+      "options": [
+        "8 years",
+        "5 years",
+        "10 years",
+        "3 years"
+      ],
+      "options_hi": [
+        "8 वर्ष",
+        "5 वर्ष",
+        "10 वर्ष",
+        "3 वर्ष"
+      ],
+      "correctAnswer": 0,
+      "explanation": "SGBs have a tenure of eight years. 5 years is the trap — early redemption is allowed after the fifth year on interest payment dates, which is why many people remember that number, but the full tenure is eight years. The bonds pay 2.5% interest a year, credited every six months.",
+      "explanation_hi": "SGB की अवधि आठ वर्ष होती है। 5 वर्ष भ्रम है — पाँचवें वर्ष के बाद ब्याज भुगतान तिथियों पर समय से पहले मोचन की अनुमति है, इसीलिए कई लोग यह संख्या याद रखते हैं, पर पूर्ण अवधि आठ वर्ष है। बॉन्ड पर 2.5% वार्षिक ब्याज मिलता है, जो हर छह महीने में जमा होता है।",
+      "moreInfo": "The SGB redemption price is based on the simple average of the closing price of 999-purity gold published by the India Bullion and Jewellers Association (IBJA) for the three previous business days. India is the world's second-largest consumer of gold after China.",
+      "moreInfo_hi": "SGB का मोचन मूल्य भारतीय सर्राफ़ा और ज्वैलर्स संघ (IBJA) द्वारा प्रकाशित 999 शुद्धता वाले सोने के पिछले तीन कारोबारी दिनों के समापन मूल्य के साधारण औसत पर आधारित होता है। भारत चीन के बाद विश्व का दूसरा सबसे बड़ा सोना उपभोक्ता है।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "8",
+      "category": "International",
+      "category_hi": "अंतरराष्ट्रीय",
+      "title": "US and China Extend Trade Truce by Six Months to July 2027",
+      "title_hi": "अमेरिका और चीन ने व्यापार युद्धविराम छह महीने बढ़ाकर जुलाई 2027 तक किया",
+      "image": null,
+      "summary": "US President Donald Trump and Chinese President Xi Jinping have agreed to extend their trade truce by six months until 10 July 2027, the US Treasury announced, amid continuing tensions over advanced computer chips.",
+      "summary_hi": "अमेरिकी ट्रेज़री ने घोषणा की कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप और चीनी राष्ट्रपति शी जिनपिंग ने उन्नत कंप्यूटर चिप्स पर जारी तनाव के बीच अपने व्यापार युद्धविराम को छह महीने बढ़ाकर 10 जुलाई 2027 तक करने पर सहमति दी है।",
+      "content": "The United States and China have agreed to extend their trade truce by six months, until 10 July 2027, the US Department of the Treasury announced. The truce keeps both sides from raising tariffs further while talks continue. At the same time, tensions persist over advanced technology, with reports that President Trump has agreed to sign a bipartisan bill restricting China's access to advanced US AI and computing chips.\n\nTrade relations between the world's two largest economies affect global growth, supply chains and prices everywhere. For India, US–China rivalry is both a challenge and an opportunity: companies seeking to diversify away from China under a 'China+1' strategy have expanded manufacturing in India, especially in electronics and smartphones, while tariff swings can disrupt Indian exports too.\n\nFor IB ACIO: News — US–China trade truce extended 6 months to 10 July 2027; Announced by — US Treasury; Leaders — Donald Trump, Xi Jinping; Tension — advanced AI/computing chips; India angle — 'China+1' manufacturing shift; Trade rules body — WTO (Geneva).",
+      "content_hi": "अमेरिकी ट्रेज़री विभाग ने घोषणा की कि अमेरिका और चीन ने अपने व्यापार युद्धविराम को छह महीने बढ़ाकर 10 जुलाई 2027 तक करने पर सहमति दी है। युद्धविराम बातचीत जारी रहने तक दोनों पक्षों को शुल्क और बढ़ाने से रोकता है। साथ ही उन्नत तकनीक पर तनाव बना हुआ है, और रिपोर्टों के अनुसार राष्ट्रपति ट्रंप ने उन्नत अमेरिकी AI और कंप्यूटिंग चिप्स तक चीन की पहुँच सीमित करने वाले द्विदलीय विधेयक पर हस्ताक्षर करने पर सहमति दी है।\n\nविश्व की दो सबसे बड़ी अर्थव्यवस्थाओं के बीच व्यापार संबंध हर जगह वैश्विक वृद्धि, आपूर्ति श्रृंखलाओं और कीमतों को प्रभावित करते हैं। भारत के लिए अमेरिका–चीन प्रतिद्वंद्विता चुनौती और अवसर दोनों है: 'चीन+1' रणनीति के तहत चीन से विविधीकरण चाहने वाली कंपनियों ने भारत में, विशेषकर इलेक्ट्रॉनिक्स और स्मार्टफ़ोन में, विनिर्माण बढ़ाया है, जबकि शुल्क में उतार-चढ़ाव भारतीय निर्यात को भी बाधित कर सकते हैं।\n\nIB ACIO: अमेरिका–चीन व्यापार युद्धविराम 6 महीने बढ़कर 10 जुलाई 2027 तक; घोषणा — अमेरिकी ट्रेज़री; नेता — डोनाल्ड ट्रंप, शी जिनपिंग; तनाव — उन्नत AI/कंप्यूटिंग चिप्स; भारत पहलू — 'चीन+1' विनिर्माण बदलाव; व्यापार नियम निकाय — WTO (जिनेवा)।",
+      "question": "The World Trade Organization (WTO), which sets global trade rules, replaced which earlier agreement in 1995?",
+      "question_hi": "वैश्विक व्यापार नियम बनाने वाले विश्व व्यापार संगठन (WTO) ने 1995 में किस पूर्ववर्ती समझौते की जगह ली?",
+      "options": [
+        "General Agreement on Tariffs and Trade (GATT)",
+        "Bretton Woods Agreement",
+        "Marrakesh Accord",
+        "UN Conference on Trade and Development (UNCTAD)"
+      ],
+      "options_hi": [
+        "शुल्क और व्यापार पर सामान्य समझौता (GATT)",
+        "ब्रेटन वुड्स समझौता",
+        "माराकेश समझौता",
+        "संयुक्त राष्ट्र व्यापार और विकास सम्मेलन (UNCTAD)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The WTO, set up on 1 January 1995, replaced the General Agreement on Tariffs and Trade (GATT) of 1947 as the body governing world trade. The Marrakesh Accord is the trap — the WTO was created by the Marrakesh Agreement signed in April 1994, so it is the WTO's founding treaty, not the arrangement it replaced. Bretton Woods (1944) created the IMF and World Bank, and UNCTAD (1964) still exists as a UN body.",
+      "explanation_hi": "1 जनवरी 1995 को स्थापित WTO ने विश्व व्यापार को नियंत्रित करने वाले निकाय के रूप में 1947 के शुल्क और व्यापार पर सामान्य समझौते (GATT) की जगह ली। माराकेश समझौता भ्रम है — WTO अप्रैल 1994 में हस्ताक्षरित माराकेश समझौते से बना, इसलिए यह WTO की संस्थापक संधि है, न कि वह व्यवस्था जिसकी इसने जगह ली। ब्रेटन वुड्स (1944) ने IMF और विश्व बैंक बनाए, और UNCTAD (1964) अभी भी संयुक्त राष्ट्र निकाय के रूप में मौजूद है।",
+      "moreInfo": "India is a founding member of both GATT (1947) and the WTO (1995). The WTO's Appellate Body has been non-functional since December 2019 because the US blocked appointments of its members.",
+      "moreInfo_hi": "भारत GATT (1947) और WTO (1995) दोनों का संस्थापक सदस्य है। WTO का अपीलीय निकाय दिसंबर 2019 से निष्क्रिय है क्योंकि अमेरिका ने इसके सदस्यों की नियुक्तियाँ रोक दीं।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "9",
+      "category": "International",
+      "category_hi": "अंतरराष्ट्रीय",
+      "title": "Japan Approves Record Draft Budget of About 151.6 Trillion Yen",
+      "title_hi": "जापान ने लगभग 151.6 ट्रिलियन येन के रिकॉर्ड मसौदा बजट को मंज़ूरी दी",
+      "image": null,
+      "summary": "Japan's government has approved a record draft national budget of about 151.6 trillion yen for the next financial year, according to reports, with higher spending on defence and social security.",
+      "summary_hi": "रिपोर्टों के अनुसार जापान सरकार ने अगले वित्तीय वर्ष के लिए लगभग 151.6 ट्रिलियन येन के रिकॉर्ड मसौदा राष्ट्रीय बजट को मंज़ूरी दी है, जिसमें रक्षा और सामाजिक सुरक्षा पर अधिक व्यय है।",
+      "content": "Japan's cabinet has approved a draft national budget of about 151.6 trillion yen for the financial year starting April 2027, according to reports — the largest in its history. Like recent budgets, it is expected to put more money into defence, as Japan builds up its military in response to security concerns in East Asia, and into social security for its rapidly ageing population. The draft must now be passed by Japan's parliament, the National Diet.\n\nJapan is one of India's closest partners. It is a member of the Quad with India, the US and Australia, a major source of investment through JICA loans for projects such as the Mumbai–Ahmedabad bullet train and metro systems, and a partner in the Indo-Pacific. India and Japan hold an annual summit and '2+2' ministerial dialogue on foreign and defence affairs.\n\nFor IB ACIO: News — Japan approves record draft budget (~151.6 trillion yen) for FY from April 2027; Focus — defence, social security; Parliament — National Diet; India–Japan — Quad, JICA (bullet train), Special Strategic and Global Partnership; Currency — yen.",
+      "content_hi": "रिपोर्टों के अनुसार जापान के मंत्रिमंडल ने अप्रैल 2027 से शुरू होने वाले वित्तीय वर्ष के लिए लगभग 151.6 ट्रिलियन येन के मसौदा राष्ट्रीय बजट को मंज़ूरी दी है — जो उसके इतिहास में सबसे बड़ा है। हाल के बजटों की तरह इसमें रक्षा पर अधिक धन लगाने की उम्मीद है, क्योंकि जापान पूर्वी एशिया में सुरक्षा चिंताओं के जवाब में अपनी सेना मज़बूत कर रहा है, और तेज़ी से बूढ़ी होती आबादी के लिए सामाजिक सुरक्षा पर भी। मसौदे को अब जापान की संसद, राष्ट्रीय डाइट, द्वारा पारित किया जाना है।\n\nजापान भारत के सबसे निकट साझेदारों में से एक है। यह भारत, अमेरिका और ऑस्ट्रेलिया के साथ क्वाड का सदस्य है, मुंबई–अहमदाबाद बुलेट ट्रेन और मेट्रो प्रणालियों जैसी परियोजनाओं के लिए JICA ऋणों के माध्यम से निवेश का प्रमुख स्रोत है, और हिंद-प्रशांत में साझेदार है। भारत और जापान वार्षिक शिखर सम्मेलन और विदेश व रक्षा मामलों पर '2+2' मंत्रिस्तरीय संवाद करते हैं।\n\nIB ACIO: जापान ने अप्रैल 2027 से शुरू वित्तीय वर्ष हेतु रिकॉर्ड मसौदा बजट (~151.6 ट्रिलियन येन) मंज़ूर किया; ध्यान — रक्षा, सामाजिक सुरक्षा; संसद — राष्ट्रीय डाइट; भारत–जापान — क्वाड, JICA (बुलेट ट्रेन), विशेष रणनीतिक और वैश्विक साझेदारी; मुद्रा — येन।",
+      "question": "Japan is India's partner in building the Mumbai–Ahmedabad High-Speed Rail. Which Japanese technology is the line based on?",
+      "question_hi": "जापान मुंबई–अहमदाबाद हाई-स्पीड रेल बनाने में भारत का साझेदार है। यह लाइन किस जापानी तकनीक पर आधारित है?",
+      "options": [
+        "Maglev",
+        "TGV",
+        "Shinkansen",
+        "Hyperloop"
+      ],
+      "options_hi": [
+        "मैग्लेव",
+        "TGV",
+        "शिंकानसेन",
+        "हाइपरलूप"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Mumbai–Ahmedabad bullet train uses Japan's Shinkansen technology, financed largely by a low-interest JICA loan. Maglev is the trap — Japan is also developing a maglev line (Chuo Shinkansen), but India's project uses conventional high-speed wheel-on-rail Shinkansen trains. TGV is France's high-speed system, and Hyperloop is an experimental tube-transport concept.",
+      "explanation_hi": "मुंबई–अहमदाबाद बुलेट ट्रेन जापान की शिंकानसेन तकनीक का उपयोग करती है, जिसका वित्तपोषण मुख्यतः कम ब्याज वाले JICA ऋण से है। मैग्लेव भ्रम है — जापान मैग्लेव लाइन (चुओ शिंकानसेन) भी विकसित कर रहा है, पर भारत की परियोजना पारंपरिक हाई-स्पीड पहिया-पटरी शिंकानसेन ट्रेनों का उपयोग करती है। TGV फ्रांस की हाई-स्पीड प्रणाली है, और हाइपरलूप एक प्रायोगिक ट्यूब-परिवहन अवधारणा है।",
+      "moreInfo": "The Mumbai–Ahmedabad line is about 508 km long and is being built by the National High Speed Rail Corporation Limited (NHSRCL). Japan's National Diet has two houses: the House of Representatives and the House of Councillors.",
+      "moreInfo_hi": "मुंबई–अहमदाबाद लाइन लगभग 508 किमी लंबी है और इसे नेशनल हाई स्पीड रेल कॉर्पोरेशन लिमिटेड (NHSRCL) बना रहा है। जापान की राष्ट्रीय डाइट के दो सदन हैं: प्रतिनिधि सभा और पार्षद सभा।",
+      "relatedDate": "2026-12-27"
+    },
+    {
+      "id": "10",
+      "category": "Economy",
+      "category_hi": "अर्थव्यवस्था",
+      "title": "India's Seafood Exports Hit a Record ₹73,890 Crore in 2025-26",
+      "title_hi": "2025-26 में भारत का समुद्री खाद्य निर्यात रिकॉर्ड ₹73,890 करोड़ पर पहुँचा",
+      "image": null,
+      "summary": "India's seafood exports reached a record ₹73,890 crore in 2025-26, while fish production rose to 215.56 lakh tonnes, according to the Department of Fisheries; cumulative investment under PM Matsya Sampada Yojana stands at ₹39,272 crore.",
+      "summary_hi": "मत्स्य पालन विभाग के अनुसार 2025-26 में भारत का समुद्री खाद्य निर्यात रिकॉर्ड ₹73,890 करोड़ पहुँच गया, जबकि मछली उत्पादन बढ़कर 215.56 लाख टन हो गया; प्रधानमंत्री मत्स्य संपदा योजना के तहत संचयी निवेश ₹39,272 करोड़ है।",
+      "content": "India's seafood exports reached a record ₹73,890 crore in 2025-26, according to the Department of Fisheries. Total fish production rose to 215.56 lakh tonnes, and cumulative investment under the Pradhan Mantri Matsya Sampada Yojana (PMMSY) has reached ₹39,272 crore. Frozen shrimp, mostly from aquaculture farms in Andhra Pradesh, is India's top seafood export, with the US, China, Japan and the EU among the main markets.\n\nFisheries support the livelihoods of nearly three crore people, many of them in coastal and poor communities. PMMSY, launched in 2020, funds fishing harbours, cold chains, deep-sea vessels and aquaculture. However, exporters face challenges such as US tariffs and anti-dumping duties, quality standards in the EU, and the need to protect fish stocks from overfishing.\n\nFor IB ACIO: News — record seafood exports ₹73,890 crore (2025-26); Fish production — 215.56 lakh tonnes; Scheme — PMMSY (2020), investment ₹39,272 crore; Top export — frozen shrimp; Top producer state — Andhra Pradesh; Ministry — Fisheries, Animal Husbandry and Dairying.",
+      "content_hi": "मत्स्य पालन विभाग के अनुसार 2025-26 में भारत का समुद्री खाद्य निर्यात रिकॉर्ड ₹73,890 करोड़ पहुँच गया। कुल मछली उत्पादन बढ़कर 215.56 लाख टन हो गया, और प्रधानमंत्री मत्स्य संपदा योजना (PMMSY) के तहत संचयी निवेश ₹39,272 करोड़ पहुँच गया है। जमी हुई झींगा, जो मुख्यतः आंध्र प्रदेश के जलकृषि फ़ार्मों से आती है, भारत का शीर्ष समुद्री खाद्य निर्यात है, और अमेरिका, चीन, जापान और यूरोपीय संघ प्रमुख बाज़ारों में शामिल हैं।\n\nमत्स्य पालन लगभग तीन करोड़ लोगों की आजीविका का आधार है, जिनमें से कई तटीय और ग़रीब समुदायों से हैं। 2020 में शुरू PMMSY मछली पकड़ने के बंदरगाहों, कोल्ड चेन, गहरे समुद्र के जहाज़ों और जलकृषि का वित्तपोषण करती है। हालाँकि निर्यातकों को अमेरिकी शुल्क और डंपिंग-रोधी शुल्क, यूरोपीय संघ के गुणवत्ता मानकों, और अत्यधिक मछली पकड़ने से मछली भंडार बचाने की आवश्यकता जैसी चुनौतियों का सामना करना पड़ता है।\n\nIB ACIO: रिकॉर्ड समुद्री खाद्य निर्यात ₹73,890 करोड़ (2025-26); मछली उत्पादन — 215.56 लाख टन; योजना — PMMSY (2020), निवेश ₹39,272 करोड़; शीर्ष निर्यात — जमी हुई झींगा; शीर्ष उत्पादक राज्य — आंध्र प्रदेश; मंत्रालय — मत्स्य पालन, पशुपालन और डेयरी।",
+      "question": "Which state is India's largest producer of fish, mainly due to inland aquaculture?",
+      "question_hi": "मुख्य रूप से अंतर्देशीय जलकृषि के कारण भारत का सबसे बड़ा मछली उत्पादक राज्य कौन सा है?",
+      "options": [
+        "Kerala",
+        "Gujarat",
+        "West Bengal",
+        "Andhra Pradesh"
+      ],
+      "options_hi": [
+        "केरल",
+        "गुजरात",
+        "पश्चिम बंगाल",
+        "आंध्र प्रदेश"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Andhra Pradesh is India's largest fish producer, contributing about a third of national output, driven by shrimp and freshwater fish farming in districts like West Godavari and Krishna. West Bengal is the trap — it is the second-largest producer and the leader in fish seed production, and is famous for fish-eating culture, but it ranks behind Andhra Pradesh. Kerala and Gujarat are big in marine capture fisheries.",
+      "explanation_hi": "आंध्र प्रदेश भारत का सबसे बड़ा मछली उत्पादक है, जो पश्चिम गोदावरी और कृष्णा जैसे ज़िलों में झींगा और मीठे पानी की मछली पालन के कारण राष्ट्रीय उत्पादन का लगभग एक-तिहाई योगदान देता है। पश्चिम बंगाल भ्रम है — यह दूसरा सबसे बड़ा उत्पादक और मत्स्य बीज उत्पादन में अग्रणी है, और मछली खाने की संस्कृति के लिए प्रसिद्ध है, पर यह आंध्र प्रदेश से पीछे है। केरल और गुजरात समुद्री मत्स्य पकड़ में बड़े हैं।",
+      "moreInfo": "India is the world's second-largest fish producer after China and the third-largest by aquaculture. National Fish Farmers Day is observed on 10 July.",
+      "moreInfo_hi": "भारत चीन के बाद विश्व का दूसरा सबसे बड़ा मछली उत्पादक है। राष्ट्रीय मत्स्य कृषक दिवस 10 जुलाई को मनाया जाता है।",
+      "relatedDate": "2026-12-27"
+    }
+  ]
+}
