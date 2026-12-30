@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-30",
+  "editionTitle": "IB ACIO Daily Current Affairs — 30 December 2026",
+  "editionTitle_hi": "आईबी एसीआईओ दैनिक करेंट अफेयर्स — 30 दिसंबर 2026",
+  "articles": [
+    {
+      "id": "1",
+      "category": "Sports",
+      "category_hi": "खेल",
+      "title": "Parliament Passes National Anti-Doping (Amendment) Bill, 2026 with Criminal Penalties for Doping Enablers",
+      "title_hi": "संसद ने डोपिंग में मदद करने वालों के लिए आपराधिक दंड वाला राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक, 2026 पारित किया",
+      "image": null,
+      "summary": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026 on 29 December, introducing criminal penalties for coaches, support staff and suppliers who help athletes dope, while athletes themselves face only sporting sanctions.",
+      "summary_hi": "संसद ने 29 दिसंबर को राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक, 2026 पारित किया, जिसमें खिलाड़ियों को डोपिंग में मदद करने वाले कोचों, सहायक कर्मचारियों और आपूर्तिकर्ताओं के लिए आपराधिक दंड का प्रावधान है, जबकि खिलाड़ियों को केवल खेल संबंधी प्रतिबंधों का सामना करना होगा।",
+      "content": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026 on 29 December 2026, after it was first approved by the Rajya Sabha. The Bill adds criminal penalties for coaches, support staff and suppliers who enable doping — for example, by giving banned substances to athletes. Athletes who dope themselves will face sporting sanctions such as bans, but not criminal charges. Use under a valid Therapeutic Use Exemption (TUE) and sales by licensed sellers are exempt.\n\nIndia has repeatedly ranked among the countries with the highest number of doping violations in WADA reports, which harms its sporting image as it bids to host the 2036 Olympics. Targeting the networks that supply drugs — rather than only the young athletes, who are often misled — is meant to tackle the problem at its source. The National Anti-Doping Act, 2022 gave statutory backing to the National Anti-Doping Agency (NADA).\n\nFor IB ACIO: Bill — National Anti-Doping (Amendment) Bill, 2026 (passed 29 Dec 2026); Key change — criminal penalties for coaches, support staff, suppliers; Athletes — sporting sanctions only; Exempt — valid TUEs, licensed sales; Parent law — National Anti-Doping Act, 2022; Agency — NADA (Ministry of Youth Affairs and Sports); Global body — WADA.",
+      "content_hi": "संसद ने 29 दिसंबर 2026 को राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक, 2026 पारित किया, जिसे पहले राज्यसभा ने मंज़ूरी दी थी। विधेयक डोपिंग को संभव बनाने वाले कोचों, सहायक कर्मचारियों और आपूर्तिकर्ताओं के लिए आपराधिक दंड जोड़ता है — उदाहरण के लिए, खिलाड़ियों को प्रतिबंधित पदार्थ देने पर। स्वयं डोपिंग करने वाले खिलाड़ियों को प्रतिबंध जैसे खेल संबंधी दंड मिलेंगे, पर आपराधिक आरोप नहीं। वैध चिकित्सीय उपयोग छूट (TUE) के तहत उपयोग और लाइसेंस प्राप्त विक्रेताओं की बिक्री को छूट है।\n\nWADA की रिपोर्टों में भारत बार-बार सबसे अधिक डोपिंग उल्लंघन वाले देशों में रहा है, जो 2036 ओलंपिक की मेज़बानी की दावेदारी के समय उसकी खेल छवि को नुकसान पहुँचाता है। केवल युवा खिलाड़ियों, जिन्हें अक्सर गुमराह किया जाता है, के बजाय दवाएँ आपूर्ति करने वाले नेटवर्क को निशाना बनाना समस्या को जड़ से हल करने के लिए है। राष्ट्रीय डोपिंग-रोधी अधिनियम, 2022 ने राष्ट्रीय डोपिंग-रोधी एजेंसी (NADA) को वैधानिक आधार दिया।\n\nIB ACIO: राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक, 2026 (29 दिसंबर 2026 को पारित); मुख्य बदलाव — कोचों, सहायक कर्मचारियों, आपूर्तिकर्ताओं के लिए आपराधिक दंड; खिलाड़ी — केवल खेल प्रतिबंध; छूट — वैध TUE, लाइसेंस प्राप्त बिक्री; मूल कानून — राष्ट्रीय डोपिंग-रोधी अधिनियम, 2022; एजेंसी — NADA (युवा कार्यक्रम और खेल मंत्रालय); वैश्विक निकाय — WADA।",
+      "question": "The World Anti-Doping Agency (WADA) is headquartered in which city?",
+      "question_hi": "विश्व डोपिंग-रोधी एजेंसी (WADA) का मुख्यालय किस शहर में है?",
+      "options": [
+        "Lausanne",
+        "Montreal",
+        "Geneva",
+        "Paris"
+      ],
+      "options_hi": [
+        "लुसाने",
+        "मॉन्ट्रियल",
+        "जिनेवा",
+        "पेरिस"
+      ],
+      "correctAnswer": 1,
+      "explanation": "WADA, set up in 1999, is headquartered in Montreal, Canada. Lausanne is the trap — it is the home of the International Olympic Committee and the Court of Arbitration for Sport, which hears doping appeals, and WADA was first based there, but its headquarters moved to Montreal in 2002. Geneva hosts the WHO, and Paris hosts UNESCO, which runs the International Convention against Doping in Sport.",
+      "explanation_hi": "1999 में स्थापित WADA का मुख्यालय मॉन्ट्रियल, कनाडा में है। लुसाने भ्रम है — यह अंतरराष्ट्रीय ओलंपिक समिति और डोपिंग अपीलें सुनने वाले खेल पंचाट न्यायालय का घर है, और WADA पहले वहीं स्थित था, पर इसका मुख्यालय 2002 में मॉन्ट्रियल चला गया। जिनेवा में WHO है, और पेरिस में यूनेस्को है, जो खेलों में डोपिंग के विरुद्ध अंतरराष्ट्रीय कन्वेंशन चलाता है।",
+      "moreInfo": "India's National Dope Testing Laboratory (NDTL) is in New Delhi. A Therapeutic Use Exemption allows an athlete to use a banned medicine when it is medically necessary.",
+      "moreInfo_hi": "भारत की राष्ट्रीय डोप परीक्षण प्रयोगशाला (NDTL) नई दिल्ली में है। चिकित्सीय उपयोग छूट खिलाड़ी को चिकित्सकीय रूप से आवश्यक होने पर प्रतिबंधित दवा के उपयोग की अनुमति देती है।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "2",
+      "category": "Governance & Schemes",
+      "category_hi": "शासन एवं योजनाएँ",
+      "title": "Atal Pension Yojana Crosses 10 Crore Enrolments",
+      "title_hi": "अटल पेंशन योजना ने 10 करोड़ नामांकन पार किए",
+      "image": null,
+      "summary": "Atal Pension Yojana crossed 10 crore gross enrolments as of 16 December 2026, with women making up 55.35% of this year's enrolments; the scheme guarantees a monthly pension of ₹1,000 to ₹5,000 from age 60.",
+      "summary_hi": "16 दिसंबर 2026 तक अटल पेंशन योजना ने 10 करोड़ सकल नामांकन पार कर लिए, जिसमें इस वर्ष के नामांकनों में महिलाओं का हिस्सा 55.35% रहा; योजना 60 वर्ष की आयु से ₹1,000 से ₹5,000 मासिक पेंशन की गारंटी देती है।",
+      "content": "The Atal Pension Yojana (APY) crossed 10 crore gross enrolments as of 16 December 2026, according to the Pension Fund Regulatory and Development Authority (PFRDA), which administers it. Women made up 55.35% of the enrolments in the current year. Launched on 9 May 2015, the scheme guarantees a fixed monthly pension of ₹1,000 to ₹5,000 from the age of 60, depending on the amount a subscriber contributes.\n\nAPY is aimed mainly at workers in the unorganised sector — such as domestic workers, drivers, vendors and farm labourers — who have no employer pension. Contributions are auto-debited from a savings bank account. After the subscriber's death, the spouse gets the same pension, and after both, the nominee receives the accumulated corpus. Since 2022, income-tax payers are not allowed to join the scheme.\n\nFor IB ACIO: News — APY crosses 10 crore enrolments (16 Dec 2026); Regulator — PFRDA; Launched — 9 May 2015; Pension — ₹1,000–5,000/month from age 60; Entry age — 18–40 years; Women — 55.35% of current-year enrolments; Excluded — income-tax payers (since Oct 2022).",
+      "content_hi": "पेंशन निधि नियामक और विकास प्राधिकरण (PFRDA), जो इसका प्रशासन करता है, के अनुसार 16 दिसंबर 2026 तक अटल पेंशन योजना (APY) ने 10 करोड़ सकल नामांकन पार कर लिए। चालू वर्ष के नामांकनों में महिलाओं का हिस्सा 55.35% रहा। 9 मई 2015 को शुरू यह योजना 60 वर्ष की आयु से, ग्राहक के योगदान के अनुसार, ₹1,000 से ₹5,000 की निश्चित मासिक पेंशन की गारंटी देती है।\n\nAPY मुख्य रूप से असंगठित क्षेत्र के श्रमिकों — जैसे घरेलू कामगार, चालक, विक्रेता और खेतिहर मज़दूर — के लिए है, जिनके पास नियोक्ता पेंशन नहीं होती। योगदान बचत बैंक खाते से स्वतः कटता है। ग्राहक की मृत्यु के बाद जीवनसाथी को वही पेंशन मिलती है, और दोनों के बाद नामिती को संचित राशि मिलती है। 2022 से आयकरदाताओं को योजना में शामिल होने की अनुमति नहीं है।\n\nIB ACIO: APY 10 करोड़ नामांकन पार (16 दिसंबर 2026); नियामक — PFRDA; शुरुआत — 9 मई 2015; पेंशन — 60 वर्ष से ₹1,000–5,000/माह; प्रवेश आयु — 18–40 वर्ष; महिलाएँ — चालू वर्ष के नामांकनों का 55.35%; बाहर — आयकरदाता (अक्टूबर 2022 से)।",
+      "question": "What is the eligible age group for joining the Atal Pension Yojana?",
+      "question_hi": "अटल पेंशन योजना में शामिल होने के लिए पात्र आयु वर्ग क्या है?",
+      "options": [
+        "18–60 years",
+        "18–40 years",
+        "21–50 years",
+        "25–45 years"
+      ],
+      "options_hi": [
+        "18–60 वर्ष",
+        "18–40 वर्ष",
+        "21–50 वर्ष",
+        "25–45 वर्ष"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Indian citizens aged 18 to 40 can join APY, and they must contribute until 60 to get the guaranteed pension, so every subscriber contributes for at least 20 years. 18–60 is the trap — the pension starts at 60, which makes that number familiar, and broader age ranges apply to schemes like the National Pension System, but APY entry closes at 40.",
+      "explanation_hi": "18 से 40 वर्ष के भारतीय नागरिक APY में शामिल हो सकते हैं, और गारंटीशुदा पेंशन पाने के लिए उन्हें 60 वर्ष तक योगदान करना होता है, इसलिए हर ग्राहक कम से कम 20 वर्ष योगदान करता है। 18–60 भ्रम है — पेंशन 60 वर्ष पर शुरू होती है, जिससे यह संख्या परिचित लगती है, और राष्ट्रीय पेंशन प्रणाली जैसी योजनाओं पर व्यापक आयु सीमाएँ लागू होती हैं, पर APY में प्रवेश 40 वर्ष पर बंद हो जाता है।",
+      "moreInfo": "PFRDA was set up in 2003 and given statutory status under the PFRDA Act, 2013. APY replaced the earlier Swavalamban Yojana.",
+      "moreInfo_hi": "PFRDA 2003 में स्थापित हुआ और PFRDA अधिनियम, 2013 के तहत इसे वैधानिक दर्जा मिला। APY ने पहले की स्वावलंबन योजना की जगह ली।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "3",
+      "category": "Governance & Schemes",
+      "category_hi": "शासन एवं योजनाएँ",
+      "title": "Census 2027: Self-Enumeration from 10 January, Main Population Count from 25 January",
+      "title_hi": "जनगणना 2027: 10 जनवरी से स्व-गणना, 25 जनवरी से मुख्य जनसंख्या गणना",
+      "image": null,
+      "summary": "Houselisting for Census 2027 is complete everywhere except Manipur; self-enumeration will run from 10 to 24 January 2027, the main population enumeration from 25 January to 28 February, and the revisional round from 1 to 5 March 2027.",
+      "summary_hi": "जनगणना 2027 के लिए मकान सूचीकरण मणिपुर को छोड़कर हर जगह पूरा हो गया है; स्व-गणना 10 से 24 जनवरी 2027 तक, मुख्य जनसंख्या गणना 25 जनवरी से 28 फरवरी तक, और संशोधन दौर 1 से 5 मार्च 2027 तक चलेगा।",
+      "content": "The houselisting phase of Census 2027 is complete across India except in Manipur, the Lok Sabha was told. Population enumeration has already been done in Ladakh and in snowbound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand. For the rest of the country, online self-enumeration will run from 10 to 24 January 2027, the main population enumeration from 25 January to 28 February 2027, and a revisional round from 1 to 5 March 2027.\n\nCensus 2027 is India's first digital census, with data collected on mobile apps, and it will also record caste for the first time since 1931. Originally due in 2021, it was postponed because of the COVID-19 pandemic. Census data are used for delimitation of constituencies, reservation, welfare planning and allocating funds, which makes accuracy and data security vital.\n\nFor IB ACIO: News — Census 2027 schedule; Self-enumeration — 10–24 Jan 2027; Enumeration — 25 Jan–28 Feb 2027; Revisional round — 1–5 Mar 2027; Houselisting — complete except Manipur; Firsts — digital census, caste enumeration (first since 1931); Law — Census Act, 1948; Conducted by — Registrar General and Census Commissioner (MHA).",
+      "content_hi": "लोकसभा को बताया गया कि जनगणना 2027 का मकान सूचीकरण चरण मणिपुर को छोड़कर पूरे भारत में पूरा हो गया है। लद्दाख और जम्मू और कश्मीर, हिमाचल प्रदेश तथा उत्तराखंड के बर्फ़ से ढके क्षेत्रों में जनसंख्या गणना पहले ही हो चुकी है। शेष देश के लिए ऑनलाइन स्व-गणना 10 से 24 जनवरी 2027 तक, मुख्य जनसंख्या गणना 25 जनवरी से 28 फरवरी 2027 तक, और संशोधन दौर 1 से 5 मार्च 2027 तक चलेगा।\n\nजनगणना 2027 भारत की पहली डिजिटल जनगणना है, जिसमें मोबाइल ऐप पर आँकड़े एकत्र किए जा रहे हैं, और इसमें 1931 के बाद पहली बार जाति भी दर्ज की जाएगी। मूल रूप से 2021 में होने वाली यह जनगणना कोविड-19 महामारी के कारण स्थगित हुई। जनगणना के आँकड़ों का उपयोग निर्वाचन क्षेत्रों के परिसीमन, आरक्षण, कल्याण नियोजन और धन आवंटन में होता है, इसलिए सटीकता और डेटा सुरक्षा अत्यंत महत्वपूर्ण है।\n\nIB ACIO: जनगणना 2027 कार्यक्रम; स्व-गणना — 10–24 जनवरी 2027; गणना — 25 जनवरी–28 फरवरी 2027; संशोधन दौर — 1–5 मार्च 2027; मकान सूचीकरण — मणिपुर को छोड़कर पूर्ण; पहली बार — डिजिटल जनगणना, जाति गणना (1931 के बाद पहली); कानून — जनगणना अधिनियम, 1948; संचालन — महापंजीयक और जनगणना आयुक्त (गृह मंत्रालय)।",
+      "question": "The Office of the Registrar General and Census Commissioner of India, which conducts the Census, functions under which ministry?",
+      "question_hi": "जनगणना कराने वाला भारत के महापंजीयक और जनगणना आयुक्त का कार्यालय किस मंत्रालय के अधीन कार्य करता है?",
+      "options": [
+        "Ministry of Home Affairs",
+        "Ministry of Statistics and Programme Implementation",
+        "Ministry of Rural Development",
+        "NITI Aayog"
+      ],
+      "options_hi": [
+        "गृह मंत्रालय",
+        "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय",
+        "ग्रामीण विकास मंत्रालय",
+        "नीति आयोग"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Registrar General and Census Commissioner works under the Ministry of Home Affairs, which also handles civil registration of births and deaths and the National Population Register. MoSPI is the trap — it runs surveys such as PLFS and releases GDP and IIP data, so it seems the natural home for the Census, but the Census is conducted by the Home Ministry under the Census Act, 1948. Census is a Union List subject.",
+      "explanation_hi": "महापंजीयक और जनगणना आयुक्त गृह मंत्रालय के अधीन कार्य करते हैं, जो जन्म और मृत्यु का नागरिक पंजीकरण और राष्ट्रीय जनसंख्या रजिस्टर भी संभालता है। MoSPI भ्रम है — यह PLFS जैसे सर्वेक्षण चलाता है और GDP व IIP आँकड़े जारी करता है, इसलिए जनगणना का स्वाभाविक घर लगता है, पर जनगणना अधिनियम, 1948 के तहत जनगणना गृह मंत्रालय कराता है। जनगणना संघ सूची का विषय है।",
+      "moreInfo": "India's first synchronous census was held in 1881; the 2011 Census was the 15th. The last caste-wise enumeration of all castes was in the 1931 Census.",
+      "moreInfo_hi": "भारत की पहली समकालिक जनगणना 1881 में हुई; 2011 की जनगणना 15वीं थी। सभी जातियों की अंतिम जाति-वार गणना 1931 की जनगणना में हुई।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "4",
+      "category": "Defence",
+      "category_hi": "रक्षा",
+      "title": "DRDO Flight-Tests Advanced Pinaka Long-Range Guided Rocket from Chandipur",
+      "title_hi": "DRDO ने चांदीपुर से उन्नत पिनाका लंबी दूरी के निर्देशित रॉकेट का उड़ान परीक्षण किया",
+      "image": null,
+      "summary": "DRDO successfully flight-tested an advanced version of the Pinaka Long-Range Guided Rocket from Chandipur, Odisha, launching it from an in-service launcher; it met the Army's requirements.",
+      "summary_hi": "DRDO ने ओडिशा के चांदीपुर से पिनाका लंबी दूरी के निर्देशित रॉकेट के उन्नत संस्करण का सफल उड़ान परीक्षण किया, जिसे सेवा में मौजूद लॉन्चर से दागा गया; यह सेना की आवश्यकताओं पर खरा उतरा।",
+      "content": "The Defence Research and Development Organisation (DRDO) has successfully flight-tested an advanced version of the Pinaka Long-Range Guided Rocket (LRGR) from the Integrated Test Range at Chandipur, Odisha. The rocket was fired from an in-service Pinaka launcher and met the Indian Army's requirements for range and accuracy.\n\nPinaka is an indigenous multi-barrel rocket launcher system that can fire a salvo of rockets within seconds to hit targets deep behind enemy lines. Guided versions use navigation systems to hit targets precisely at much longer ranges than the original rockets. Pinaka has also drawn export interest, with Armenia becoming its first foreign customer. Long-range precision fire is increasingly important, as seen in recent conflicts.\n\nFor IB ACIO: Test — Pinaka Long-Range Guided Rocket (advanced version); Site — Integrated Test Range, Chandipur (Odisha); Launcher — in-service Pinaka launcher; Developer — DRDO (ARDE, Pune lead lab); System — multi-barrel rocket launcher; First export customer — Armenia.",
+      "content_hi": "रक्षा अनुसंधान और विकास संगठन (DRDO) ने ओडिशा के चांदीपुर स्थित एकीकृत परीक्षण रेंज से पिनाका लंबी दूरी के निर्देशित रॉकेट (LRGR) के उन्नत संस्करण का सफल उड़ान परीक्षण किया है। रॉकेट को सेवा में मौजूद पिनाका लॉन्चर से दागा गया और यह मारक दूरी और सटीकता के लिए भारतीय सेना की आवश्यकताओं पर खरा उतरा।\n\nपिनाका एक स्वदेशी मल्टी-बैरल रॉकेट लॉन्चर प्रणाली है जो दुश्मन की सीमा के भीतर गहराई में लक्ष्यों पर प्रहार हेतु कुछ ही सेकंड में रॉकेटों की बौछार कर सकती है। निर्देशित संस्करण मूल रॉकेटों से कहीं अधिक दूरी पर लक्ष्यों पर सटीक प्रहार हेतु नेविगेशन प्रणालियों का उपयोग करते हैं। पिनाका ने निर्यात में भी रुचि जगाई है, और आर्मेनिया इसका पहला विदेशी ग्राहक बना। हाल के संघर्षों में देखे गए अनुसार लंबी दूरी की सटीक मारक क्षमता लगातार महत्वपूर्ण होती जा रही है।\n\nIB ACIO: पिनाका लंबी दूरी का निर्देशित रॉकेट (उन्नत संस्करण) परीक्षण; स्थल — एकीकृत परीक्षण रेंज, चांदीपुर (ओडिशा); लॉन्चर — सेवा में मौजूद पिनाका लॉन्चर; विकासकर्ता — DRDO (प्रमुख प्रयोगशाला ARDE, पुणे); प्रणाली — मल्टी-बैरल रॉकेट लॉन्चर; पहला निर्यात ग्राहक — आर्मेनिया।",
+      "question": "The Pinaka rocket system is named after what?",
+      "question_hi": "पिनाका रॉकेट प्रणाली का नाम किस पर रखा गया है?",
+      "options": [
+        "The trident of Lord Shiva",
+        "The discus of Lord Vishnu",
+        "The bow of Lord Shiva",
+        "The bow of Arjuna"
+      ],
+      "options_hi": [
+        "भगवान शिव का त्रिशूल",
+        "भगवान विष्णु का सुदर्शन चक्र",
+        "भगवान शिव का धनुष",
+        "अर्जुन का धनुष"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pinaka is the name of Lord Shiva's bow in Hindu mythology. Shiva's trident is the trap — it belongs to the same deity, but the trident is called the Trishul, which is also the name of an Indian missile from the IGMDP. Vishnu's discus is the Sudarshan Chakra, and Arjuna's bow is the Gandiva.",
+      "explanation_hi": "हिंदू पौराणिक कथाओं में पिनाक भगवान शिव के धनुष का नाम है। शिव का त्रिशूल भ्रम है — यह उसी देवता का है, पर त्रिशूल नाम से IGMDP की एक भारतीय मिसाइल भी है। विष्णु का चक्र सुदर्शन चक्र है, और अर्जुन का धनुष गांडीव है।",
+      "moreInfo": "Odisha's Chandipur hosts DRDO's Integrated Test Range, while the APJ Abdul Kalam Island (formerly Wheeler Island) is used for longer-range missile tests. Pinaka was first used in combat during the 1999 Kargil war.",
+      "moreInfo_hi": "ओडिशा के चांदीपुर में DRDO की एकीकृत परीक्षण रेंज है, जबकि एपीजे अब्दुल कलाम द्वीप (पूर्व में व्हीलर द्वीप) का उपयोग लंबी दूरी के मिसाइल परीक्षणों में होता है। पिनाका का पहली बार युद्ध में उपयोग 1999 के कारगिल युद्ध में हुआ।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "5",
+      "category": "Defence",
+      "category_hi": "रक्षा",
+      "title": "Coast Guard's Fast Patrol Vessels Parakram and Prashast Launched at Mazagon Dock",
+      "title_hi": "तटरक्षक बल के तीव्र गश्ती पोत पराक्रम और प्रशस्त मझगाँव डॉक में लॉन्च",
+      "image": null,
+      "summary": "Parakram and Prashast, the first two of 14 new Fast Patrol Vessels for the Indian Coast Guard, were launched at Mazagon Dock Shipbuilders, Mumbai; they carry an indigenous AI-based predictive maintenance system.",
+      "summary_hi": "भारतीय तटरक्षक बल के 14 नए तीव्र गश्ती पोतों में से पहले दो, पराक्रम और प्रशस्त, मझगाँव डॉक शिपबिल्डर्स, मुंबई में लॉन्च किए गए; इनमें स्वदेशी AI-आधारित पूर्वानुमानित रखरखाव प्रणाली है।",
+      "content": "Parakram and Prashast, the first two of 14 Fast Patrol Vessels (FPVs) being built for the Indian Coast Guard, were launched at Mazagon Dock Shipbuilders Limited (MDL), Mumbai. The vessels carry an indigenous artificial-intelligence-based predictive maintenance system, which monitors engines and equipment and warns of faults before they happen, improving availability at sea.\n\nThe new FPVs follow the eight Adamya-class vessels built by Goa Shipyard, the last of which, ICGS Aparajit, was commissioned on 21 December. 'Launching' means the hull is floated into water for the first time; fitting-out and trials follow before commissioning. Fast patrol vessels are vital for coastal security, anti-smuggling, fisheries protection and search and rescue along India's long coastline.\n\nFor IB ACIO: News — FPVs Parakram and Prashast launched (first 2 of 14); Builder — Mazagon Dock Shipbuilders Ltd, Mumbai; Feature — indigenous AI-based predictive maintenance; User — Indian Coast Guard (Ministry of Defence); Earlier class — Adamya-class (Goa Shipyard; last, ICGS Aparajit, 21 Dec 2026).",
+      "content_hi": "भारतीय तटरक्षक बल के लिए बनाए जा रहे 14 तीव्र गश्ती पोतों (FPV) में से पहले दो, पराक्रम और प्रशस्त, मझगाँव डॉक शिपबिल्डर्स लिमिटेड (MDL), मुंबई में लॉन्च किए गए। पोतों में स्वदेशी कृत्रिम बुद्धिमत्ता-आधारित पूर्वानुमानित रखरखाव प्रणाली है, जो इंजनों और उपकरणों की निगरानी करती है और ख़राबी होने से पहले चेतावनी देती है, जिससे समुद्र में उपलब्धता बेहतर होती है।\n\nनए FPV गोवा शिपयार्ड द्वारा निर्मित आठ अदम्य-श्रेणी पोतों के बाद आए हैं, जिनमें से अंतिम ICGS अपराजित 21 दिसंबर को कमीशन हुआ। 'लॉन्चिंग' का अर्थ है पतवार को पहली बार पानी में उतारना; कमीशनिंग से पहले साज-सज्जा और परीक्षण होते हैं। भारत की लंबी तटरेखा पर तटीय सुरक्षा, तस्करी-रोधी, मत्स्य संरक्षण और खोज व बचाव के लिए तीव्र गश्ती पोत अत्यंत महत्वपूर्ण हैं।\n\nIB ACIO: FPV पराक्रम और प्रशस्त लॉन्च (14 में से पहले 2); निर्माता — मझगाँव डॉक शिपबिल्डर्स लिमिटेड, मुंबई; विशेषता — स्वदेशी AI-आधारित पूर्वानुमानित रखरखाव; उपयोगकर्ता — भारतीय तटरक्षक बल (रक्षा मंत्रालय); पिछली श्रेणी — अदम्य-श्रेणी (गोवा शिपयार्ड; अंतिम ICGS अपराजित, 21 दिसंबर 2026)।",
+      "question": "Mazagon Dock Shipbuilders Limited, Mumbai, built India's Kalvari-class submarines based on which design?",
+      "question_hi": "मझगाँव डॉक शिपबिल्डर्स लिमिटेड, मुंबई ने भारत की कलवरी-श्रेणी की पनडुब्बियाँ किस डिज़ाइन पर आधारित बनाईं?",
+      "options": [
+        "Arihant (India)",
+        "Kilo-class (Russia)",
+        "Type 214 (Germany)",
+        "Scorpene (France)"
+      ],
+      "options_hi": [
+        "अरिहंत (भारत)",
+        "किलो-श्रेणी (रूस)",
+        "टाइप 214 (जर्मनी)",
+        "स्कॉर्पीन (फ्रांस)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "MDL built six Kalvari-class submarines under Project-75 based on the French Scorpene design, with technology transfer from Naval Group. The Kilo class is the trap — India's older Sindhughosh-class submarines are Russian Kilo-class boats, but they were built in Russia, not at MDL. Germany's Type 214 has been offered for Project-75(I), and the Arihant-class nuclear submarines were built at Visakhapatnam.",
+      "explanation_hi": "MDL ने प्रोजेक्ट-75 के तहत नेवल ग्रुप से प्रौद्योगिकी हस्तांतरण के साथ फ्रांसीसी स्कॉर्पीन डिज़ाइन पर आधारित छह कलवरी-श्रेणी पनडुब्बियाँ बनाईं। किलो-श्रेणी भ्रम है — भारत की पुरानी सिंधुघोष-श्रेणी की पनडुब्बियाँ रूसी किलो-श्रेणी की हैं, पर वे रूस में बनीं, MDL में नहीं। जर्मनी की टाइप 214 प्रोजेक्ट-75(I) के लिए पेश की गई है, और अरिहंत-श्रेणी की परमाणु पनडुब्बियाँ विशाखापत्तनम में बनीं।",
+      "moreInfo": "MDL is a defence PSU under the Ministry of Defence and has also built destroyers and frigates such as the Visakhapatnam and Nilgiri classes. The Coast Guard was raised on 1 February 1977.",
+      "moreInfo_hi": "MDL रक्षा मंत्रालय के अधीन एक रक्षा PSU है और इसने विशाखापत्तनम और नीलगिरि श्रेणियों जैसे विध्वंसक और फ्रिगेट भी बनाए हैं। तटरक्षक बल 1 फरवरी 1977 को गठित हुआ।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "6",
+      "category": "Economy",
+      "category_hi": "अर्थव्यवस्था",
+      "title": "Letters of Intent Issued to Five Firms Under ₹7,280 Crore Rare Earth Magnet Scheme",
+      "title_hi": "₹7,280 करोड़ की दुर्लभ मृदा चुंबक योजना के तहत पाँच कंपनियों को आशय पत्र जारी",
+      "image": null,
+      "summary": "The government has issued letters of intent to five beneficiaries for a total capacity of 5,400 tonnes a year under the ₹7,280 crore scheme to make rare earth permanent magnets in India; they have two years to build their plants.",
+      "summary_hi": "सरकार ने भारत में दुर्लभ मृदा स्थायी चुंबक बनाने हेतु ₹7,280 करोड़ की योजना के तहत 5,400 टन प्रति वर्ष की कुल क्षमता के लिए पाँच लाभार्थियों को आशय पत्र जारी किए हैं; उन्हें अपने संयंत्र बनाने के लिए दो वर्ष मिले हैं।",
+      "content": "The government has issued letters of intent (LoIs) to five beneficiaries under its ₹7,280 crore scheme to promote manufacturing of sintered rare earth permanent magnets in India, for a combined capacity of 5,400 metric tonnes per annum. The selected companies have two years to set up their plants.\n\nRare earth permanent magnets, made mostly from elements such as neodymium, are essential for electric vehicle motors, wind turbines, electronics, drones and missiles. China dominates global production and processing and has restricted exports, which caused shortages for Indian automobile makers. Building a domestic supply chain — from mining and refining to magnet making — is important for economic security and defence self-reliance. India has the world's fifth-largest rare earth reserves, mainly in the monazite sands of coastal Kerala, Tamil Nadu and Odisha.\n\nFor IB ACIO: Scheme — rare earth permanent magnet manufacturing (₹7,280 crore); LoIs — 5 beneficiaries; Capacity — 5,400 MTPA; Timeline — 2 years to build plants; Uses — EV motors, wind turbines, defence; Key mineral — neodymium; Indian source — monazite sands; Public sector firm — IREL (India) Ltd.",
+      "content_hi": "सरकार ने भारत में सिंटर्ड दुर्लभ मृदा स्थायी चुंबकों के विनिर्माण को बढ़ावा देने हेतु अपनी ₹7,280 करोड़ की योजना के तहत 5,400 मीट्रिक टन प्रति वर्ष की संयुक्त क्षमता के लिए पाँच लाभार्थियों को आशय पत्र (LoI) जारी किए हैं। चयनित कंपनियों को अपने संयंत्र स्थापित करने के लिए दो वर्ष मिले हैं।\n\nमुख्य रूप से नियोडिमियम जैसे तत्वों से बने दुर्लभ मृदा स्थायी चुंबक इलेक्ट्रिक वाहन मोटरों, पवन टर्बाइनों, इलेक्ट्रॉनिक्स, ड्रोन और मिसाइलों के लिए आवश्यक हैं। वैश्विक उत्पादन और प्रसंस्करण पर चीन का प्रभुत्व है और उसने निर्यात सीमित किया है, जिससे भारतीय ऑटोमोबाइल निर्माताओं को कमी का सामना करना पड़ा। खनन और शोधन से लेकर चुंबक निर्माण तक घरेलू आपूर्ति श्रृंखला बनाना आर्थिक सुरक्षा और रक्षा आत्मनिर्भरता के लिए महत्वपूर्ण है। भारत के पास विश्व का पाँचवाँ सबसे बड़ा दुर्लभ मृदा भंडार है, मुख्य रूप से तटीय केरल, तमिलनाडु और ओडिशा की मोनाज़ाइट रेत में।\n\nIB ACIO: दुर्लभ मृदा स्थायी चुंबक विनिर्माण योजना (₹7,280 करोड़); LoI — 5 लाभार्थी; क्षमता — 5,400 MTPA; समयसीमा — संयंत्र बनाने हेतु 2 वर्ष; उपयोग — EV मोटर, पवन टर्बाइन, रक्षा; प्रमुख खनिज — नियोडिमियम; भारतीय स्रोत — मोनाज़ाइट रेत; सार्वजनिक क्षेत्र की कंपनी — IREL (इंडिया) लिमिटेड।",
+      "question": "IREL (India) Limited, the public sector company that mines and processes rare earths from beach sands, functions under which department?",
+      "question_hi": "समुद्र तट की रेत से दुर्लभ मृदा का खनन और प्रसंस्करण करने वाली सार्वजनिक क्षेत्र की कंपनी IREL (इंडिया) लिमिटेड किस विभाग के अधीन कार्य करती है?",
+      "options": [
+        "Ministry of Mines",
+        "Department of Science and Technology",
+        "Ministry of Steel",
+        "Department of Atomic Energy"
+      ],
+      "options_hi": [
+        "खान मंत्रालय",
+        "विज्ञान और प्रौद्योगिकी विभाग",
+        "इस्पात मंत्रालय",
+        "परमाणु ऊर्जा विभाग"
+      ],
+      "correctAnswer": 3,
+      "explanation": "IREL (formerly Indian Rare Earths Limited) is under the Department of Atomic Energy, because monazite sand contains thorium, a nuclear fuel, so beach sand minerals are treated as 'atomic minerals'. The Ministry of Mines is the trap — it handles most minerals and runs the National Critical Mineral Mission, but rare-earth-bearing monazite falls under DAE. The Steel Ministry oversees iron ore PSUs like NMDC.",
+      "explanation_hi": "IREL (पूर्व में इंडियन रेयर अर्थ्स लिमिटेड) परमाणु ऊर्जा विभाग के अधीन है, क्योंकि मोनाज़ाइट रेत में परमाणु ईंधन थोरियम होता है, इसलिए समुद्र तट की रेत के खनिजों को 'परमाणु खनिज' माना जाता है। खान मंत्रालय भ्रम है — यह अधिकांश खनिज संभालता है और राष्ट्रीय महत्वपूर्ण खनिज मिशन चलाता है, पर दुर्लभ मृदा युक्त मोनाज़ाइट DAE के अधीन आता है। इस्पात मंत्रालय NMDC जैसे लौह अयस्क PSU की देखरेख करता है।",
+      "moreInfo": "India launched the National Critical Mineral Mission in 2025. There are 17 rare earth elements: the 15 lanthanides plus scandium and yttrium.",
+      "moreInfo_hi": "भारत ने 2025 में राष्ट्रीय महत्वपूर्ण खनिज मिशन शुरू किया। 17 दुर्लभ मृदा तत्व हैं: 15 लैंथेनाइड और स्कैंडियम व यट्रियम।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "7",
+      "category": "International",
+      "category_hi": "अंतरराष्ट्रीय",
+      "title": "India–Australia ECTA Completes Four Years; Indian Exports More Than Double",
+      "title_hi": "भारत–ऑस्ट्रेलिया ECTA के चार वर्ष पूरे; भारतीय निर्यात दोगुने से अधिक",
+      "image": null,
+      "summary": "The India–Australia Economic Cooperation and Trade Agreement completed four years on 29 December 2026; India's exports to Australia rose over 110%, from USD 4 billion in 2020-21 to USD 8.5 billion in 2024-25, and all Indian exports have entered Australia duty-free since 1 January 2026.",
+      "summary_hi": "भारत–ऑस्ट्रेलिया आर्थिक सहयोग और व्यापार समझौते ने 29 दिसंबर 2026 को चार वर्ष पूरे किए; ऑस्ट्रेलिया को भारत का निर्यात 110% से अधिक बढ़कर 2020-21 के 4 अरब डॉलर से 2024-25 में 8.5 अरब डॉलर हो गया, और 1 जनवरी 2026 से सभी भारतीय निर्यात ऑस्ट्रेलिया में शुल्क-मुक्त प्रवेश कर रहे हैं।",
+      "content": "The India–Australia Economic Cooperation and Trade Agreement (ECTA) completed four years on 29 December 2026. India's exports to Australia have risen by over 110%, from USD 4 billion in 2020-21 to USD 8.5 billion in 2024-25. Since 1 January 2026, all Indian exports have entered Australia duty-free, as Australia's tariff cuts under the agreement were fully phased in.\n\nThe ECTA came into force on 29 December 2022 and was India's first trade agreement with a developed country in over a decade. Key gainers include textiles, leather, gems and jewellery, engineering goods and pharmaceuticals, while India gets access to Australian raw materials like coal and critical minerals. The two countries are negotiating a broader Comprehensive Economic Cooperation Agreement (CECA). India and Australia are also partners in the Quad.\n\nFor IB ACIO: Agreement — India–Australia ECTA (in force 29 Dec 2022; 4 years on 29 Dec 2026); Exports — USD 4 bn (2020-21) → USD 8.5 bn (2024-25), up 110%+; Duty-free — all Indian exports since 1 Jan 2026; Next step — CECA; Partnership — Quad.",
+      "content_hi": "भारत–ऑस्ट्रेलिया आर्थिक सहयोग और व्यापार समझौते (ECTA) ने 29 दिसंबर 2026 को चार वर्ष पूरे किए। ऑस्ट्रेलिया को भारत का निर्यात 110% से अधिक बढ़कर 2020-21 के 4 अरब डॉलर से 2024-25 में 8.5 अरब डॉलर हो गया है। 1 जनवरी 2026 से सभी भारतीय निर्यात ऑस्ट्रेलिया में शुल्क-मुक्त प्रवेश कर रहे हैं, क्योंकि समझौते के तहत ऑस्ट्रेलिया की शुल्क कटौती पूरी तरह लागू हो गई।\n\nECTA 29 दिसंबर 2022 को लागू हुआ और यह एक दशक से अधिक समय में किसी विकसित देश के साथ भारत का पहला व्यापार समझौता था। प्रमुख लाभार्थियों में वस्त्र, चमड़ा, रत्न और आभूषण, इंजीनियरिंग वस्तुएँ और फ़ार्मास्युटिकल्स शामिल हैं, जबकि भारत को कोयला और महत्वपूर्ण खनिज जैसे ऑस्ट्रेलियाई कच्चे माल तक पहुँच मिलती है। दोनों देश व्यापक आर्थिक सहयोग समझौते (CECA) पर बातचीत कर रहे हैं। भारत और ऑस्ट्रेलिया क्वाड में भी साझेदार हैं।\n\nIB ACIO: भारत–ऑस्ट्रेलिया ECTA (29 दिसंबर 2022 से लागू; 29 दिसंबर 2026 को 4 वर्ष); निर्यात — 4 अरब डॉलर (2020-21) → 8.5 अरब डॉलर (2024-25), 110%+ वृद्धि; शुल्क-मुक्त — 1 जनवरी 2026 से सभी भारतीय निर्यात; अगला कदम — CECA; साझेदारी — क्वाड।",
+      "question": "With which country did India sign the Comprehensive Economic Partnership Agreement (CEPA) that came into force on 1 May 2022, just before the Australia ECTA?",
+      "question_hi": "भारत ने किस देश के साथ व्यापक आर्थिक भागीदारी समझौता (CEPA) किया जो ऑस्ट्रेलिया ECTA से ठीक पहले 1 मई 2022 को लागू हुआ?",
+      "options": [
+        "United Kingdom",
+        "Mauritius",
+        "United Arab Emirates",
+        "Japan"
+      ],
+      "options_hi": [
+        "यूनाइटेड किंगडम",
+        "मॉरीशस",
+        "संयुक्त अरब अमीरात",
+        "जापान"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The India–UAE CEPA came into force on 1 May 2022, the first of India's new wave of trade deals. The United Kingdom is the trap — India also signed a trade agreement (CETA) with the UK, but that was concluded in 2025, years later. India signed a CECPA with Mauritius in 2021 and a CEPA with Japan back in 2011.",
+      "explanation_hi": "भारत–UAE CEPA 1 मई 2022 को लागू हुआ, जो भारत के व्यापार समझौतों की नई लहर में पहला था। यूनाइटेड किंगडम भ्रम है — भारत ने ब्रिटेन के साथ भी व्यापार समझौता (CETA) किया, पर वह वर्षों बाद 2025 में संपन्न हुआ। भारत ने 2021 में मॉरीशस के साथ CECPA और 2011 में जापान के साथ CEPA किया था।",
+      "moreInfo": "India also signed a Trade and Economic Partnership Agreement (TEPA) with the four EFTA countries — Switzerland, Norway, Iceland and Liechtenstein — in 2024. Australia's capital is Canberra.",
+      "moreInfo_hi": "भारत ने 2024 में चार EFTA देशों — स्विट्ज़रलैंड, नॉर्वे, आइसलैंड और लिकटेंस्टीन — के साथ व्यापार और आर्थिक भागीदारी समझौता (TEPA) भी किया। ऑस्ट्रेलिया की राजधानी कैनबरा है।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "8",
+      "category": "Banking & Finance",
+      "category_hi": "बैंकिंग एवं वित्त",
+      "title": "IRDAI Registers Jio Allianz General Insurance, Taking India's General Insurers to 30",
+      "title_hi": "IRDAI ने जियो एलियांज़ जनरल इंश्योरेंस को पंजीकृत किया, भारत में सामान्य बीमाकर्ताओं की संख्या 30 हुई",
+      "image": null,
+      "summary": "The Insurance Regulatory and Development Authority of India has registered Jio Allianz General Insurance, a joint venture of Jio Financial Services and Allianz Europe B.V., taking the number of general insurers in India to 30.",
+      "summary_hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण ने जियो फ़ाइनेंशियल सर्विसेज़ और एलियांज़ यूरोप B.V. के संयुक्त उद्यम जियो एलियांज़ जनरल इंश्योरेंस को पंजीकृत किया है, जिससे भारत में सामान्य बीमाकर्ताओं की संख्या 30 हो गई है।",
+      "content": "The Insurance Regulatory and Development Authority of India (IRDAI) has granted registration to Jio Allianz General Insurance, promoted by Jio Financial Services and Allianz Europe B.V. of Germany's Allianz group. With this, the number of general insurance companies in India rises to 30. It is the fifth insurer registered by IRDAI in 2026.\n\nGeneral insurance covers non-life risks such as health, motor, property, travel and crop insurance. India's insurance penetration is still low compared with many economies, so new entrants with large distribution networks are expected to widen coverage. The government's goal is 'Insurance for All by 2047', and an amendment to the insurance laws passed in 2025 raised the foreign direct investment limit in insurance companies to 100%.\n\nFor IB ACIO: News — IRDAI registers Jio Allianz General Insurance; Promoters — Jio Financial Services, Allianz Europe B.V.; General insurers — now 30; 2026 registrations — fifth; Regulator — IRDAI (HQ Hyderabad); Goal — Insurance for All by 2047; FDI in insurance — 100%.",
+      "content_hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) ने जियो फ़ाइनेंशियल सर्विसेज़ और जर्मनी के एलियांज़ समूह की एलियांज़ यूरोप B.V. द्वारा प्रवर्तित जियो एलियांज़ जनरल इंश्योरेंस को पंजीकरण दिया है। इसके साथ भारत में सामान्य बीमा कंपनियों की संख्या बढ़कर 30 हो गई है। यह 2026 में IRDAI द्वारा पंजीकृत पाँचवाँ बीमाकर्ता है।\n\nसामान्य बीमा स्वास्थ्य, मोटर, संपत्ति, यात्रा और फ़सल बीमा जैसे ग़ैर-जीवन जोखिमों को कवर करता है। कई अर्थव्यवस्थाओं की तुलना में भारत में बीमा पैठ अभी भी कम है, इसलिए बड़े वितरण नेटवर्क वाले नए प्रवेशकों से कवरेज बढ़ने की उम्मीद है। सरकार का लक्ष्य '2047 तक सभी के लिए बीमा' है, और 2025 में पारित बीमा कानूनों के संशोधन ने बीमा कंपनियों में प्रत्यक्ष विदेशी निवेश की सीमा 100% कर दी।\n\nIB ACIO: IRDAI ने जियो एलियांज़ जनरल इंश्योरेंस को पंजीकृत किया; प्रवर्तक — जियो फ़ाइनेंशियल सर्विसेज़, एलियांज़ यूरोप B.V.; सामान्य बीमाकर्ता — अब 30; 2026 में पंजीकरण — पाँचवाँ; नियामक — IRDAI (मुख्यालय हैदराबाद); लक्ष्य — 2047 तक सभी के लिए बीमा; बीमा में FDI — 100%।",
+      "question": "The Insurance Regulatory and Development Authority of India (IRDAI) is headquartered in which city?",
+      "question_hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय किस शहर में है?",
+      "options": [
+        "Hyderabad",
+        "Mumbai",
+        "New Delhi",
+        "Chennai"
+      ],
+      "options_hi": [
+        "हैदराबाद",
+        "मुंबई",
+        "नई दिल्ली",
+        "चेन्नई"
+      ],
+      "correctAnswer": 0,
+      "explanation": "IRDAI, set up under the IRDA Act, 1999, has been headquartered in Hyderabad since 2001. Mumbai is the trap — it is home to the RBI, SEBI and LIC, India's largest insurer, so many assume the insurance regulator is there too, but IRDAI moved its headquarters from New Delhi to Hyderabad. Chennai is not the headquarters of any of the major financial regulators.",
+      "explanation_hi": "IRDA अधिनियम, 1999 के तहत स्थापित IRDAI का मुख्यालय 2001 से हैदराबाद में है। मुंबई भ्रम है — यहाँ RBI, SEBI और भारत की सबसे बड़ी बीमा कंपनी LIC हैं, इसलिए कई लोग मानते हैं कि बीमा नियामक भी वहीं है, पर IRDAI ने अपना मुख्यालय नई दिल्ली से हैदराबाद स्थानांतरित किया। चेन्नई किसी प्रमुख वित्तीय नियामक का मुख्यालय नहीं है।",
+      "moreInfo": "The IRDA Act, 1999 was based on the recommendations of the Malhotra Committee (1993). Life insurance was nationalised in 1956 with the creation of LIC, and general insurance in 1972.",
+      "moreInfo_hi": "IRDA अधिनियम, 1999 मल्होत्रा समिति (1993) की सिफारिशों पर आधारित था। LIC के गठन के साथ 1956 में जीवन बीमा का और 1972 में सामान्य बीमा का राष्ट्रीयकरण हुआ।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "9",
+      "category": "Environment",
+      "category_hi": "पर्यावरण",
+      "title": "President Inaugurates Rashtrapati Udyan in Dehradun; Opens to Public on 1 January 2027",
+      "title_hi": "राष्ट्रपति ने देहरादून में राष्ट्रपति उद्यान का उद्घाटन किया; 1 जनवरी 2027 से जनता के लिए खुलेगा",
+      "image": null,
+      "summary": "President Droupadi Murmu inaugurated the Rashtrapati Udyan, a garden of about 132 acres at the President's Estate in Dehradun, Uttarakhand, on 29 December 2026; it will open to the public on 1 January 2027 with an entry fee of ₹20.",
+      "summary_hi": "राष्ट्रपति द्रौपदी मुर्मु ने 29 दिसंबर 2026 को देहरादून, उत्तराखंड में राष्ट्रपति निवास परिसर में लगभग 132 एकड़ के उद्यान राष्ट्रपति उद्यान का उद्घाटन किया; यह 1 जनवरी 2027 से ₹20 प्रवेश शुल्क के साथ जनता के लिए खुलेगा।",
+      "content": "President Droupadi Murmu inaugurated the Rashtrapati Udyan in Dehradun, Uttarakhand, on 29 December 2026. Spread over about 132 acres at the President's estate in Dehradun, it will open to the public from 1 January 2027 with an entry fee of ₹20. The garden is part of efforts to open presidential properties to citizens and promote awareness of nature and heritage.\n\nThe President of India has official residences and retreats in several places: Rashtrapati Bhavan in New Delhi, Rashtrapati Nilayam in Hyderabad (used for the President's southern sojourn), and The Retreat at Mashobra near Shimla. The famous gardens at Rashtrapati Bhavan, earlier known as the Mughal Gardens, were renamed Amrit Udyan in 2023 and open to visitors each year.\n\nFor IB ACIO: News — Rashtrapati Udyan, Dehradun, inaugurated (29 Dec 2026); Area — ~132 acres; Public opening — 1 Jan 2027 (₹20 fee); Inaugurated by — President Droupadi Murmu; Other presidential retreats — Rashtrapati Nilayam (Hyderabad), The Retreat (Mashobra, Shimla); Amrit Udyan — Rashtrapati Bhavan gardens (renamed 2023).",
+      "content_hi": "राष्ट्रपति द्रौपदी मुर्मु ने 29 दिसंबर 2026 को देहरादून, उत्तराखंड में राष्ट्रपति उद्यान का उद्घाटन किया। देहरादून में राष्ट्रपति परिसर में लगभग 132 एकड़ में फैला यह उद्यान 1 जनवरी 2027 से ₹20 प्रवेश शुल्क के साथ जनता के लिए खुलेगा। यह उद्यान राष्ट्रपति संपत्तियों को नागरिकों के लिए खोलने और प्रकृति व विरासत के प्रति जागरूकता बढ़ाने के प्रयासों का हिस्सा है।\n\nभारत के राष्ट्रपति के कई स्थानों पर आधिकारिक निवास और विश्राम स्थल हैं: नई दिल्ली में राष्ट्रपति भवन, हैदराबाद में राष्ट्रपति निलयम (राष्ट्रपति के दक्षिणी प्रवास हेतु), और शिमला के पास मशोबरा में द रिट्रीट। राष्ट्रपति भवन के प्रसिद्ध उद्यान, जो पहले मुग़ल गार्डन कहलाते थे, का नाम 2023 में अमृत उद्यान रखा गया और ये हर वर्ष आगंतुकों के लिए खुलते हैं।\n\nIB ACIO: राष्ट्रपति उद्यान, देहरादून का उद्घाटन (29 दिसंबर 2026); क्षेत्रफल — ~132 एकड़; जनता के लिए — 1 जनवरी 2027 (₹20 शुल्क); उद्घाटन — राष्ट्रपति द्रौपदी मुर्मु; अन्य राष्ट्रपति विश्राम स्थल — राष्ट्रपति निलयम (हैदराबाद), द रिट्रीट (मशोबरा, शिमला); अमृत उद्यान — राष्ट्रपति भवन के उद्यान (2023 में नाम बदला)।",
+      "question": "Rashtrapati Nilayam, the President of India's official retreat used for the southern sojourn, is located in which city?",
+      "question_hi": "दक्षिणी प्रवास के लिए उपयोग होने वाला भारत के राष्ट्रपति का आधिकारिक विश्राम स्थल राष्ट्रपति निलयम किस शहर में स्थित है?",
+      "options": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Ooty"
+      ],
+      "options_hi": [
+        "बेंगलुरु",
+        "हैदराबाद",
+        "चेन्नई",
+        "ऊटी"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Rashtrapati Nilayam is at Bolarum in Secunderabad, Hyderabad, where the President stays during the annual southern sojourn. Bengaluru is the trap — it is a major southern city with a Raj Bhavan, but the presidential retreat is in Hyderabad. Ooty has a Raj Bhavan used by the Tamil Nadu Governor, and Chennai is a state capital, not a presidential retreat.",
+      "explanation_hi": "राष्ट्रपति निलयम सिकंदराबाद, हैदराबाद के बोलारम में है, जहाँ राष्ट्रपति वार्षिक दक्षिणी प्रवास के दौरान रहते हैं। बेंगलुरु भ्रम है — यह राजभवन वाला एक प्रमुख दक्षिणी शहर है, पर राष्ट्रपति विश्राम स्थल हैदराबाद में है। ऊटी में तमिलनाडु के राज्यपाल द्वारा उपयोग किया जाने वाला राजभवन है, और चेन्नई राज्य की राजधानी है, राष्ट्रपति विश्राम स्थल नहीं।",
+      "moreInfo": "Rashtrapati Bhavan was designed by Edwin Lutyens and was earlier the Viceroy's House. Rashtrapati Nilayam also hosts the 'Udyan Utsav' when its gardens open to the public.",
+      "moreInfo_hi": "राष्ट्रपति भवन का डिज़ाइन एडविन लुटियंस ने किया था और यह पहले वायसराय हाउस था। राष्ट्रपति निलयम में भी 'उद्यान उत्सव' होता है जब इसके उद्यान जनता के लिए खुलते हैं।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "10",
+      "category": "Sports",
+      "category_hi": "खेल",
+      "title": "India to Host the 2028 Thomas Cup and Uber Cup Badminton Finals",
+      "title_hi": "भारत 2028 थॉमस कप और उबेर कप बैडमिंटन फ़ाइनल की मेज़बानी करेगा",
+      "image": null,
+      "summary": "India has been awarded the hosting rights for the 2028 Thomas Cup and Uber Cup Finals, the world team championships of men's and women's badminton, by the Badminton World Federation.",
+      "summary_hi": "बैडमिंटन विश्व महासंघ ने भारत को पुरुष और महिला बैडमिंटन की विश्व टीम चैंपियनशिप, 2028 थॉमस कप और उबेर कप फ़ाइनल की मेज़बानी के अधिकार दिए हैं।",
+      "content": "India will host the 2028 Thomas Cup and Uber Cup Finals, the world team championships for men (Thomas Cup) and women (Uber Cup) in badminton, organised by the Badminton World Federation (BWF). The announcement comes soon after Assam Chief Minister Himanta Biswa Sarma was re-elected unopposed as President of the Badminton Association of India for a third term.\n\nIndia's men created history by winning the Thomas Cup for the first time in 2022 in Bangkok, beating 14-time champions Indonesia 3-0 in the final, with players such as Lakshya Sen, Kidambi Srikanth, and the doubles pair Satwiksairaj Rankireddy and Chirag Shetty. Hosting the finals will give Indian fans a chance to see top players and help develop the sport further.\n\nFor IB ACIO: News — India to host 2028 Thomas & Uber Cup Finals; Organiser — Badminton World Federation (BWF, HQ Kuala Lumpur); Thomas Cup — men's team; Uber Cup — women's team; India's first Thomas Cup — 2022, Bangkok (beat Indonesia 3-0); BAI President — Himanta Biswa Sarma (3rd term).",
+      "content_hi": "भारत बैडमिंटन विश्व महासंघ (BWF) द्वारा आयोजित पुरुष (थॉमस कप) और महिला (उबेर कप) बैडमिंटन की विश्व टीम चैंपियनशिप, 2028 थॉमस कप और उबेर कप फ़ाइनल की मेज़बानी करेगा। यह घोषणा असम के मुख्यमंत्री हिमंत बिस्वा सरमा के तीसरे कार्यकाल के लिए भारतीय बैडमिंटन संघ के अध्यक्ष के रूप में निर्विरोध पुनः निर्वाचित होने के कुछ समय बाद आई है।\n\nभारत के पुरुषों ने 2022 में बैंकॉक में फ़ाइनल में 14 बार के चैंपियन इंडोनेशिया को 3-0 से हराकर पहली बार थॉमस कप जीतकर इतिहास रचा, जिसमें लक्ष्य सेन, किदांबी श्रीकांत और युगल जोड़ी सात्विकसाईराज रंकीरेड्डी व चिराग शेट्टी जैसे खिलाड़ी थे। फ़ाइनल की मेज़बानी भारतीय प्रशंसकों को शीर्ष खिलाड़ियों को देखने का अवसर देगी और खेल के विकास में मदद करेगी।\n\nIB ACIO: भारत 2028 थॉमस और उबेर कप फ़ाइनल की मेज़बानी करेगा; आयोजक — बैडमिंटन विश्व महासंघ (BWF, मुख्यालय क्वालालंपुर); थॉमस कप — पुरुष टीम; उबेर कप — महिला टीम; भारत का पहला थॉमस कप — 2022, बैंकॉक (इंडोनेशिया को 3-0 से हराया); BAI अध्यक्ष — हिमंत बिस्वा सरमा (तीसरा कार्यकाल)।",
+      "question": "India won its first-ever Thomas Cup title in 2022 by defeating which country in the final?",
+      "question_hi": "भारत ने 2022 में फ़ाइनल में किस देश को हराकर अपना पहला थॉमस कप ख़िताब जीता?",
+      "options": [
+        "China",
+        "Denmark",
+        "Indonesia",
+        "Malaysia"
+      ],
+      "options_hi": [
+        "चीन",
+        "डेनमार्क",
+        "इंडोनेशिया",
+        "मलेशिया"
+      ],
+      "correctAnswer": 2,
+      "explanation": "India beat Indonesia, the most successful team in Thomas Cup history with 14 titles, 3-0 in the 2022 final in Bangkok. China is the trap — it is a badminton superpower and has won the Thomas Cup many times, but it was not India's opponent in that final. India beat Malaysia in the quarter-finals and Denmark in the semi-finals on the way.",
+      "explanation_hi": "भारत ने 2022 में बैंकॉक में फ़ाइनल में थॉमस कप इतिहास की सबसे सफल टीम, 14 ख़िताब वाले इंडोनेशिया को 3-0 से हराया। चीन भ्रम है — यह बैडमिंटन महाशक्ति है और कई बार थॉमस कप जीत चुका है, पर उस फ़ाइनल में भारत का प्रतिद्वंद्वी नहीं था। रास्ते में भारत ने क्वार्टर फ़ाइनल में मलेशिया और सेमीफ़ाइनल में डेनमार्क को हराया।",
+      "moreInfo": "The Thomas Cup was first held in 1949 and the Uber Cup in 1957. The Sudirman Cup is badminton's mixed-team world championship.",
+      "moreInfo_hi": "थॉमस कप पहली बार 1949 में और उबेर कप 1957 में हुआ। सुदीरमन कप बैडमिंटन की मिश्रित टीम विश्व चैंपियनशिप है।",
+      "relatedDate": "2026-12-30"
+    },
+    {
+      "id": "11",
+      "category": "Important Days",
+      "category_hi": "महत्वपूर्ण दिवस",
+      "title": "Remembering Dr Vikram Sarabhai, Father of India's Space Programme, on His Death Anniversary (30 December)",
+      "title_hi": "पुण्यतिथि (30 दिसंबर) पर भारत के अंतरिक्ष कार्यक्रम के जनक डॉ विक्रम साराभाई का स्मरण",
+      "image": null,
+      "summary": "30 December marks the death anniversary of Dr Vikram Sarabhai, the father of India's space programme, who died on 30 December 1971; India's space economy and missions continue to build on the institutions he founded.",
+      "summary_hi": "30 दिसंबर भारत के अंतरिक्ष कार्यक्रम के जनक डॉ विक्रम साराभाई की पुण्यतिथि है, जिनका निधन 30 दिसंबर 1971 को हुआ; भारत की अंतरिक्ष अर्थव्यवस्था और मिशन उनके द्वारा स्थापित संस्थानों पर आगे बढ़ रहे हैं।",
+      "content": "30 December marks the death anniversary of Dr Vikram Ambalal Sarabhai, regarded as the father of India's space programme. He died on 30 December 1971 at Kovalam, Kerala, at the age of 52. Sarabhai founded the Physical Research Laboratory (PRL) in Ahmedabad in 1947, led the Indian National Committee for Space Research (INCOSPAR) set up in 1962, and established the Thumba Equatorial Rocket Launching Station in Kerala, from where India's first sounding rocket was launched on 21 November 1963.\n\nHe believed space technology should serve national development — for communication, weather forecasting and education — an idea that still guides ISRO, founded in 1969. He also helped set up IIM Ahmedabad and led the Atomic Energy Commission after Homi Bhabha's death in 1966. The Vikram Sarabhai Space Centre in Thiruvananthapuram and the Vikram lander of Chandrayaan missions are named after him.\n\nFor IB ACIO: Day — death anniversary of Dr Vikram Sarabhai (died 30 Dec 1971, Kovalam); Born — 12 Aug 1919, Ahmedabad; Founded — PRL (1947), INCOSPAR (1962), Thumba launching station (1963 first rocket); ISRO — 1969; Honours — Padma Bhushan (1966), Padma Vibhushan (posthumous, 1972); Named after him — VSSC, Chandrayaan's Vikram lander.",
+      "content_hi": "30 दिसंबर भारत के अंतरिक्ष कार्यक्रम के जनक माने जाने वाले डॉ विक्रम अंबालाल साराभाई की पुण्यतिथि है। उनका निधन 30 दिसंबर 1971 को केरल के कोवलम में 52 वर्ष की आयु में हुआ। साराभाई ने 1947 में अहमदाबाद में भौतिक अनुसंधान प्रयोगशाला (PRL) की स्थापना की, 1962 में गठित भारतीय राष्ट्रीय अंतरिक्ष अनुसंधान समिति (INCOSPAR) का नेतृत्व किया, और केरल में थुंबा भूमध्यरेखीय रॉकेट प्रक्षेपण केंद्र स्थापित किया, जहाँ से 21 नवंबर 1963 को भारत का पहला साउंडिंग रॉकेट प्रक्षेपित हुआ।\n\nउनका मानना था कि अंतरिक्ष प्रौद्योगिकी को राष्ट्रीय विकास — संचार, मौसम पूर्वानुमान और शिक्षा — की सेवा करनी चाहिए, यह विचार आज भी 1969 में स्थापित ISRO का मार्गदर्शन करता है। उन्होंने IIM अहमदाबाद की स्थापना में भी मदद की और 1966 में होमी भाभा की मृत्यु के बाद परमाणु ऊर्जा आयोग का नेतृत्व किया। तिरुवनंतपुरम का विक्रम साराभाई अंतरिक्ष केंद्र और चंद्रयान मिशनों का विक्रम लैंडर उनके नाम पर हैं।\n\nIB ACIO: डॉ विक्रम साराभाई की पुण्यतिथि (निधन 30 दिसंबर 1971, कोवलम); जन्म — 12 अगस्त 1919, अहमदाबाद; स्थापना — PRL (1947), INCOSPAR (1962), थुंबा प्रक्षेपण केंद्र (1963 पहला रॉकेट); ISRO — 1969; सम्मान — पद्म भूषण (1966), पद्म विभूषण (मरणोपरांत, 1972); उनके नाम पर — VSSC, चंद्रयान का विक्रम लैंडर।",
+      "question": "Which research institution did Vikram Sarabhai found in Ahmedabad in 1947, often called the 'cradle of space sciences in India'?",
+      "question_hi": "विक्रम साराभाई ने 1947 में अहमदाबाद में किस अनुसंधान संस्थान की स्थापना की, जिसे अक्सर 'भारत में अंतरिक्ष विज्ञान का पालना' कहा जाता है?",
+      "options": [
+        "Physical Research Laboratory",
+        "Tata Institute of Fundamental Research",
+        "Space Applications Centre",
+        "Indian Institute of Science"
+      ],
+      "options_hi": [
+        "भौतिक अनुसंधान प्रयोगशाला",
+        "टाटा मूलभूत अनुसंधान संस्थान",
+        "अंतरिक्ष अनुप्रयोग केंद्र",
+        "भारतीय विज्ञान संस्थान"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sarabhai founded the Physical Research Laboratory (PRL) in Ahmedabad in November 1947; it is now a unit of the Department of Space. TIFR is the trap — it was founded in 1945 by Homi J. Bhabha, India's other great science pioneer, in Mumbai, not by Sarabhai. The Space Applications Centre in Ahmedabad was set up later by ISRO in 1972, and IISc Bengaluru was founded in 1909.",
+      "explanation_hi": "साराभाई ने नवंबर 1947 में अहमदाबाद में भौतिक अनुसंधान प्रयोगशाला (PRL) की स्थापना की; यह अब अंतरिक्ष विभाग की एक इकाई है। TIFR भ्रम है — इसकी स्थापना 1945 में मुंबई में भारत के दूसरे महान विज्ञान अग्रदूत होमी जे भाभा ने की, साराभाई ने नहीं। अहमदाबाद का अंतरिक्ष अनुप्रयोग केंद्र बाद में 1972 में ISRO ने स्थापित किया, और IISc बेंगलुरु 1909 में स्थापित हुआ।",
+      "moreInfo": "India's first satellite, Aryabhata, was launched in 1975, four years after Sarabhai's death. 30 December 1906 also marks the founding of the All-India Muslim League at Dacca.",
+      "moreInfo_hi": "भारत का पहला उपग्रह आर्यभट्ट साराभाई की मृत्यु के चार वर्ष बाद 1975 में प्रक्षेपित हुआ। 30 दिसंबर 1906 को ढाका में अखिल भारतीय मुस्लिम लीग की स्थापना भी हुई थी।",
+      "relatedDate": "2026-12-30"
+    }
+  ]
+}
