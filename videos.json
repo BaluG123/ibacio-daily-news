@@ -1336,5 +1336,1001 @@
     "len": {
       "en": 197
     }
+  },
+  "gs-society": {
+    "en": "https://youtu.be/pVshCmksJ7s",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          27,
+          "First census dates"
+        ],
+        [
+          38,
+          "Census 2011 numbers"
+        ],
+        [
+          54,
+          "Highest and lowest states"
+        ],
+        [
+          67,
+          "Tribes of India"
+        ],
+        [
+          83,
+          "Languages"
+        ],
+        [
+          95,
+          "New criminal laws"
+        ],
+        [
+          107,
+          "Helpline numbers"
+        ],
+        [
+          120,
+          "Government schemes"
+        ],
+        [
+          133,
+          "Quiz: 5 questions"
+        ],
+        [
+          188,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 198
+    }
+  },
+  "gs-art-culture": {
+    "en": "https://youtu.be/02RKg2_gXSY",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          25,
+          "Temple styles"
+        ],
+        [
+          37,
+          "Classical dances"
+        ],
+        [
+          52,
+          "Folk dances"
+        ],
+        [
+          63,
+          "Instruments and masters"
+        ],
+        [
+          76,
+          "Folk paintings"
+        ],
+        [
+          89,
+          "Festivals"
+        ],
+        [
+          102,
+          "World Heritage Sites"
+        ],
+        [
+          113,
+          "Famous firsts"
+        ],
+        [
+          126,
+          "Quiz: 5 questions"
+        ],
+        [
+          180,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 189
+    }
+  },
+  "gs-static-gk": {
+    "en": "https://youtu.be/5iLqm11dI4w",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          30,
+          "National symbols"
+        ],
+        [
+          44,
+          "The first women"
+        ],
+        [
+          60,
+          "Nobel winners"
+        ],
+        [
+          74,
+          "IB, RAW, NIA and border forces"
+        ],
+        [
+          95,
+          "Headquarters"
+        ],
+        [
+          105,
+          "Important days"
+        ],
+        [
+          124,
+          "City nicknames"
+        ],
+        [
+          134,
+          "Quiz: 5 questions"
+        ],
+        [
+          187,
+          "Next: maths begins"
+        ]
+      ]
+    },
+    "len": {
+      "en": 196
+    }
+  },
+  "qa-number-system": {
+    "en": "https://youtu.be/z10DfElNFDo",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          27,
+          "Prime numbers"
+        ],
+        [
+          51,
+          "Divisibility checks"
+        ],
+        [
+          69,
+          "Last digit of a power"
+        ],
+        [
+          86,
+          "Remainder trick"
+        ],
+        [
+          100,
+          "Number of factors"
+        ],
+        [
+          114,
+          "Zeros in a factorial"
+        ],
+        [
+          128,
+          "Quiz: 5 questions"
+        ],
+        [
+          217,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 226
+    }
+  },
+  "qa-hcf-lcm": {
+    "en": "https://youtu.be/Y7D5Bum9PdA",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          30,
+          "LCM or HCF: how to choose"
+        ],
+        [
+          42,
+          "Prime method"
+        ],
+        [
+          57,
+          "Bells: LCM"
+        ],
+        [
+          67,
+          "Tiles: HCF"
+        ],
+        [
+          90,
+          "The golden rule"
+        ],
+        [
+          104,
+          "Remainder questions"
+        ],
+        [
+          128,
+          "Quiz: 5 questions"
+        ],
+        [
+          220,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 228
+    }
+  },
+  "qa-simplification": {
+    "en": "https://youtu.be/6zFxhQ8yqYY",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          26,
+          "The right order"
+        ],
+        [
+          43,
+          "Squares ending in 5"
+        ],
+        [
+          59,
+          "Squares near 100"
+        ],
+        [
+          79,
+          "Square root in two steps"
+        ],
+        [
+          101,
+          "Times 11 and 25"
+        ],
+        [
+          117,
+          "Power rules"
+        ],
+        [
+          131,
+          "Quiz: 5 questions"
+        ],
+        [
+          221,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 230
+    }
+  },
+  "qa-percentage": {
+    "en": "https://youtu.be/OtASnvQOoZA",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          28,
+          "Six fractions to learn"
+        ],
+        [
+          48,
+          "More than and less than"
+        ],
+        [
+          64,
+          "Two changes, one formula"
+        ],
+        [
+          82,
+          "Price and consumption"
+        ],
+        [
+          96,
+          "Pass marks"
+        ],
+        [
+          109,
+          "Election questions"
+        ],
+        [
+          121,
+          "Quiz: 5 questions"
+        ],
+        [
+          216,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 225
+    }
+  },
+  "qa-profit-loss": {
+    "en": "https://youtu.be/tXeM0u7o_lk",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          29,
+          "Three prices, two rules"
+        ],
+        [
+          41,
+          "Cost from selling price"
+        ],
+        [
+          59,
+          "Cost of 12 = sale of 10"
+        ],
+        [
+          73,
+          "Same price, always a loss"
+        ],
+        [
+          93,
+          "Marking the price"
+        ],
+        [
+          108,
+          "Two discounts"
+        ],
+        [
+          127,
+          "The false weight"
+        ],
+        [
+          139,
+          "Quiz: 5 questions"
+        ],
+        [
+          231,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 239
+    }
+  },
+  "qa-interest": {
+    "en": "https://youtu.be/QTjG3HaGHaQ",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          27,
+          "Simple interest"
+        ],
+        [
+          40,
+          "Two amounts, two times"
+        ],
+        [
+          58,
+          "Double at simple interest"
+        ],
+        [
+          70,
+          "Compound interest"
+        ],
+        [
+          87,
+          "Difference for 2 years"
+        ],
+        [
+          107,
+          "Half yearly interest"
+        ],
+        [
+          122,
+          "The doubling trick"
+        ],
+        [
+          133,
+          "Quiz: 5 questions"
+        ],
+        [
+          232,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 241
+    }
+  },
+  "qa-ratio-proportion": {
+    "en": "https://youtu.be/Ud2exkAeIxU",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          31,
+          "Dividing money"
+        ],
+        [
+          46,
+          "Join two ratios"
+        ],
+        [
+          60,
+          "Mean, third, fourth proportional"
+        ],
+        [
+          76,
+          "Coins"
+        ],
+        [
+          104,
+          "Adding water"
+        ],
+        [
+          119,
+          "Income and savings"
+        ],
+        [
+          138,
+          "Partnership"
+        ],
+        [
+          152,
+          "Quiz: 5 questions"
+        ],
+        [
+          244,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 252
+    }
+  },
+  "qa-average-mixture": {
+    "en": "https://youtu.be/5tvBnoAm0Lw",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          31,
+          "Average of two groups"
+        ],
+        [
+          49,
+          "One leaves, one comes"
+        ],
+        [
+          65,
+          "Cricket innings"
+        ],
+        [
+          80,
+          "Average speed"
+        ],
+        [
+          96,
+          "Father and son"
+        ],
+        [
+          110,
+          "The cross method"
+        ],
+        [
+          127,
+          "Take out milk, add water"
+        ],
+        [
+          143,
+          "Quiz: 5 questions"
+        ],
+        [
+          238,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 246
+    }
+  },
+  "qa-time-work": {
+    "en": "https://youtu.be/kIECFkwmUmM",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          27,
+          "The unit method"
+        ],
+        [
+          43,
+          "One person leaves"
+        ],
+        [
+          60,
+          "Work in pairs"
+        ],
+        [
+          79,
+          "Men, days and hours"
+        ],
+        [
+          95,
+          "More workers join"
+        ],
+        [
+          109,
+          "Pipes and leaks"
+        ],
+        [
+          132,
+          "Share the wages"
+        ],
+        [
+          146,
+          "Quiz: 5 questions"
+        ],
+        [
+          240,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 248
+    }
+  },
+  "qa-speed-distance": {
+    "en": "https://youtu.be/cUuLJE1tNi0",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          28,
+          "Change the units"
+        ],
+        [
+          43,
+          "Pole and platform"
+        ],
+        [
+          60,
+          "Two trains cross"
+        ],
+        [
+          82,
+          "Late and early"
+        ],
+        [
+          98,
+          "Boat and river"
+        ],
+        [
+          111,
+          "Races and round track"
+        ],
+        [
+          131,
+          "Quiz: 5 questions"
+        ],
+        [
+          229,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 238
+    }
+  },
+  "qa-mensuration": {
+    "en": "https://youtu.be/R7dlft5x-8U",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          31,
+          "Same wire, two shapes"
+        ],
+        [
+          48,
+          "Three sides, no height"
+        ],
+        [
+          64,
+          "A path around the garden"
+        ],
+        [
+          82,
+          "Rhombus"
+        ],
+        [
+          95,
+          "Cylinder and cone"
+        ],
+        [
+          115,
+          "Melt and make"
+        ],
+        [
+          126,
+          "10% bigger"
+        ],
+        [
+          145,
+          "Quiz: 5 questions"
+        ],
+        [
+          240,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 250
+    }
+  },
+  "qa-geometry": {
+    "en": "https://youtu.be/mpqtYryFFBc",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          31,
+          "Parallel lines"
+        ],
+        [
+          47,
+          "Ready sets of three"
+        ],
+        [
+          62,
+          "Centroid"
+        ],
+        [
+          75,
+          "Polygons"
+        ],
+        [
+          91,
+          "Circle rules"
+        ],
+        [
+          105,
+          "The sin cos tan table"
+        ],
+        [
+          122,
+          "Height of the tower"
+        ],
+        [
+          132,
+          "Quiz: 5 questions"
+        ],
+        [
+          222,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 231
+    }
+  },
+  "qa-algebra-series": {
+    "en": "https://youtu.be/s9odlRxWfFY",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          29,
+          "Difference of squares"
+        ],
+        [
+          42,
+          "Never find x"
+        ],
+        [
+          58,
+          "Sum and product"
+        ],
+        [
+          74,
+          "Find the roots"
+        ],
+        [
+          89,
+          "Same gap every time"
+        ],
+        [
+          105,
+          "What comes next?"
+        ],
+        [
+          124,
+          "Find the wrong number"
+        ],
+        [
+          140,
+          "Quiz: 5 questions"
+        ],
+        [
+          229,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 238
+    }
+  },
+  "qa-data-interpretation": {
+    "en": "https://youtu.be/HP56Yt5W170",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          32,
+          "How much did it grow?"
+        ],
+        [
+          50,
+          "Average and ratio"
+        ],
+        [
+          65,
+          "Highest % growth"
+        ],
+        [
+          81,
+          "The pie chart"
+        ],
+        [
+          99,
+          "How much more?"
+        ],
+        [
+          114,
+          "Which fraction is bigger?"
+        ],
+        [
+          131,
+          "Mean, median, mode"
+        ],
+        [
+          149,
+          "Quiz: 5 questions"
+        ],
+        [
+          240,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 250
+    }
+  },
+  "qa-pnc-probability": {
+    "en": "https://youtu.be/mET8zdXkOvM",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          29,
+          "AND or OR?"
+        ],
+        [
+          44,
+          "Letters of a word"
+        ],
+        [
+          61,
+          "Round table"
+        ],
+        [
+          73,
+          "Choosing a team"
+        ],
+        [
+          87,
+          "Handshakes"
+        ],
+        [
+          98,
+          "Two dice"
+        ],
+        [
+          112,
+          "Heart or king"
+        ],
+        [
+          128,
+          "53 Sundays"
+        ],
+        [
+          141,
+          "Quiz: 5 questions"
+        ],
+        [
+          230,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 239
+    }
+  },
+  "qa-formula-sheet": {
+    "en": "https://youtu.be/pSC3A6unvQE",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          25,
+          "Numbers"
+        ],
+        [
+          40,
+          "Per cent and profit"
+        ],
+        [
+          56,
+          "Interest and average"
+        ],
+        [
+          73,
+          "Work and speed"
+        ],
+        [
+          88,
+          "Shapes"
+        ],
+        [
+          104,
+          "Algebra"
+        ],
+        [
+          120,
+          "Counting and charts"
+        ],
+        [
+          135,
+          "Squares 16 to 25"
+        ],
+        [
+          152,
+          "Quiz: 5 questions"
+        ],
+        [
+          243,
+          "Next subject"
+        ]
+      ]
+    },
+    "len": {
+      "en": 252
+    }
+  },
+  "rs-analogy-classification": {
+    "en": "https://youtu.be/Xg-s8y2LZNE",
+    "scenes": {
+      "en": [
+        [
+          0,
+          "Introduction"
+        ],
+        [
+          31,
+          "Learn EJOTY"
+        ],
+        [
+          47,
+          "Opposite letters"
+        ],
+        [
+          60,
+          "Say it as a sentence"
+        ],
+        [
+          76,
+          "Young ones and homes"
+        ],
+        [
+          89,
+          "Number pairs"
+        ],
+        [
+          103,
+          "Letter pairs"
+        ],
+        [
+          118,
+          "The odd one out"
+        ],
+        [
+          133,
+          "Quiz: 5 questions"
+        ],
+        [
+          217,
+          "Next chapter"
+        ]
+      ]
+    },
+    "len": {
+      "en": 225
+    }
   }
 }
